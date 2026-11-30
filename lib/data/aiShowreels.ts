@@ -1,10 +1,18 @@
 export type AiShowreel = {
   src: string;
-  poster: string;
-  title: string;
+  poster?: string;
+  // string = same title in every locale; object = per-locale title
+  title: string | Record<"tr" | "en", string>;
 };
 
 export const aiShowreels: AiShowreel[] = [
+  {
+    src: "/videos/ai-showreels/ai-showreel-8.mp4",
+    title: {
+      tr: "Burcu — Bir Kaşıkta Meksika’ya Yolculuk",
+      en: "Burcu — A Journey to Mexico in a Single Spoonful",
+    },
+  },
   {
     src: "/videos/ai-showreels/ai-showreel-1.mp4",
     poster: "/videos/ai-showreels/ai-showreel-1.jpg",

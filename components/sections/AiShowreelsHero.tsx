@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { aiShowreels, type AiShowreel } from "@/lib/data/aiShowreels";
 
 export function AiShowreelsHero() {
   const t = useTranslations("aiShowreels");
+  const locale = useLocale() as "tr" | "en";
 
   return (
     <>
@@ -13,6 +14,7 @@ export function AiShowreelsHero() {
         <ShowreelHero
           key={reel.src}
           reel={reel}
+          title={typeof reel.title === "string" ? reel.title : reel.title[locale]}
           playLabel={t("playButton")}
           pageEyebrow={i === 0 ? t("eyebrow") : undefined}
           pageTitle={i === 0 ? t("title") : undefined}
@@ -24,11 +26,13 @@ export function AiShowreelsHero() {
 
 function ShowreelHero({
   reel,
+  title,
   playLabel,
   pageEyebrow,
   pageTitle,
 }: {
   reel: AiShowreel;
+  title: string;
   playLabel: string;
   pageEyebrow?: string;
   pageTitle?: string;
@@ -135,7 +139,7 @@ function ShowreelHero({
       >
         <div className="mx-auto max-w-[1280px]">
           <h2 className="mb-5 max-w-3xl font-display text-3xl font-bold leading-tight text-white [text-shadow:0_2px_24px_rgba(0,0,0,0.7)] sm:text-4xl md:mb-6 md:text-6xl lg:text-7xl">
-            {reel.title}
+            {title}
           </h2>
           <button
             type="button"
