@@ -1,7 +1,7 @@
 "use client";
 
 import { animate, useInView, useReducedMotion } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 
 type AnimatedNumberProps = {
   target: string;
@@ -22,25 +22,28 @@ export function AnimatedNumber({ target, duration = 2, className }: AnimatedNumb
   const inView = useInView(ref, { once: true, margin: "-50px" });
   const reduced = useReducedMotion();
   const { prefix, value, suffix, decimals } = parseTarget(target);
-  const [display, setDisplay] = useState(reduced ? value : 0);
+  const format = (v: number) =>
+    prefix + (decimals > 0 ? v.toFixed(decimals) : Math.round(v).toString()) + suffix;
 
+  // Sunucu HTML'i gercek degeri basar (Google ve AI botlari "0" okumasin).
+  // Animasyon yalniz tarayicida, eleman gorunur olunca DOM uzerinden oynar.
   useEffect(() => {
-    if (!inView || reduced) return;
+    if (!inView || reduced || !ref.current) return;
+    const el = ref.current;
     const controls = animate(0, value, {
       duration,
       ease: [0.22, 1, 0.36, 1],
-      onUpdate: (v) => setDisplay(v),
+      onUpdate: (v) => {
+        el.textContent = format(v);
+      },
     });
     return () => controls.stop();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [inView, value, duration, reduced]);
-
-  const formatted = decimals > 0 ? display.toFixed(decimals) : Math.round(display).toString();
 
   return (
     <span ref={ref} className={className}>
-      {prefix}
-      {formatted}
-      {suffix}
+      {format(value)}
     </span>
   );
 }
