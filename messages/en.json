@@ -1436,6 +1436,186 @@
           "While we set separate audience strategies for each unit, we preserve the brand's distinct voice in every campaign — with flexible planning that matches the event calendar's tempo."
         ]
       }
+    },
+    "segment": {
+      "num": "Case 13",
+      "brand": "SEGMENT",
+      "sector": "Fashion / Luxury E-commerce",
+      "title": "SEO, e-commerce and",
+      "titleEm": "digital marketing",
+      "titleTail": "for Segment's Shopify store, from one team.",
+      "titleEm2": "",
+      "lead": "For luxury womenswear brand Segment, we run e-commerce SEO, store optimisation and Google and Meta ads for its Shopify store. From the search structure of collection and product pages to the product catalogue and conversion tracking, the whole digital sales setup sits in one team.",
+      "brandIntro": "Segment is a Turkish luxury womenswear brand with coats, jackets, suits, dresses and accessories, selling through its own Shopify store and physical stores.",
+      "featuredServices": [
+        "E-commerce SEO (Shopify)",
+        "Shopify Store Optimisation",
+        "Google Ads and Meta Ads Management",
+        "Product Catalogue and Conversion Tracking"
+      ],
+      "stats": [
+        { "value": "Shopify", "label": "E-commerce Platform" },
+        { "value": "SEO + E-commerce + Ads", "label": "One Team" },
+        { "value": "Luxury", "label": "Womenswear Audience" }
+      ],
+      "challenge": {
+        "head": "One plan for organic and paid",
+        "headEm": "in luxury fashion.",
+        "paragraphs": [
+          "Shoppers search a high-priced fashion brand several times and meet its ads several times before buying. Shopify collection and product pages are often not structured for search engines, and without a catalogue and conversion tracking on the ad side you cannot see which campaign sells. Splitting SEO, store and ads across teams widens these gaps."
+        ]
+      },
+      "solution": {
+        "head": "SEO, Shopify and ads",
+        "headEm": "from a single plan.",
+        "paragraphs": [
+          "We set up titles, descriptions and product schema for collection and product pages and treated site speed and mobile experience as the ad landing page. We connect the product catalogue and conversion events such as add-to-cart and purchase from Shopify to the ad platforms and manage Google and Meta campaigns for a luxury female audience. Which products lead organically and which lead in ads is decided from one plan."
+        ]
+      }
+    },
+    "local-makers": {
+      "num": "Case 14",
+      "brand": "LOCAL MAKERS",
+      "sector": "Retail / Local Production",
+      "title": "SEO, e-commerce and",
+      "titleEm": "digital marketing",
+      "titleTail": "for Local Makers' multi-maker Shopify store.",
+      "titleEm2": "",
+      "lead": "For Local Makers, a platform bringing local producers under one roof, we run SEO, e-commerce management and digital marketing for its Shopify store, fitting many makers and product categories into a structure both search engines and shoppers understand.",
+      "brandIntro": "Local Makers is a platform and a Çukurcuma, Istanbul store for makers who share values of conscious consumption, local production and handmade craft, presenting products from many makers under one brand.",
+      "featuredServices": [
+        "E-commerce SEO (Shopify)",
+        "Shopify Digital Marketing",
+        "Category and Maker Page Structure",
+        "Local SEO"
+      ],
+      "stats": [
+        { "value": "Shopify", "label": "E-commerce Platform" },
+        { "value": "Multi-maker", "label": "Category and Brand Structure" },
+        { "value": "Çukurcuma", "label": "Store and Map Visibility" }
+      ],
+      "challenge": {
+        "head": "Search and sales structure",
+        "headEm": "in a multi-maker store.",
+        "paragraphs": [
+          "When dozens of makers' products live on one site, the biggest problem is ambiguity: which page answers which query and which campaign. Maker, category and product pages start competing with each other, none of them rank, and paid traffic lands on the wrong page."
+        ]
+      },
+      "solution": {
+        "head": "A clear hierarchy for",
+        "headEm": "category, maker and product.",
+        "paragraphs": [
+          "We mapped each searched topic to one page: category pages for generic queries, maker pages for brand queries, product pages for product queries. A technical SEO audit fixed crawl and index issues, and local SEO work covered the Çukurcuma store and map visibility. On the digital marketing side, campaigns are built on this page structure."
+        ]
+      }
+    },
+    "risus-heroic": {
+      "num": "Case 15",
+      "brand": "RISUS HEROIC",
+      "sector": "Slow Fashion / E-commerce",
+      "title": "SEO, e-commerce and digital marketing",
+      "titleEm": "on Shopify",
+      "titleTail": "for Risus Heroic.",
+      "titleEm2": "",
+      "lead": "For slow-fashion brand Risus Heroic, which brings traditional flannel patterns to modern bags, we run SEO, e-commerce management and digital marketing for its Shopify store, so that the brand's own store and its Local Makers collection support each other in search.",
+      "brandIntro": "Risus Heroic brings traditional flannel patterns and colours into daily life through tote bags, laptop sleeves and accessories. Founder İpek Yücesoy draws the patterns; products sell on the brand's site and at Local Makers.",
+      "featuredServices": [
+        "E-commerce SEO (Shopify)",
+        "Shopify Digital Marketing",
+        "Product and Collection Pages",
+        "Brand Visibility"
+      ],
+      "stats": [
+        { "value": "Shopify", "label": "E-commerce Platform" },
+        { "value": "2 Channels", "label": "Own Store + Local Makers" },
+        { "value": "Slow Fashion", "label": "Positioning" }
+      ],
+      "challenge": {
+        "head": "Findability",
+        "headEm": "for a niche brand.",
+        "paragraphs": [
+          "Slow-fashion brands have few products and a strong story, but search engines read page structure, not stories. Selling on two channels means the same product lives on two URLs, and it becomes unclear which page should rank."
+        ]
+      },
+      "solution": {
+        "head": "One primary page",
+        "headEm": "per product.",
+        "paragraphs": [
+          "We structured product and collection titles, descriptions and product data; positioned the brand's own site as the primary source and the Local Makers collection as a supporting channel; turned the brand story (traditional patterns, hand drawing, sustainable production) into page copy search engines can read; and built digital marketing on top of that story."
+        ]
+      }
+    },
+    "the-north-fox": {
+      "num": "Case 16",
+      "brand": "THE NORTH FOX",
+      "sector": "Handmade Leather / Atelier",
+      "title": "SEO, e-commerce and digital marketing",
+      "titleEm": "from atelier to online store",
+      "titleTail": "for The North Fox.",
+      "titleEm2": "",
+      "lead": "For The North Fox, a leather atelier in Çukurcuma, we run SEO, e-commerce management and digital marketing, treating the atelier's map and local search visibility and the online store's sales as one plan.",
+      "brandIntro": "The North Fox is a handmade leather atelier in Çukurcuma, Istanbul, founded by interior architect Ezgi Çoban and environmental engineer Yağmur Çoban. It makes bags, wallets, laptop cases, keychains and stationery and is listed among Homo Faber's artisans.",
+      "featuredServices": [
+        "E-commerce SEO",
+        "Digital Marketing",
+        "Local SEO and Map Visibility",
+        "Product Page Structure"
+      ],
+      "stats": [
+        { "value": "Çukurcuma", "label": "Atelier and Store" },
+        { "value": "Handmade", "label": "Leather Goods" },
+        { "value": "Local + Online", "label": "One Plan" }
+      ],
+      "challenge": {
+        "head": "The atelier and the online store",
+        "headEm": "as separate worlds.",
+        "paragraphs": [
+          "Craft brands with a physical atelier face two searches: the visitor's map search for Çukurcuma and the online buyer's product search. Most ateliers serve one and leave the other empty."
+        ]
+      },
+      "solution": {
+        "head": "Map, atelier and product pages",
+        "headEm": "linked together.",
+        "paragraphs": [
+          "We set up map visibility with Google Business Profile and local structured data, structured product and category pages in the online store, and linked the atelier page with product pages so both searches land on the same site. Digital marketing targets atelier visits and online sales together."
+        ]
+      }
+    },
+    "midground": {
+      "num": "Case 17",
+      "brand": "MIDGROUND",
+      "sector": "Streetwear / E-commerce",
+      "title": "E-commerce site,",
+      "titleEm": "SEO and digital marketing",
+      "titleTail": "for Midground, from one team.",
+      "titleEm2": "",
+      "lead": "We designed streetwear brand Midground's e-commerce site on ikas and run its SEO and digital marketing. Search visibility for collaboration collections such as GSStore x Midground, alongside the brand's own collections, is part of the work.",
+      "brandIntro": "Midground is a streetwear brand inspired by the power of contrasts, with women's, men's and unisex collections, designer collaborations and a joint collection with GSStore, Galatasaray's official store.",
+      "featuredServices": [
+        "E-commerce Site Design (ikas)",
+        "E-commerce SEO",
+        "Digital Marketing",
+        "Collaboration Collection Pages"
+      ],
+      "stats": [
+        { "value": "ikas", "label": "E-commerce Platform" },
+        { "value": "GSStore x Midground", "label": "Collaboration Collection" },
+        { "value": "Design + SEO + Marketing", "label": "One Team" }
+      ],
+      "challenge": {
+        "head": "Sharing visibility",
+        "headEm": "in collaboration collections.",
+        "paragraphs": [
+          "When a brand releases a collection with a large partner (here GSStore), the partner takes the whole search and the brand's own site stays invisible. Midground needed to be found both for its own collections and for collaboration searches, on a site designed to turn that traffic into sales."
+        ]
+      },
+      "solution": {
+        "head": "Site design and collection pages",
+        "headEm": "by search intent.",
+        "paragraphs": [
+          "We designed the site on ikas and built separate collection pages for own collections, designer collaborations and the GSStore collection, each with titles, descriptions and product data written for its searches. A technical SEO audit fixed crawl and index issues, and digital marketing drives collection launches to these pages."
+        ]
+      }
     }
   },
   "team": {
