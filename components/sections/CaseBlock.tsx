@@ -7,6 +7,8 @@ import type { CaseStudy } from "@/lib/data/caseStudies";
 type CaseBlockProps = {
   data: CaseStudy;
   alt?: boolean;
+  /** Detay sayfasinda baslik sayfanin H1'i olur. */
+  headingLevel?: "h1" | "h2";
 };
 
 const serviceColors = [
@@ -17,7 +19,12 @@ const serviceColors = [
   "bg-[#8b0000]",
 ] as const;
 
-export async function CaseBlock({ data, alt = false }: CaseBlockProps) {
+export async function CaseBlock({
+  data,
+  alt = false,
+  headingLevel = "h2",
+}: CaseBlockProps) {
+  const Heading = headingLevel;
   const t = await getTranslations("caseStudies.block");
   const stripeBg = alt ? "bg-light-bg" : "bg-white";
 
@@ -48,7 +55,7 @@ export async function CaseBlock({ data, alt = false }: CaseBlockProps) {
               </p>
             </Reveal>
             <Reveal>
-              <h2 className="mb-[30px] font-display text-[clamp(2.2rem,4vw,3.4rem)] font-light leading-[1.2] tracking-[-1px] [&_em]:italic [&_em]:font-normal">
+              <Heading className="mb-[30px] font-display text-[clamp(2.2rem,4vw,3.4rem)] font-light leading-[1.2] tracking-[-1px] [&_em]:italic [&_em]:font-normal">
                 {data.title}
                 {data.titleEm && (
                   <>
@@ -68,7 +75,7 @@ export async function CaseBlock({ data, alt = false }: CaseBlockProps) {
                     <em>{data.titleEm2}</em>
                   </>
                 )}
-              </h2>
+              </Heading>
             </Reveal>
             <Reveal>
               <p className="mb-[30px] font-body text-[1.0625rem] font-light leading-[1.85] text-[#555] md:text-[1.15rem]">
