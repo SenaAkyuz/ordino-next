@@ -13,7 +13,7 @@ export const site = {
   // Tüm "Toplantı Planla" butonları ve /iletisim sayfasındaki ScheduleMeeting embed buradan beslenir
   meetingUrl: "https://meetings.hubspot.com/ordino",
 
-  email: "theordino.com",
+  email: "info@theordino.com",
   careersEmail: "careers@theordino.com",
   phone: "0212 996 71 47",
   phoneHref: "tel:+902129967147",

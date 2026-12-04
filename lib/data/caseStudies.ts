@@ -11,6 +11,11 @@ export const caseSlugs = [
   "anadolu-motor",
   "instyle",
   "inspera",
+  "segment",
+  "local-makers",
+  "risus-heroic",
+  "the-north-fox",
+  "midground",
 ] as const;
 
 export type CaseSlug = (typeof caseSlugs)[number];
@@ -104,5 +109,25 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     slug: "inspera",
     image: "/case-studies/inspera.webp",
     gradient: "linear-gradient(135deg, #1e3a5f 0%, #2c5282 50%, #4299e1 100%)",
+  },
+  {
+    slug: "segment",
+    gradient: "linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 50%, #6b5b4b 100%)",
+  },
+  {
+    slug: "local-makers",
+    gradient: "linear-gradient(135deg, #3b3a2a 0%, #6b6a4a 50%, #a89968 100%)",
+  },
+  {
+    slug: "risus-heroic",
+    gradient: "linear-gradient(135deg, #7a1f3d 0%, #b23a48 50%, #e07a5f 100%)",
+  },
+  {
+    slug: "the-north-fox",
+    gradient: "linear-gradient(135deg, #3e2723 0%, #6d4c41 50%, #a1887f 100%)",
+  },
+  {
+    slug: "midground",
+    gradient: "linear-gradient(135deg, #111111 0%, #333333 50%, #8a1c1c 100%)",
   },
 ];
