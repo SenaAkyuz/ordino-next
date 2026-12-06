@@ -11,6 +11,7 @@ import {
   type CaseStudy,
   type CaseStudyContent,
 } from "@/lib/data/caseStudies";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Params = { locale: Locale; slug: string };
 
@@ -45,6 +46,10 @@ export async function generateMetadata({
   return {
     title: t("detailTitleTemplate", { brand }),
     description: lead,
+    alternates: buildAlternates(locale, {
+      pathname: "/referanslar/[slug]",
+      params: { slug },
+    }),
   };
 }
 
@@ -97,7 +102,7 @@ export default async function CaseStudyDetailPage({
 
   return (
     <>
-      <CaseBlock data={study} />
+      <CaseBlock data={study} headingLevel="h1" />
       <PrevNextCase prev={prev} next={next} />
       <Cta
         title={t("cta.title")}
