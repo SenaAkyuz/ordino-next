@@ -11,6 +11,7 @@ import { PartnerLogos } from "@/components/sections/PartnerLogos";
 import { Cta } from "@/components/sections/Cta";
 import { leadership } from "@/lib/data/team";
 import { site } from "@/lib/data/site";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
+    alternates: buildAlternates(locale as Locale, "/hakkimizda"),
   };
 }
 
