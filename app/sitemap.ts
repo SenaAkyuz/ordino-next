@@ -3,6 +3,11 @@ import { caseStudiesConfig } from "@/lib/data/caseStudies";
 import { routing } from "@/i18n/routing";
 import { getPathname } from "@/i18n/navigation";
 import { getSitemapBlogEntries } from "@/lib/blog/getPosts";
+import {
+  serviceLandings,
+  landingLocales,
+  landingPathname,
+} from "@/lib/data/serviceLandings";
 
 const host = "https://www.theordino.com";
 
@@ -24,7 +29,6 @@ function entries(
   );
   return routing.locales.map((locale) => ({
     url: host + getPathname({ locale, href }),
-    lastModified: new Date(),
     changeFrequency,
     priority,
     alternates: { languages },
@@ -71,6 +75,26 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ),
   );
 
+  // Hizmet landing sayfalari: sadece icerigi olan diller listelenir.
+  const landingEntries: MetadataRoute.Sitemap = serviceLandings.flatMap(
+    (landing) => {
+      const locales = landingLocales(landing);
+      const href = {
+        pathname: landingPathname(landing),
+        params: { slug: landing.slug },
+      };
+      const languages = Object.fromEntries(
+        locales.map((l) => [l, host + getPathname({ locale: l, href })]),
+      );
+      return locales.map((l) => ({
+        url: host + getPathname({ locale: l, href }),
+        changeFrequency: "monthly" as const,
+        priority: 0.9,
+        alternates: { languages },
+      }));
+    },
+  );
+
   // Blog: URL kaynagi Sanity (yayinlanmis) + hardcoded, getSitemapBlogEntries ile.
   // TR her zaman, EN yalniz ceviri varsa; alternate'ler karsilikli (hreflang).
   const blogPosts = await getSitemapBlogEntries();
@@ -98,5 +122,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return urls;
   });
 
-  return [...staticEntries, ...caseStudyEntries, ...blogEntries];
+  return [
+    ...staticEntries,
+    ...landingEntries,
+    ...caseStudyEntries,
+    ...blogEntries,
+  ];
 }
