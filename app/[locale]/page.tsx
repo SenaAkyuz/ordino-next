@@ -12,6 +12,7 @@ import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { LatestWorks } from "@/components/sections/LatestWorks";
 import { MeetingCta } from "@/components/sections/MeetingCta";
 import { Cta } from "@/components/sections/Cta";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -23,9 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
-    alternates: {
-      canonical: "/",
-    },
+    alternates: buildAlternates(locale as Locale, "/"),
   };
 }
 
