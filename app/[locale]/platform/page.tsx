@@ -7,6 +7,7 @@ import { PlatformFeatures } from "@/components/sections/PlatformFeatures";
 import { AIEngine } from "@/components/sections/AIEngine";
 import { PlatformResults } from "@/components/sections/PlatformResults";
 import { PlatformFinalCta } from "@/components/sections/PlatformFinalCta";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
+    alternates: buildAlternates(locale as Locale, "/platform"),
   };
 }
 
