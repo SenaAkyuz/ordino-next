@@ -151,8 +151,8 @@ function PrivacyTr() {
       </ul>
       <p>
         Haklarınızı kullanmak için{" "}
-        <a href="mailto:theordino.com" className="text-accent hover:underline">
-          theordino.com
+        <a href="mailto:info@theordino.com" className="text-accent hover:underline">
+          info@theordino.com
         </a>{" "}
         adresine yazılı başvuruda bulunabilirsiniz.
       </p>
@@ -173,8 +173,8 @@ function PrivacyTr() {
       <h2>10. İletişim</h2>
       <p>
         Gizlilik politikamız hakkında sorularınız için:{" "}
-        <a href="mailto:theordino.com" className="text-accent hover:underline">
-          theordino.com
+        <a href="mailto:info@theordino.com" className="text-accent hover:underline">
+          info@theordino.com
         </a>
       </p>
     </>
@@ -282,8 +282,8 @@ function PrivacyEn() {
       </ul>
       <p>
         To exercise your rights, you can submit a written request to{" "}
-        <a href="mailto:theordino.com" className="text-accent hover:underline">
-          theordino.com
+        <a href="mailto:info@theordino.com" className="text-accent hover:underline">
+          info@theordino.com
         </a>
         .
       </p>
@@ -304,8 +304,8 @@ function PrivacyEn() {
       <h2>10. Contact</h2>
       <p>
         For questions about our privacy policy:{" "}
-        <a href="mailto:theordino.com" className="text-accent hover:underline">
-          theordino.com
+        <a href="mailto:info@theordino.com" className="text-accent hover:underline">
+          info@theordino.com
         </a>
       </p>
     </>
