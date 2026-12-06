@@ -177,8 +177,8 @@ function CookiesTr() {
       <h2>7. İletişim</h2>
       <p>
         Çerez politikamız hakkında sorularınız için:{" "}
-        <a href="mailto:theordino.com" className="text-accent hover:underline">
-          theordino.com
+        <a href="mailto:info@theordino.com" className="text-accent hover:underline">
+          info@theordino.com
         </a>
       </p>
     </>
@@ -313,8 +313,8 @@ function CookiesEn() {
       <h2>7. Contact</h2>
       <p>
         For questions about our cookie policy:{" "}
-        <a href="mailto:theordino.com" className="text-accent hover:underline">
-          theordino.com
+        <a href="mailto:info@theordino.com" className="text-accent hover:underline">
+          info@theordino.com
         </a>
       </p>
     </>
