@@ -12,18 +12,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   return locale === "en"
     ? {
-        title: "Alcove — Terms of Use",
+        title: "Photo Vault — Terms of Use",
         description:
-          "Terms of use for the Alcove mobile app, including Premium subscriptions, the free plan and your responsibilities for your vault.",
+          "Terms of use for the Photo Vault mobile app, including Premium subscriptions, the free plan and your responsibilities for your vault.",
       }
     : {
-        title: "Alcove — Kullanım Koşulları",
+        title: "Photo Vault — Kullanım Koşulları",
         description:
-          "Alcove mobil uygulamasının kullanım koşulları: Premium abonelikler, ücretsiz plan ve kasanıza ilişkin sorumluluklar.",
+          "Photo Vault mobil uygulamasının kullanım koşulları: Premium abonelikler, ücretsiz plan ve kasanıza ilişkin sorumluluklar.",
       };
 }
 
-export default async function AlcoveTermsPage({ params }: Props) {
+export default async function PhotoVaultTermsPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isEn = locale === "en";
@@ -31,13 +31,13 @@ export default async function AlcoveTermsPage({ params }: Props) {
   return (
     <>
       <PageHero
-        label={isEn ? "Alcove · Legal" : "Alcove · Yasal"}
+        label={isEn ? "Photo Vault · Legal" : "Photo Vault · Yasal"}
         title={isEn ? "Terms of" : "Kullanım"}
         emphasis={isEn ? "Use." : "Koşulları."}
         sub={
           isEn
-            ? "The rules for using Alcove and its Premium plans."
-            : "Alcove'u ve Premium planlarını kullanma kuralları."
+            ? "The rules for using Photo Vault and its Premium plans."
+            : "Photo Vault'u ve Premium planlarını kullanma kuralları."
         }
       />
       <section
@@ -63,9 +63,9 @@ function TermsTr() {
 
       <h2>1. Kabul</h2>
       <p>
-        Alcove mobil uygulamasını (“Uygulama”, “Alcove”) indirerek veya
+        Photo Vault mobil uygulamasını (“Uygulama”, “Photo Vault”) indirerek veya
         kullanarak bu Kullanım Koşulları’nı kabul etmiş olursunuz. Kabul
-        etmiyorsanız lütfen Uygulamayı kullanmayın. Alcove, Ordino (“biz”)
+        etmiyorsanız lütfen Uygulamayı kullanmayın. Photo Vault, Ordino (“biz”)
         tarafından geliştirilmektedir.
       </p>
       <p>
@@ -106,7 +106,7 @@ function TermsTr() {
       <h2>4. Ücretsiz Plan ve Premium</h2>
       <h3>4.1 Ücretsiz plan</h3>
       <p>
-        Alcove’un temel özellikleri ücretsizdir. Ücretsiz planda kasaya en
+        Photo Vault’un temel özellikleri ücretsizdir. Ücretsiz planda kasaya en
         fazla 150 öğe eklenebilir ve en fazla 3 albüm oluşturulabilir. Bu
         sınırlar uygulama içinde gösterilir ve ileride değişebilir.
       </p>
@@ -159,7 +159,7 @@ function TermsTr() {
 
       <h2>5. Fikri Mülkiyet</h2>
       <p>
-        Alcove uygulaması, adı, logosu, tasarımı ve yazılımı Ordino’ya aittir ve
+        Photo Vault uygulaması, adı, logosu, tasarımı ve yazılımı Ordino’ya aittir ve
         ilgili mevzuatla korunur. Kasaya eklediğiniz içerik size aittir.
       </p>
 
@@ -175,7 +175,7 @@ function TermsTr() {
         Mevzuatın izin verdiği ölçüde; unutulan PIN, parola veya kurtarma
         anahtarı, cihaz kaybı ya da arızası, yedek alınmaması veya üçüncü taraf
         depolama hizmetlerinden kaynaklanan veri kayıplarından sorumlu
-        değiliz. Her durumda toplam sorumluluğumuz, son 12 ayda Alcove için
+        değiliz. Her durumda toplam sorumluluğumuz, son 12 ayda Photo Vault için
         ödediğiniz tutarla sınırlıdır. Kast veya ağır ihmalden doğan
         sorumluluk ile mevzuat gereği sınırlandırılamayan sorumluluklar saklıdır.
       </p>
@@ -190,8 +190,8 @@ function TermsTr() {
       <h2>9. Gizlilik</h2>
       <p>
         Verilerinizin nasıl işlendiği{" "}
-        <Link href="/alcove/privacy" className={linkClass}>
-          Alcove Gizlilik Politikası
+        <Link href="/photo-vault/privacy" className={linkClass}>
+          Photo Vault Gizlilik Politikası
         </Link>
         ’nda açıklanmıştır.
       </p>
@@ -235,9 +235,9 @@ function TermsEn() {
 
       <h2>1. Acceptance</h2>
       <p>
-        By downloading or using the Alcove mobile application (the “App”,
-        “Alcove”) you agree to these Terms of Use. If you do not agree, please
-        do not use the App. Alcove is developed by Ordino (“we”).
+        By downloading or using the Photo Vault mobile application (the “App”,
+        “Photo Vault”) you agree to these Terms of Use. If you do not agree, please
+        do not use the App. Photo Vault is developed by Ordino (“we”).
       </p>
       <p>
         If you downloaded the App from the App Store, Apple’s standard Licensed
@@ -276,7 +276,7 @@ function TermsEn() {
       <h2>4. Free Plan and Premium</h2>
       <h3>4.1 Free plan</h3>
       <p>
-        Alcove’s core features are free. On the free plan you can add up to
+        Photo Vault’s core features are free. On the free plan you can add up to
         150 items and create up to 3 albums. These limits are shown in the App
         and may change in the future.
       </p>
@@ -329,7 +329,7 @@ function TermsEn() {
 
       <h2>5. Intellectual Property</h2>
       <p>
-        The Alcove app, its name, logo, design and software belong to Ordino
+        The Photo Vault app, its name, logo, design and software belong to Ordino
         and are protected by law. The content you add to your vault belongs to
         you.
       </p>
@@ -346,7 +346,7 @@ function TermsEn() {
         To the extent permitted by law, we are not liable for data loss caused
         by a forgotten PIN, password or recovery key, loss or failure of your
         device, missing backups, or third-party storage services. In any case,
-        our total liability is limited to the amount you paid for Alcove in
+        our total liability is limited to the amount you paid for Photo Vault in
         the previous 12 months. Liability for intent or gross negligence, and
         any liability that cannot be limited by law, is not affected.
       </p>
@@ -361,8 +361,8 @@ function TermsEn() {
       <h2>9. Privacy</h2>
       <p>
         How your data is handled is described in the{" "}
-        <Link href="/alcove/privacy" className={linkClass}>
-          Alcove Privacy Policy
+        <Link href="/photo-vault/privacy" className={linkClass}>
+          Photo Vault Privacy Policy
         </Link>
         .
       </p>

@@ -11,18 +11,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   return locale === "en"
     ? {
-        title: "Alcove — Privacy Policy",
+        title: "Photo Vault — Privacy Policy",
         description:
-          "Alcove privacy policy. Your photos, videos, documents and notes stay encrypted on your device; we have no account system and no servers that hold your content.",
+          "Photo Vault privacy policy. Your photos, videos, documents and notes stay encrypted on your device; we have no account system and no servers that hold your content.",
       }
     : {
-        title: "Alcove — Gizlilik Politikası",
+        title: "Photo Vault — Gizlilik Politikası",
         description:
-          "Alcove gizlilik politikası. Fotoğraf, video, belge ve notlarınız cihazınızda şifreli kalır; hesap sistemi ve içeriğinizi tutan sunucumuz yoktur.",
+          "Photo Vault gizlilik politikası. Fotoğraf, video, belge ve notlarınız cihazınızda şifreli kalır; hesap sistemi ve içeriğinizi tutan sunucumuz yoktur.",
       };
 }
 
-export default async function AlcovePrivacyPage({ params }: Props) {
+export default async function PhotoVaultPrivacyPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isEn = locale === "en";
@@ -30,13 +30,13 @@ export default async function AlcovePrivacyPage({ params }: Props) {
   return (
     <>
       <PageHero
-        label={isEn ? "Alcove · Legal" : "Alcove · Yasal"}
+        label={isEn ? "Photo Vault · Legal" : "Photo Vault · Yasal"}
         title={isEn ? "Privacy" : "Gizlilik"}
         emphasis={isEn ? "Policy." : "Politikası."}
         sub={
           isEn
-            ? "What Alcove keeps on your device, the little it sends, and why."
-            : "Alcove'un cihazınızda neyi sakladığı, çok az gönderdiği veriler ve nedenleri."
+            ? "What Photo Vault keeps on your device, the little it sends, and why."
+            : "Photo Vault'un cihazınızda neyi sakladığı, çok az gönderdiği veriler ve nedenleri."
         }
       />
       <section
@@ -62,14 +62,14 @@ function PrivacyTr() {
 
       <h2>1. Giriş</h2>
       <p>
-        Bu Gizlilik Politikası, Ordino (“biz”) tarafından geliştirilen Alcove
-        mobil uygulamasının (“Uygulama”, “Alcove”) iOS ve Android sürümlerinde
-        kişisel verilerin nasıl işlendiğini açıklar. Alcove; fotoğraf, video,
+        Bu Gizlilik Politikası, Ordino (“biz”) tarafından geliştirilen Photo Vault
+        mobil uygulamasının (“Uygulama”, “Photo Vault”) iOS ve Android sürümlerinde
+        kişisel verilerin nasıl işlendiğini açıklar. Photo Vault; fotoğraf, video,
         belge ve notlarınızı cihazınızda şifreli olarak saklayan bir kasa
         uygulamasıdır.
       </p>
       <p>
-        Kısaca: Alcove’da hesap oluşturulmaz, içeriğiniz bize ya da başka bir
+        Kısaca: Photo Vault’da hesap oluşturulmaz, içeriğiniz bize ya da başka bir
         sunucuya gönderilmez ve uygulamada reklam, analitik veya izleme
         (tracking) yoktur. İnternet bağlantısı yalnızca Premium satın alma ve
         abonelik doğrulaması için kullanılır.
@@ -89,7 +89,7 @@ function PrivacyTr() {
       <p>
         PIN’iniz, parolanız ve kurtarma anahtarınız hiçbir zaman cihaz dışına
         gönderilmez. Face ID, Touch ID veya parmak izi doğrulamasını işletim
-        sistemi yapar; biyometrik verileriniz Alcove’a veya bize iletilmez.
+        sistemi yapar; biyometrik verileriniz Photo Vault’a veya bize iletilmez.
       </p>
       <h3>2.3 Başarısız giriş kaydı</h3>
       <p>
@@ -165,7 +165,7 @@ function PrivacyTr() {
       </p>
       <p>
         Bir öğeyi dışa aktardığınızda veya paylaştığınızda, o öğe şifresiz
-        olarak seçtiğiniz uygulamaya veya galeriye aktarılır ve artık Alcove’un
+        olarak seçtiğiniz uygulamaya veya galeriye aktarılır ve artık Photo Vault’un
         koruması altında değildir.
       </p>
 
@@ -213,7 +213,7 @@ function PrivacyTr() {
 
       <h2>10. Çocukların Gizliliği</h2>
       <p>
-        Alcove çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
+        Photo Vault çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
         toplamaz.
       </p>
 
@@ -255,12 +255,12 @@ function PrivacyEn() {
       <h2>1. Introduction</h2>
       <p>
         This Privacy Policy explains how personal data is handled in the iOS
-        and Android versions of Alcove (the “App”), a mobile application
-        developed by Ordino (“we”). Alcove is a vault that keeps your photos,
+        and Android versions of Photo Vault (the “App”), a mobile application
+        developed by Ordino (“we”). Photo Vault is a vault that keeps your photos,
         videos, documents and notes encrypted on your device.
       </p>
       <p>
-        In short: Alcove has no accounts, your content is never sent to us or
+        In short: Photo Vault has no accounts, your content is never sent to us or
         to any server, and the App contains no ads, analytics or tracking. The
         App uses the internet only to process Premium purchases and verify
         subscriptions.
@@ -280,7 +280,7 @@ function PrivacyEn() {
       <p>
         Your PIN, password and recovery key never leave your device. Face ID,
         Touch ID or fingerprint checks are performed by the operating system;
-        biometric data is never shared with Alcove or with us.
+        biometric data is never shared with Photo Vault or with us.
       </p>
       <h3>2.3 Failed unlock log</h3>
       <p>
@@ -351,7 +351,7 @@ function PrivacyEn() {
       </p>
       <p>
         When you export or share an item, it is handed unencrypted to the app
-        or gallery you choose and is no longer protected by Alcove.
+        or gallery you choose and is no longer protected by Photo Vault.
       </p>
 
       <h2>6. Legal Basis and Purpose</h2>
@@ -397,7 +397,7 @@ function PrivacyEn() {
 
       <h2>10. Children’s Privacy</h2>
       <p>
-        Alcove is not directed to children and does not knowingly collect
+        Photo Vault is not directed to children and does not knowingly collect
         personal data from children.
       </p>
 
