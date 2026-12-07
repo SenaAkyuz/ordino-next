@@ -117,6 +117,27 @@ const LANDING_PARTNERS = [
     height: 60,
     className: "h-[24px] md:h-[28px]",
   },
+  {
+    name: "LinkedIn Marketing Partner",
+    logo: "/partners/linkedinMarketingPartner.webp",
+    width: 408,
+    height: 124,
+    className: "h-[30px] md:h-[36px]",
+  },
+  {
+    name: "Shopify Partners",
+    logo: "/partners/shopifyPartner.webp",
+    width: 541,
+    height: 91,
+    className: "h-[20px] md:h-[24px]",
+  },
+  {
+    name: "ikas Partner",
+    logo: "/partners/ikasPartner.webp",
+    width: 653,
+    height: 296,
+    className: "h-[30px] md:h-[36px]",
+  },
 ];
 
 const TR_MAP: Record<string, string> = {
@@ -402,9 +423,9 @@ export async function ServiceLandingView({
             </dl>
           </div>
 
-          <div className="mt-12 flex flex-col gap-5 border-t border-[#e5e5e5] pt-8 md:mt-14 md:flex-row md:items-center md:gap-14">
+          <div className="mt-12 flex flex-col gap-6 border-t border-[#e5e5e5] pt-8 md:mt-14">
             <p className={`${eyebrow} shrink-0`}>{ui.partners}</p>
-            <ul className="flex flex-wrap items-center gap-x-10 gap-y-5 md:gap-x-14">
+            <ul className="flex flex-wrap items-center gap-x-9 gap-y-6 lg:justify-between lg:gap-x-6">
               {LANDING_PARTNERS.map((p) => (
                 <li key={p.name}>
                   <Image
