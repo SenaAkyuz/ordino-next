@@ -24,6 +24,10 @@ type CaseShowcaseProps = {
   intro?: string;
   items: CaseShowcaseItem[];
   ctaLabel: string;
+  /** Hero'nun hemen altında kullanıldığında üst boşluğu daraltır. */
+  tight?: boolean;
+  /** Kartların altında görüşme çağrısı. */
+  cta?: { title: string; text: string; label: string; href: string };
 };
 
 function ArrowUpRight({ className }: { className?: string }) {
@@ -47,14 +51,28 @@ function ArrowUpRight({ className }: { className?: string }) {
  * Görsel hafif bir geçişle karartılır (açık görsellerde aydınlatılır),
  * böylece fotoğraf canlı kalır ve yazı okunur.
  */
-export function CaseShowcase({ id, title, intro, items, ctaLabel }: CaseShowcaseProps) {
+export function CaseShowcase({
+  id,
+  title,
+  intro,
+  items,
+  ctaLabel,
+  tight,
+  cta,
+}: CaseShowcaseProps) {
   return (
     <section
       id={id}
       data-theme="light"
-      className="scroll-mt-24 bg-white px-5 py-16 md:px-10 md:py-24 lg:px-20"
+      className={`scroll-mt-24 bg-white px-5 pb-16 md:px-10 md:pb-24 lg:px-20 ${
+        tight ? "pt-0" : "pt-16 md:pt-24"
+      }`}
     >
-      <div className="mx-auto max-w-[1200px]">
+      <div
+        className={`mx-auto max-w-[1200px] ${
+          tight ? "border-t border-[#e5e5e5] pt-12 md:pt-16" : ""
+        }`}
+      >
         <h2 className="font-display text-[2.2rem] font-light leading-[1.1] text-black md:text-[3rem]">
           {title}
         </h2>
@@ -173,6 +191,28 @@ export function CaseShowcase({ id, title, intro, items, ctaLabel }: CaseShowcase
             );
           })}
         </ul>
+
+        {cta && (
+          <div className="mt-6 flex flex-col items-start gap-6 rounded-[28px] bg-light-bg p-7 md:mt-8 md:flex-row md:items-center md:justify-between md:p-10">
+            <div>
+              <p className="font-display text-[1.6rem] font-light leading-snug text-black md:text-[2rem]">
+                {cta.title}
+              </p>
+              <p className="mt-2 font-body text-[0.98rem] font-light text-[#555]">
+                {cta.text}
+              </p>
+            </div>
+            <a
+              href={cta.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 items-center gap-2 rounded-[10em] border border-black bg-black px-7 py-3.5 font-body text-[0.95rem] font-medium text-white transition-[background,color] duration-300 hover:bg-transparent hover:text-black"
+            >
+              {cta.label}
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );
