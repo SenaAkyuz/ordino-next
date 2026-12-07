@@ -33,6 +33,8 @@ export type CaseStudyConfig = {
   cardTone?: "light" | "dark";
   /** Markanın canlı sitesi; referans kartına tıklanınca yeni sekmede açılır. */
   website?: string;
+  /** Fiziksel mağazalar (markanın kendi "Satış Noktaları" sayfasındaki bilgiyle). */
+  stores?: { name: string; area: string; maps: string; soon?: boolean }[];
   gradient: string;
 };
 
@@ -125,6 +127,19 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   {
     slug: "segment",
     website: "https://segmentofficial.com",
+    stores: [
+      {
+        name: "Koru Florya AVM",
+        area: "Florya, İstanbul",
+        maps: "https://www.google.com/maps/search/?api=1&query=Koru+Florya+AVM+Istanbul",
+      },
+      {
+        name: "İstanbul Finans Merkezi",
+        area: "Anadolu Yakası, İstanbul",
+        maps: "https://www.google.com/maps/search/?api=1&query=Istanbul+Finans+Merkezi",
+        soon: true,
+      },
+    ],
     image: "/case-studies/segment.webp",
     cardImage: "/case-studies/segment-card.webp",
     bannerImage: "/case-studies/segment-banner.webp",
@@ -136,6 +151,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/local-makers.webp",
     cardImage: "/case-studies/local-makers-card.webp",
     bannerImage: "/case-studies/local-makers-banner.webp",
+    cardFocus: "50% 12%",
     gradient: "linear-gradient(135deg, #3b3a2a 0%, #6b6a4a 50%, #a89968 100%)",
   },
   {
@@ -144,6 +160,8 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/risus-heroic.webp",
     cardImage: "/case-studies/risus-heroic-card.webp",
     bannerImage: "/case-studies/risus-heroic-banner.webp",
+    cardTone: "light",
+    cardFocus: "50% 0%",
     gradient: "linear-gradient(135deg, #7a1f3d 0%, #b23a48 50%, #e07a5f 100%)",
   },
   {
@@ -161,8 +179,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/midground.webp",
     cardImage: "/case-studies/midground-card.webp",
     bannerImage: "/case-studies/midground-banner.webp",
-    cardTone: "light",
-    cardFocus: "50% 0%",
+    cardFocus: "50% 30%",
     gradient: "linear-gradient(135deg, #111111 0%, #333333 50%, #8a1c1c 100%)",
   },
 ];
