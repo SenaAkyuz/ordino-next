@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -41,6 +42,8 @@ const UI: Record<
     cases: string;
     faq: string;
     caseLink: string;
+    visitSite: string;
+    partners: string;
     related: string;
     updated: string;
     inlineTitle: string;
@@ -55,6 +58,8 @@ const UI: Record<
     cases: "Referanslar",
     faq: "Sık sorulanlar",
     caseLink: "Vakayı incele",
+    visitSite: "Siteyi ziyaret et",
+    partners: "Resmi iş ortaklıklarımız",
     related: "İlgili hizmetler",
     updated: "Son güncelleme",
     inlineTitle: "Sizin için nasıl bir plan çıkar?",
@@ -69,6 +74,8 @@ const UI: Record<
     cases: "Case studies",
     faq: "FAQ",
     caseLink: "Read the case",
+    visitSite: "Visit the site",
+    partners: "Official partnerships",
     related: "Related services",
     updated: "Last updated",
     inlineTitle: "What would the plan look like for you?",
@@ -76,6 +83,31 @@ const UI: Record<
       "Let's look at your site and accounts together in a free intro call.",
   },
 };
+
+/** Hero'da gösterilen resmi iş ortaklığı rozetleri (yükseklik görsel dengeye göre). */
+const LANDING_PARTNERS = [
+  {
+    name: "Google Partner",
+    logo: "/partners/googlePartner.webp",
+    width: 203,
+    height: 143,
+    className: "h-[46px] md:h-[54px]",
+  },
+  {
+    name: "Meta Business Partner",
+    logo: "/partners/metaBusinessPartner.webp",
+    width: 312,
+    height: 129,
+    className: "h-[38px] md:h-[44px]",
+  },
+  {
+    name: "TikTok Marketing Partner",
+    logo: "/partners/tiktokBusinessPartner.webp",
+    width: 257,
+    height: 60,
+    className: "h-[24px] md:h-[28px]",
+  },
+];
 
 const TR_MAP: Record<string, string> = {
   ç: "c",
@@ -188,6 +220,7 @@ export async function ServiceLandingView({
       focus: cfg?.cardFocus,
       banner: cfg?.bannerImage,
       tone: cfg?.cardTone ?? "dark",
+      website: cfg?.website,
       gradient: cfg?.gradient ?? "#1a1a1a",
     };
   });
@@ -363,6 +396,22 @@ export async function ServiceLandingView({
             </dl>
           </div>
 
+          <div className="mt-12 flex flex-col gap-5 border-t border-[#e5e5e5] pt-8 md:mt-14 md:flex-row md:items-center md:gap-14">
+            <p className={`${eyebrow} shrink-0`}>{ui.partners}</p>
+            <ul className="flex flex-wrap items-center gap-x-10 gap-y-5 md:gap-x-14">
+              {LANDING_PARTNERS.map((p) => (
+                <li key={p.name}>
+                  <Image
+                    src={p.logo}
+                    alt={p.name}
+                    width={p.width}
+                    height={p.height}
+                    className={`w-auto ${p.className}`}
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -373,6 +422,7 @@ export async function ServiceLandingView({
           title={c.casesTitle}
           items={caseItems}
           ctaLabel={ui.caseLink}
+          siteLabel={ui.visitSite}
           tight
           cta={{
             title: ui.inlineTitle,
