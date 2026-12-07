@@ -4,7 +4,8 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { site } from "@/lib/data/site";
-import type { CaseStudyContent } from "@/lib/data/caseStudies";
+import { caseStudiesConfig, type CaseStudyContent } from "@/lib/data/caseStudies";
+import { CaseShowcase, type CaseShowcaseItem } from "@/components/sections/CaseShowcase";
 import {
   serviceLandings,
   getLanding,
@@ -177,6 +178,22 @@ export async function ServiceLandingView({
     slug: caseSlug,
     ...((tCases.raw as (key: string) => unknown)(caseSlug) as CaseStudyContent),
   }));
+
+  const caseItems: CaseShowcaseItem[] = cases.map((cs) => {
+    const cfg = caseStudiesConfig.find((x) => x.slug === cs.slug);
+    return {
+      slug: cs.slug,
+      brand: cs.brand,
+      sector: cs.sector,
+      description: cs.lead,
+      stats: cs.card?.stats ?? cs.stats.slice(0, 2),
+      image: cfg?.cardImage ?? cfg?.image,
+      focus: cfg?.cardFocus,
+      banner: cfg?.bannerImage,
+      tone: cfg?.cardTone ?? "dark",
+      gradient: cfg?.gradient ?? "#1a1a1a",
+    };
+  });
 
   const pageUrl = buildAlternates(locale, {
     pathname: landingPathname(landing),
@@ -509,60 +526,13 @@ export async function ServiceLandingView({
       </section>
 
       {/* REFERANSLAR */}
-      {cases.length > 0 && (
-        <section
+      {caseItems.length > 0 && (
+        <CaseShowcase
           id="referanslar"
-          data-theme="light"
-          className="scroll-mt-24 bg-light-bg px-5 py-16 md:px-10 md:py-24 lg:px-20"
-        >
-          <div className="mx-auto max-w-[1200px]">
-            <h2 className={`${h2Class} mb-12`}>{c.casesTitle}</h2>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {cases.map((cs) => (
-                <Link
-                  key={cs.slug}
-                  href={{
-                    pathname: "/referanslar/[slug]",
-                    params: { slug: cs.slug },
-                  }}
-                  className="group flex flex-col bg-white p-8 transition-shadow duration-300 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)]"
-                >
-                  <p className="font-body text-[0.85rem] font-medium uppercase tracking-[4px] text-black">
-                    {cs.brand}
-                  </p>
-                  <p className="mt-2 font-body text-[0.72rem] uppercase tracking-[2px] text-gray">
-                    {cs.sector}
-                  </p>
-                  <ul className="mt-6 space-y-4">
-                    {cs.stats.slice(0, 2).map((s) => (
-                      <li key={s.label}>
-                        <span className="block font-display text-[1.45rem] font-light leading-tight text-black">
-                          {s.value}
-                        </span>
-                        <span className="font-body text-[0.85rem] font-light text-[#555]">
-                          {s.label}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                  <ul className="mt-6 flex flex-wrap gap-2">
-                    {cs.featuredServices.slice(0, 3).map((service) => (
-                      <li
-                        key={service}
-                        className="rounded-[10em] border border-[#dcdcdc] px-3 py-1 font-body text-[0.72rem] font-light text-[#555]"
-                      >
-                        {service}
-                      </li>
-                    ))}
-                  </ul>
-                  <span className="mt-auto pt-8 font-body text-[0.85rem] text-accent group-hover:underline">
-                    {ui.caseLink} →
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+          title={c.casesTitle}
+          items={caseItems}
+          ctaLabel={ui.caseLink}
+        />
       )}
 
       {/* SSS */}
