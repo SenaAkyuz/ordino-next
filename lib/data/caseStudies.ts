@@ -23,6 +23,14 @@ export type CaseSlug = (typeof caseSlugs)[number];
 export type CaseStudyConfig = {
   slug: CaseSlug;
   image?: string;
+  /** Dikey (4:5) kart görseli; hizmet sayfalarındaki referans kartlarında kullanılır. Yoksa image. */
+  cardImage?: string;
+  /** Kart görselinin odak noktası (CSS object-position). */
+  cardFocus?: string;
+  /** Geniş (≈1.86:1) kart görseli; masaüstünde metin solda, konu sağda. */
+  bannerImage?: string;
+  /** Kart görseli açık zeminliyse "light": metin koyu yazılır. */
+  cardTone?: "light" | "dark";
   gradient: string;
 };
 
@@ -41,6 +49,8 @@ export type CaseStudy = {
   image?: string;
   gradient: string;
   stats: { value: string; label: string }[];
+  /** Referans kartında gösterilecek 2 kısa veri. Yüzdelik sonuçlar gelince buraya. */
+  card?: { stats: { value: string; label: string }[] };
   challenge: {
     head: string;
     headEm: string;
@@ -112,22 +122,40 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   },
   {
     slug: "segment",
+    image: "/case-studies/segment.webp",
+    cardImage: "/case-studies/segment-card.webp",
+    bannerImage: "/case-studies/segment-banner.webp",
     gradient: "linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 50%, #6b5b4b 100%)",
   },
   {
     slug: "local-makers",
+    image: "/case-studies/local-makers.webp",
+    cardImage: "/case-studies/local-makers-card.webp",
+    bannerImage: "/case-studies/local-makers-banner.webp",
     gradient: "linear-gradient(135deg, #3b3a2a 0%, #6b6a4a 50%, #a89968 100%)",
   },
   {
     slug: "risus-heroic",
+    image: "/case-studies/risus-heroic.webp",
+    cardImage: "/case-studies/risus-heroic-card.webp",
+    bannerImage: "/case-studies/risus-heroic-banner.webp",
     gradient: "linear-gradient(135deg, #7a1f3d 0%, #b23a48 50%, #e07a5f 100%)",
   },
   {
     slug: "the-north-fox",
+    image: "/case-studies/the-north-fox.webp",
+    cardImage: "/case-studies/the-north-fox-card.webp",
+    bannerImage: "/case-studies/the-north-fox-banner.webp",
+    cardFocus: "50% 40%",
     gradient: "linear-gradient(135deg, #3e2723 0%, #6d4c41 50%, #a1887f 100%)",
   },
   {
     slug: "midground",
+    image: "/case-studies/midground.webp",
+    cardImage: "/case-studies/midground-card.webp",
+    bannerImage: "/case-studies/midground-banner.webp",
+    cardTone: "light",
+    cardFocus: "50% 0%",
     gradient: "linear-gradient(135deg, #111111 0%, #333333 50%, #8a1c1c 100%)",
   },
 ];
