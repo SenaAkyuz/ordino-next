@@ -17,6 +17,7 @@ export type CaseShowcaseItem = {
   tone?: "light" | "dark";
   gradient: string;
   website?: string;
+  stores?: { name: string; area: string; maps: string; soon?: boolean }[];
 };
 
 type CaseShowcaseProps = {
@@ -27,6 +28,9 @@ type CaseShowcaseProps = {
   ctaLabel: string;
   /** Markanın sitesine giden buton metni. */
   siteLabel: string;
+  /** Mağaza satırı etiketleri. */
+  storesLabel?: string;
+  soonLabel?: string;
   /** Hero'nun hemen altında kullanıldığında üst boşluğu daraltır. */
   tight?: boolean;
   /** Kartların altında görüşme çağrısı. */
@@ -44,6 +48,21 @@ function ArrowUpRight({ className }: { className?: string }) {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
+    </svg>
+  );
+}
+
+function PinIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={className}>
+      <path
+        d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+      <circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" strokeWidth="1.7" />
     </svg>
   );
 }
@@ -67,6 +86,8 @@ export function CaseShowcase({
   items,
   ctaLabel,
   siteLabel,
+  storesLabel = "Mağazalar",
+  soonLabel = "Çok yakında",
   tight,
   cta,
 }: CaseShowcaseProps) {
@@ -204,6 +225,38 @@ export function CaseShowcase({
                           </div>
                         ))}
                       </dl>
+                    )}
+
+                    {item.stores && item.stores.length > 0 && (
+                      <div
+                        className={`pointer-events-auto mt-6 font-body text-[0.85rem] leading-snug ${
+                          light ? "text-black/75" : "text-white/85"
+                        }`}
+                      >
+                        <p className="mb-2 text-[0.68rem] uppercase tracking-[3px] opacity-70">
+                          {storesLabel}
+                        </p>
+                        <ul className="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:gap-x-7">
+                          {item.stores.map((st) => (
+                            <li key={st.name}>
+                              <a
+                                href={st.maps}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 underline-offset-4 hover:underline"
+                              >
+                                <PinIcon className="h-3.5 w-3.5 shrink-0" />
+                                <span>
+                                  {st.name}, {st.area}
+                                  {st.soon && (
+                                    <span className="ml-1.5 opacity-70">· {soonLabel}</span>
+                                  )}
+                                </span>
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     )}
 
                     <div className="pointer-events-auto mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
