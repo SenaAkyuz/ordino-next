@@ -151,6 +151,8 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/local-makers.webp",
     cardImage: "/case-studies/local-makers-card.webp",
     bannerImage: "/case-studies/local-makers-banner.webp",
+    cardTone: "light",
+    cardFocus: "50% 0%",
     gradient: "linear-gradient(135deg, #3b3a2a 0%, #6b6a4a 50%, #a89968 100%)",
   },
   {
