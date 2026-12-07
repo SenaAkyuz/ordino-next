@@ -151,7 +151,6 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/local-makers.webp",
     cardImage: "/case-studies/local-makers-card.webp",
     bannerImage: "/case-studies/local-makers-banner.webp",
-    cardFocus: "50% 12%",
     gradient: "linear-gradient(135deg, #3b3a2a 0%, #6b6a4a 50%, #a89968 100%)",
   },
   {
@@ -170,7 +169,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/the-north-fox.webp",
     cardImage: "/case-studies/the-north-fox-card.webp",
     bannerImage: "/case-studies/the-north-fox-banner.webp",
-    cardFocus: "50% 40%",
+    cardFocus: "50% 15%",
     gradient: "linear-gradient(135deg, #3e2723 0%, #6d4c41 50%, #a1887f 100%)",
   },
   {
@@ -179,7 +178,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
     image: "/case-studies/midground.webp",
     cardImage: "/case-studies/midground-card.webp",
     bannerImage: "/case-studies/midground-banner.webp",
-    cardFocus: "50% 30%",
+    cardFocus: "50% 15%",
     gradient: "linear-gradient(135deg, #111111 0%, #333333 50%, #8a1c1c 100%)",
   },
 ];
