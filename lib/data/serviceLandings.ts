@@ -94,7 +94,7 @@ export const serviceLandings: ServiceLanding[] = [
       "dijital reklam ajansı istanbul",
       "reklam ajansı istanbul",
     ],
-    cases: ["turizm-bakanligi", "turkish-technic", "yuva-maya", "segment", "midground", "marie-claire"],
+    cases: ["segment", "midground", "local-makers", "risus-heroic", "the-north-fox"],
     content: {
       tr: {
         metaTitle: "İstanbul Dijital Pazarlama Ajansı | Reklam ve SEO",
