@@ -44,6 +44,8 @@ const UI: Record<
     caseLink: string;
     visitSite: string;
     partners: string;
+    stores: string;
+    soon: string;
     related: string;
     updated: string;
     inlineTitle: string;
@@ -59,6 +61,8 @@ const UI: Record<
     faq: "Sık sorulanlar",
     caseLink: "Vakayı incele",
     visitSite: "Siteyi ziyaret et",
+    stores: "Mağazalar",
+    soon: "Çok yakında",
     partners: "Resmi iş ortaklıklarımız",
     related: "İlgili hizmetler",
     updated: "Son güncelleme",
@@ -75,6 +79,8 @@ const UI: Record<
     faq: "FAQ",
     caseLink: "Read the case",
     visitSite: "Visit the site",
+    stores: "Stores",
+    soon: "Coming soon",
     partners: "Official partnerships",
     related: "Related services",
     updated: "Last updated",
@@ -221,6 +227,7 @@ export async function ServiceLandingView({
       banner: cfg?.bannerImage,
       tone: cfg?.cardTone ?? "dark",
       website: cfg?.website,
+      stores: cfg?.stores,
       gradient: cfg?.gradient ?? "#1a1a1a",
     };
   });
@@ -423,6 +430,8 @@ export async function ServiceLandingView({
           items={caseItems}
           ctaLabel={ui.caseLink}
           siteLabel={ui.visitSite}
+          storesLabel={ui.stores}
+          soonLabel={ui.soon}
           tight
           cta={{
             title: ui.inlineTitle,
