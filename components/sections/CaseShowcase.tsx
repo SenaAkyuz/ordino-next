@@ -16,6 +16,7 @@ export type CaseShowcaseItem = {
   /** "light": görsel açık zeminli, metin koyu yazılır. */
   tone?: "light" | "dark";
   gradient: string;
+  website?: string;
 };
 
 type CaseShowcaseProps = {
@@ -24,6 +25,8 @@ type CaseShowcaseProps = {
   intro?: string;
   items: CaseShowcaseItem[];
   ctaLabel: string;
+  /** Markanın sitesine giden buton metni. */
+  siteLabel: string;
   /** Hero'nun hemen altında kullanıldığında üst boşluğu daraltır. */
   tight?: boolean;
   /** Kartların altında görüşme çağrısı. */
@@ -45,6 +48,12 @@ function ArrowUpRight({ className }: { className?: string }) {
   );
 }
 
+const primaryBtn =
+  "inline-flex items-center gap-2 rounded-[10em] bg-accent px-7 py-3.5 font-body text-[0.95rem] font-medium text-white transition-[background,color] duration-300 hover:bg-white hover:text-black";
+
+const cornerClass =
+  "absolute right-5 top-5 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white transition-transform duration-300 group-hover:rotate-45 md:right-7 md:top-7 md:h-14 md:w-14";
+
 /**
  * Referans vakaları: alt alta, görselin tüm kartı kapladığı büyük kartlar.
  * Metin görselin üzerinde; masaüstünde solda, mobilde altta durur.
@@ -57,6 +66,7 @@ export function CaseShowcase({
   intro,
   items,
   ctaLabel,
+  siteLabel,
   tight,
   cta,
 }: CaseShowcaseProps) {
@@ -70,7 +80,7 @@ export function CaseShowcase({
     >
       <div
         className={`mx-auto max-w-[1200px] ${
-          tight ? "border-t border-[#e5e5e5] pt-12 md:pt-16" : ""
+          tight ? "pt-2 md:pt-4" : ""
         }`}
       >
         <h2 className="font-display text-[2.2rem] font-light leading-[1.1] text-black md:text-[3rem]">
@@ -129,16 +139,36 @@ export function CaseShowcase({
                     }`}
                   />
 
-                  <Link
-                    href={href}
-                    tabIndex={-1}
-                    aria-hidden="true"
-                    className="absolute right-5 top-5 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white transition-transform duration-300 group-hover:rotate-45 md:right-7 md:top-7 md:h-14 md:w-14"
-                  >
-                    <ArrowUpRight className="h-5 w-5 md:h-6 md:w-6" />
-                  </Link>
+                  {/* Kartın tamamı markanın sitesine gider (yeni sekme) */}
+                  {item.website && (
+                    <a
+                      href={item.website}
+                      target="_blank"
+                      rel="noopener"
+                      tabIndex={-1}
+                      aria-hidden="true"
+                      className="absolute inset-0 cursor-pointer"
+                    />
+                  )}
 
-                  <div className="absolute inset-x-0 bottom-0 flex flex-col p-6 md:p-10 lg:inset-y-0 lg:right-auto lg:w-[58%] lg:justify-end lg:p-14">
+                  {item.website ? (
+                    <a
+                      href={item.website}
+                      target="_blank"
+                      rel="noopener"
+                      tabIndex={-1}
+                      aria-hidden="true"
+                      className={cornerClass}
+                    >
+                      <ArrowUpRight className="h-5 w-5 md:h-6 md:w-6" />
+                    </a>
+                  ) : (
+                    <Link href={href} tabIndex={-1} aria-hidden="true" className={cornerClass}>
+                      <ArrowUpRight className="h-5 w-5 md:h-6 md:w-6" />
+                    </Link>
+                  )}
+
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-col p-6 md:p-10 lg:inset-y-0 lg:right-auto lg:w-[58%] lg:justify-end lg:p-14">
                     <p
                       className={`font-body text-[0.72rem] uppercase tracking-[3px] ${
                         light ? "text-black/55" : "text-white/70"
@@ -176,13 +206,31 @@ export function CaseShowcase({
                       </dl>
                     )}
 
-                    <div className="mt-8">
+                    <div className="pointer-events-auto mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
+                      {item.website && (
+                        <a
+                          href={item.website}
+                          target="_blank"
+                          rel="noopener"
+                          className={primaryBtn}
+                        >
+                          {siteLabel}
+                          <span className="sr-only"> ({item.brand})</span>
+                          <ArrowUpRight className="h-4 w-4" />
+                        </a>
+                      )}
                       <Link
                         href={href}
-                        className="inline-flex items-center gap-2 rounded-[10em] bg-accent px-7 py-3.5 font-body text-[0.95rem] font-medium text-white transition-[background,color] duration-300 hover:bg-white hover:text-black"
+                        className={
+                          item.website
+                            ? `font-body text-[0.95rem] font-medium underline decoration-1 underline-offset-[6px] transition-opacity hover:opacity-70 ${
+                                light ? "text-black" : "text-white"
+                              }`
+                            : primaryBtn
+                        }
                       >
                         {ctaLabel}
-                        <ArrowUpRight className="h-4 w-4" />
+                        {!item.website && <ArrowUpRight className="h-4 w-4" />}
                       </Link>
                     </div>
                   </div>
