@@ -11,6 +11,7 @@ import { WorkHero } from "@/components/sections/WorkHero";
 import { PortfolioGrid } from "@/components/sections/PortfolioGrid";
 import { AnalyticsBlock } from "@/components/sections/AnalyticsBlock";
 import { Cta } from "@/components/sections/Cta";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
+    alternates: buildAlternates(locale as Locale, "/calisma"),
   };
 }
 

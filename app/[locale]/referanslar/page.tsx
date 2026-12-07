@@ -8,6 +8,7 @@ import { PageHero } from "@/components/sections/PageHero";
 import { Cta } from "@/components/sections/Cta";
 import { Reveal } from "@/components/ui/Reveal";
 import { caseStudiesConfig } from "@/lib/data/caseStudies";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
+    alternates: buildAlternates(locale as Locale, "/referanslar"),
   };
 }
 

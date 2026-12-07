@@ -18,7 +18,7 @@ export function WhatWeDo({ eyebrow, title }: WhatWeDoProps) {
           </p>
         </Reveal>
         <Reveal>
-          <h1
+          <h2
             className="font-display text-[clamp(2rem,3.8vw,3.6rem)] font-light leading-[1.15] tracking-[-0.5px] text-white [&_em]:italic [&_em]:font-normal"
             dangerouslySetInnerHTML={{ __html: title }}
           />

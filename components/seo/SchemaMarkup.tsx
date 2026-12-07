@@ -27,7 +27,7 @@ export function SchemaMarkup() {
         "@type": "ContactPoint",
         telephone: "+90-212-996-71-47",
         contactType: "customer service",
-        email: "theordino.com",
+        email: "info@theordino.com",
         availableLanguage: ["Turkish", "English"],
         areaServed: ["TR", "GB", "US"],
       },
@@ -43,7 +43,7 @@ export function SchemaMarkup() {
     image: "https://www.theordino.com/og.jpg",
     url: "https://www.theordino.com",
     telephone: "+90-212-996-71-47",
-    email: "theordino.com",
+    email: "info@theordino.com",
     priceRange: "$$$",
     address: {
       "@type": "PostalAddress",

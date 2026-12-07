@@ -1,10 +1,12 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/ui/Reveal";
 import type { ServiceDetail as ServiceDetailData } from "@/lib/data/services";
+import { landingForAccordion } from "@/lib/data/serviceLandings";
+import type { Locale } from "@/i18n/routing";
 
 type ServicesAccordionProps = {
   details: ServiceDetailData[];
@@ -12,6 +14,7 @@ type ServicesAccordionProps = {
 
 export function ServicesAccordion({ details }: ServicesAccordionProps) {
   const t = useTranslations("services");
+  const locale = useLocale() as Locale;
   const [activeIndex, setActiveIndex] = useState<number>(0);
 
   useEffect(() => {
@@ -145,6 +148,19 @@ export function ServicesAccordion({ details }: ServicesAccordionProps) {
                               </li>
                             ))}
                           </ul>
+                          {landingForAccordion(detail.slug)?.content[locale] && (
+                            <Link
+                              href={{
+                                pathname: "/hizmetler/[slug]",
+                                params: {
+                                  slug: landingForAccordion(detail.slug)!.slug,
+                                },
+                              }}
+                              className="mr-3 mt-8 inline-block rounded-[10em] border border-black px-7 py-3 font-body text-[0.85rem] text-black transition-[background,color] duration-300 hover:bg-black hover:text-white"
+                            >
+                              {landingForAccordion(detail.slug)!.content[locale]!.label} →
+                            </Link>
+                          )}
                           <Link
                             href="/iletisim"
                             className="mt-8 inline-block rounded-[10em] border border-black bg-black px-7 py-3 font-body text-[0.85rem] text-white transition-[background,color] duration-300 hover:bg-transparent hover:text-black"

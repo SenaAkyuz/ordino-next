@@ -1436,6 +1436,216 @@
           "Her birim için ayrı kitle stratejisi kurarken markanın özgün sesini her kampanyada koruyoruz. Etkinlik takviminin temposuna uygun esnek planlama yapıyoruz."
         ]
       }
+    },
+    "segment": {
+      "num": "Referans 13",
+      "brand": "SEGMENT",
+      "sector": "Moda / Lüks E-ticaret",
+      "title": "Segment'in Shopify mağazasında",
+      "titleEm": "SEO, e-ticaret ve dijital pazarlama",
+      "titleTail": "tek ekipten.",
+      "titleEm2": "",
+      "lead": "Lüks kadın giyim markası Segment'in Shopify mağazası için e-ticaret SEO'sunu, mağaza optimizasyonunu ve Google ile Meta reklamlarını birlikte yürütüyoruz. Koleksiyon ve ürün sayfalarının arama yapısından ürün kataloğu ve dönüşüm takibine kadar dijital satış altyapısının tamamı aynı ekipte.",
+      "brandIntro": "Segment; palto, ceket, takım, elbise ve aksesuar koleksiyonlarıyla lüks kadın giyim segmentinde konumlanan bir Türk markası. Satışlarını Shopify altyapısındaki kendi mağazasından ve fiziksel mağazalarından yapıyor.",
+      "featuredServices": [
+        "E-ticaret SEO (Shopify)",
+        "Shopify Mağaza Optimizasyonu",
+        "Google Ads ve Meta Reklam Yönetimi",
+        "Ürün Kataloğu ve Dönüşüm Takibi"
+      ],
+      "stats": [
+        { "value": "Shopify", "label": "E-ticaret Altyapısı" },
+        { "value": "SEO + E-ticaret + Reklam", "label": "Tek Ekipten Yönetim" },
+        { "value": "Lüks", "label": "Kadın Giyim Hedef Kitlesi" }
+      ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-ticaret altyapısı"},
+          {"value": "Google + Meta", "label": "Reklam yönetimi"}
+        ]
+      },
+      "challenge": {
+        "head": "Lüks modada",
+        "headEm": "organik ve ücretli trafiğin ortak planı.",
+        "paragraphs": [
+          "Yüksek fiyatlı moda ürünlerinde müşteri satın almadan önce markayı birkaç kez arar ve birkaç kez reklamla karşılaşır. Shopify mağazalarında koleksiyon ve ürün sayfaları çoğu zaman arama motorları için yapılandırılmamış olur; reklam tarafında ise katalog ve dönüşüm takibi eksikse hangi kampanyanın satış getirdiği görülemez. SEO, mağaza ve reklamın ayrı ekiplerde olması bu boşlukları büyütür."
+        ]
+      },
+      "solution": {
+        "head": "SEO, Shopify ve reklam",
+        "headEm": "tek plandan.",
+        "paragraphs": [
+          "Koleksiyon ve ürün sayfalarının başlık, açıklama ve ürün schema yapısını kurduk; site hızını ve mobil deneyimi reklam landing page'i olarak ele aldık. Shopify üzerinden ürün kataloğunu ve sepete ekleme, satın alma gibi dönüşüm olaylarını reklam platformlarına bağlıyor; Google ve Meta'da lüks kadın hedef kitlesine yönelik kampanyaları yönetiyoruz. Hangi ürün ve koleksiyonun organikte, hangisinin reklamda öne çıkacağına tek plandan karar veriyoruz."
+        ]
+      }
+    },
+    "local-makers": {
+      "num": "Referans 14",
+      "brand": "LOCAL MAKERS",
+      "sector": "Perakende / Yerel Üretim",
+      "title": "Local Makers'ın Shopify mağazasında",
+      "titleEm": "SEO, e-ticaret ve dijital pazarlama",
+      "titleTail": "çok üreticili yapıya göre.",
+      "titleEm2": "",
+      "lead": "Yerel üreticileri tek çatı altında toplayan Local Makers'ın Shopify mağazası için SEO'yu, e-ticaret yönetimini ve dijital pazarlamayı yürütüyoruz. Çok sayıda üretici ve ürün kategorisini hem arama motorlarının hem alıcının anlayacağı bir yapıya oturtuyoruz.",
+      "brandIntro": "Local Makers; bilinçli tüketim, yerel üretim ve el emeği değerleri etrafında bir araya gelen üreticilerin platformu ve İstanbul Çukurcuma'daki mağazası. Farklı alanlardan üreticilerin ürünlerini tek bir markanın altında sunuyor.",
+      "featuredServices": [
+        "E-ticaret SEO (Shopify)",
+        "Shopify Dijital Pazarlama",
+        "Kategori ve Üretici Sayfa Yapısı",
+        "Yerel SEO"
+      ],
+      "stats": [
+        { "value": "Shopify", "label": "E-ticaret Altyapısı" },
+        { "value": "Çok Üreticili", "label": "Kategori ve Marka Yapısı" },
+        { "value": "Çukurcuma", "label": "Mağaza ve Harita Görünürlüğü" }
+      ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-ticaret altyapısı"},
+          {"value": "Çok üreticili", "label": "Kategori ve marka yapısı"}
+        ]
+      },
+      "challenge": {
+        "head": "Çok üreticili bir mağazada",
+        "headEm": "arama ve satış yapısı.",
+        "paragraphs": [
+          "Onlarca üreticinin ürünü aynı sitede olduğunda en büyük sorun, hangi sayfanın hangi aramaya ve hangi kampanyaya karşılık geldiğinin belirsizleşmesidir. Üretici, kategori ve ürün sayfaları birbirinin yerine geçmeye başlar; hiçbiri sıralama almaz, reklam trafiği de doğru sayfaya inmez."
+        ]
+      },
+      "solution": {
+        "head": "Kategori, üretici ve ürün için",
+        "headEm": "net bir hiyerarşi.",
+        "paragraphs": [
+          "Aranan konuları çıkarıp her birini tek bir sayfaya eşledik: kategori sayfaları genel aramalar, üretici sayfaları marka aramaları, ürün sayfaları ürün aramaları için. Teknik SEO denetimiyle tarama ve dizin sorunlarını giderdik; Çukurcuma mağazası için yerel SEO ve harita görünürlüğü çalışması yürüttük. Dijital pazarlama tarafında kampanyaları bu sayfa yapısına göre kurguluyoruz."
+        ]
+      }
+    },
+    "risus-heroic": {
+      "num": "Referans 15",
+      "brand": "RISUS HEROIC",
+      "sector": "Yavaş Moda / E-ticaret",
+      "title": "Risus Heroic için Shopify üzerinde",
+      "titleEm": "SEO, e-ticaret ve dijital pazarlama.",
+      "titleTail": "",
+      "titleEm2": "",
+      "lead": "Geleneksel pazen desenlerini modern çantalara taşıyan yavaş moda markası Risus Heroic'in Shopify mağazası için SEO'yu, e-ticaret yönetimini ve dijital pazarlamayı yürütüyoruz. Markanın kendi mağazası ile Local Makers'taki koleksiyonunun aramalarda birbirini desteklemesini sağlıyoruz.",
+      "brandIntro": "Risus Heroic, geleneksel pazen desenlerini ve renklerini tote çanta, laptop kılıfı ve aksesuarlarla günlük hayata taşıyan bir yavaş moda markası. Desenleri kurucusu İpek Yücesoy çiziyor; ürünler kendi sitesinden ve Local Makers'tan satılıyor.",
+      "featuredServices": [
+        "E-ticaret SEO (Shopify)",
+        "Shopify Dijital Pazarlama",
+        "Ürün ve Koleksiyon Sayfaları",
+        "Marka Görünürlüğü"
+      ],
+      "stats": [
+        { "value": "Shopify", "label": "E-ticaret Altyapısı" },
+        { "value": "2 Kanal", "label": "Kendi Mağazası + Local Makers" },
+        { "value": "Yavaş Moda", "label": "Marka Konumu" }
+      ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-ticaret altyapısı"},
+          {"value": "2 kanal", "label": "Kendi mağazası + Local Makers"}
+        ]
+      },
+      "challenge": {
+        "head": "Niş bir markada",
+        "headEm": "aramada bulunabilirlik.",
+        "paragraphs": [
+          "Yavaş moda markalarında ürün sayısı az, hikâye güçlüdür; ancak arama motorları hikâyeyi değil sayfa yapısını okur. Marka iki kanalda satış yaptığında (kendi sitesi ve Local Makers), aynı ürünün iki ayrı URL'de yaşaması hangi sayfanın sıralama alacağını belirsizleştirir."
+        ]
+      },
+      "solution": {
+        "head": "Her ürün için",
+        "headEm": "tek bir ana sayfa.",
+        "paragraphs": [
+          "Ürün ve koleksiyon sayfalarının başlık, açıklama ve ürün verisini düzenledik; markanın kendi sitesini ana kaynak, Local Makers koleksiyonunu destekleyici kanal olarak konumlandırdık. Marka hikâyesini (geleneksel desen, el çizimi, sürdürülebilir üretim) arama motorlarının okuyabileceği sayfa metnine çevirdik; dijital pazarlamayı bu hikâyenin üzerine kurduk."
+        ]
+      }
+    },
+    "the-north-fox": {
+      "num": "Referans 16",
+      "brand": "THE NORTH FOX",
+      "sector": "El Yapımı Deri / Atölye",
+      "title": "The North Fox için atölyeden online mağazaya",
+      "titleEm": "SEO, e-ticaret ve dijital pazarlama.",
+      "titleTail": "",
+      "titleEm2": "",
+      "lead": "Çukurcuma'daki deri atölyesi The North Fox için SEO'yu, e-ticaret yönetimini ve dijital pazarlamayı yürütüyoruz. Atölyenin harita ve yerel aramalardaki görünürlüğü ile online mağazanın satışı aynı planda ele alınıyor.",
+      "brandIntro": "The North Fox, iç mimar Ezgi Çoban ve çevre mühendisi Yağmur Çoban tarafından kurulan, İstanbul Çukurcuma'da üreten bir el yapımı deri atölyesi. Çanta, cüzdan, laptop kılıfı, anahtarlık ve kırtasiye ürünleri üretiyor; Homo Faber rehberinde listelenen zanaatkârlardan.",
+      "featuredServices": [
+        "E-ticaret SEO",
+        "Dijital Pazarlama",
+        "Yerel SEO ve Harita Görünürlüğü",
+        "Ürün Sayfası Yapısı"
+      ],
+      "stats": [
+        { "value": "Çukurcuma", "label": "Atölye ve Mağaza" },
+        { "value": "El Yapımı", "label": "Deri Ürünler" },
+        { "value": "Yerel + Online", "label": "Tek Plan" }
+      ],
+      "card": {
+        "stats": [
+          {"value": "Çukurcuma", "label": "Atölye ve mağaza"},
+          {"value": "El yapımı", "label": "Deri ürünler"}
+        ]
+      },
+      "challenge": {
+        "head": "Atölye ile",
+        "headEm": "online mağazanın ayrı dünyaları.",
+        "paragraphs": [
+          "Fiziksel atölyesi olan zanaat markalarında iki ayrı arama vardır: Çukurcuma'ya gelen ziyaretçinin harita araması ve online alıcının ürün araması. Çoğu atölye birine odaklanır, diğeri boş kalır."
+        ]
+      },
+      "solution": {
+        "head": "Harita, atölye ve ürün sayfaları",
+        "headEm": "birbirine bağlı.",
+        "paragraphs": [
+          "Google Business Profile ve yerel yapısal veriyle atölyenin harita görünürlüğünü kurduk; online mağazada ürün ve kategori sayfalarını arama yapısına oturttuk. Atölye sayfası ile ürün sayfalarını iç linklerle bağlayarak her iki aramanın da aynı siteye gelmesini sağladık; dijital pazarlamada atölye ziyaretini ve online satışı birlikte hedefliyoruz."
+        ]
+      }
+    },
+    "midground": {
+      "num": "Referans 17",
+      "brand": "MIDGROUND",
+      "sector": "Sokak Giyimi / E-ticaret",
+      "title": "Midground için",
+      "titleEm": "e-ticaret sitesi, SEO ve dijital pazarlama",
+      "titleTail": "tek ekipten.",
+      "titleEm2": "",
+      "lead": "Sokak giyimi markası Midground'un ikas altyapısındaki e-ticaret sitesini tasarladık; SEO'sunu ve dijital pazarlamasını yürütüyoruz. Markanın kendi koleksiyonlarının yanında GSStore x Midground gibi iş birliği koleksiyonlarının aramalarda görünür olması bu çalışmanın parçası.",
+      "brandIntro": "Midground, karşıtlıkların gücünden ilham alan bir sokak giyimi markası. Kadın, erkek ve unisex koleksiyonlarının yanında Galatasaray'ın resmi mağazası GSStore ile ortak bir koleksiyon ve tasarımcı iş birlikleri yayınlıyor.",
+      "featuredServices": [
+        "E-ticaret Sitesi Tasarımı (ikas)",
+        "E-ticaret SEO",
+        "Dijital Pazarlama",
+        "İş Birliği Koleksiyon Sayfaları"
+      ],
+      "stats": [
+        { "value": "ikas", "label": "E-ticaret Altyapısı" },
+        { "value": "GSStore x Midground", "label": "İş Birliği Koleksiyonu" },
+        { "value": "Tasarım + SEO + Pazarlama", "label": "Tek Ekipten" }
+      ],
+      "card": {
+        "stats": [
+          {"value": "ikas", "label": "E-ticaret altyapısı"},
+          {"value": "GSStore", "label": "İş birliği koleksiyonu"}
+        ]
+      },
+      "challenge": {
+        "head": "İş birliği koleksiyonlarında",
+        "headEm": "görünürlük paylaşımı.",
+        "paragraphs": [
+          "Bir marka büyük bir partnerle (burada GSStore) ortak koleksiyon çıkardığında, aramanın tamamını partner alır; markanın kendi sitesi görünmez kalır. Midground'un hem kendi koleksiyonlarında hem de iş birliği aramalarında bulunması, sitenin de bu trafiği satışa çevirecek şekilde tasarlanması gerekiyordu."
+        ]
+      },
+      "solution": {
+        "head": "Site tasarımı ve koleksiyon sayfaları",
+        "headEm": "arama niyetine göre.",
+        "paragraphs": [
+          "Siteyi ikas üzerinde tasarladık; kendi koleksiyonları, tasarımcı iş birlikleri ve GSStore koleksiyonu için ayrı koleksiyon sayfaları kurduk. Her birinin başlık, açıklama ve ürün verisini ilgili aramalara göre yazdık; teknik SEO denetimiyle tarama ve dizin sorunlarını giderdik. Dijital pazarlamada koleksiyon lansmanlarını bu sayfalara yönlendiriyoruz."
+        ]
+      }
     }
   },
   "team": {

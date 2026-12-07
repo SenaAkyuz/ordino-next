@@ -8,6 +8,7 @@ import { ScheduleMeeting } from "@/components/sections/ScheduleMeeting";
 import { PowerSection } from "@/components/sections/PowerSection";
 import { Cta } from "@/components/sections/Cta";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("title"),
     description: t("description"),
+    alternates: buildAlternates(locale as Locale, "/iletisim"),
   };
 }
 
@@ -51,7 +53,7 @@ export default async function IletisimPage({ params }: Props) {
         title={tBottom("title")}
         emphasis={tBottom("emphasis")}
         buttonLabel={tBottom("button")}
-        href="mailto:theordino.com"
+        href="mailto:info@theordino.com"
       />
     </>
   );

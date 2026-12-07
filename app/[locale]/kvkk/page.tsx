@@ -167,10 +167,10 @@ function KvkkTr() {
         <li>
           E-posta ile:{" "}
           <a
-            href="mailto:theordino.com"
+            href="mailto:info@theordino.com"
             className="text-accent hover:underline"
           >
-            theordino.com
+            info@theordino.com
           </a>
         </li>
         <li>Yazılı olarak: Ferko Signature Plaza, Şişli, İstanbul</li>
@@ -299,10 +299,10 @@ function KvkkEn() {
         <li>
           By email:{" "}
           <a
-            href="mailto:theordino.com"
+            href="mailto:info@theordino.com"
             className="text-accent hover:underline"
           >
-            theordino.com
+            info@theordino.com
           </a>
         </li>
         <li>
