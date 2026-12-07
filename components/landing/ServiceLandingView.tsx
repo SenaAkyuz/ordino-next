@@ -7,6 +7,7 @@ import type { Locale } from "@/i18n/routing";
 import { site } from "@/lib/data/site";
 import { caseStudiesConfig, type CaseStudyContent } from "@/lib/data/caseStudies";
 import { CaseShowcase, type CaseShowcaseItem } from "@/components/sections/CaseShowcase";
+import { LandingLeadForm } from "@/components/landing/LandingLeadForm";
 import {
   serviceLandings,
   getLanding,
@@ -42,6 +43,7 @@ const UI: Record<
     cases: string;
     faq: string;
     caseLink: string;
+    getProposal: string;
     visitSite: string;
     partners: string;
     stores: string;
@@ -60,6 +62,7 @@ const UI: Record<
     cases: "Referanslar",
     faq: "Sık sorulanlar",
     caseLink: "Vakayı incele",
+    getProposal: "Teklif al",
     visitSite: "Siteyi ziyaret et",
     stores: "Mağazalar",
     soon: "Çok yakında",
@@ -78,6 +81,7 @@ const UI: Record<
     cases: "Case studies",
     faq: "FAQ",
     caseLink: "Read the case",
+    getProposal: "Get a proposal",
     visitSite: "Visit the site",
     stores: "Stores",
     soon: "Coming soon",
@@ -370,13 +374,8 @@ export async function ServiceLandingView({
                 {c.intro[0]}
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
-                <a
-                  href={site.meetingUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={btnPrimary}
-                >
-                  {tNav("ctaLabel")}
+                <a href="#teklif" className={btnPrimary}>
+                  {ui.getProposal}
                 </a>
                 {cases.length > 0 && (
                   <a href="#referanslar" className={btnSecondary}>
@@ -436,11 +435,14 @@ export async function ServiceLandingView({
           cta={{
             title: ui.inlineTitle,
             text: ui.inlineText,
-            label: tNav("ctaLabel"),
-            href: site.meetingUrl,
+            label: ui.getProposal,
+            href: "#teklif",
           }}
         />
       )}
+
+      {/* TEKLİF FORMU: reklam dönüşümü (teşekkür sayfasında Google Ads etiketi) */}
+      <LandingLeadForm locale={locale === "en" ? "en" : "tr"} pageLabel={c.label} />
 
       {/* REHBER: soru basliklari + sayfa ici gezinme */}
       <section

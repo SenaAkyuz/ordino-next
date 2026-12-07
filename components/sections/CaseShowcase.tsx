@@ -305,8 +305,9 @@ export function CaseShowcase({
             </div>
             <a
               href={cta.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(cta.href.startsWith("#")
+                ? {}
+                : { target: "_blank", rel: "noopener noreferrer" })}
               className="inline-flex shrink-0 items-center gap-2 rounded-[10em] border border-black bg-black px-7 py-3.5 font-body text-[0.95rem] font-medium text-white transition-[background,color] duration-300 hover:bg-transparent hover:text-black"
             >
               {cta.label}
