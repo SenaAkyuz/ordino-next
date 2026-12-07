@@ -37,7 +37,6 @@ const UI: Record<
     home: string;
     toc: string;
     seeCases: string;
-    brands: string;
     scope: string;
     cases: string;
     faq: string;
@@ -52,7 +51,6 @@ const UI: Record<
     home: "Ordino",
     toc: "Bu sayfada",
     seeCases: "Referansları gör",
-    brands: "Bu alanda birlikte çalıştığımız markalar",
     scope: "Hizmet kapsamı",
     cases: "Referanslar",
     faq: "Sık sorulanlar",
@@ -67,7 +65,6 @@ const UI: Record<
     home: "Ordino",
     toc: "On this page",
     seeCases: "See case studies",
-    brands: "Brands we work with in this area",
     scope: "What's included",
     cases: "Case studies",
     faq: "FAQ",
@@ -366,28 +363,25 @@ export async function ServiceLandingView({
             </dl>
           </div>
 
-          {cases.length > 0 && (
-            <div className="mt-14 border-t border-[#e5e5e5] pt-8 md:mt-20">
-              <p className={eyebrow}>{ui.brands}</p>
-              <ul className="mt-5 flex flex-wrap gap-x-10 gap-y-3">
-                {cases.map((cs) => (
-                  <li key={cs.slug}>
-                    <Link
-                      href={{
-                        pathname: "/referanslar/[slug]",
-                        params: { slug: cs.slug },
-                      }}
-                      className="font-body text-[0.85rem] font-medium uppercase tracking-[3px] text-black/70 transition-colors hover:text-black"
-                    >
-                      {cs.brand}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </div>
       </section>
+
+      {/* REFERANSLAR: reklamdan gelen ziyaretçi kanıtı ilk kaydırmada görsün */}
+      {caseItems.length > 0 && (
+        <CaseShowcase
+          id="referanslar"
+          title={c.casesTitle}
+          items={caseItems}
+          ctaLabel={ui.caseLink}
+          tight
+          cta={{
+            title: ui.inlineTitle,
+            text: ui.inlineText,
+            label: tNav("ctaLabel"),
+            href: site.meetingUrl,
+          }}
+        />
+      )}
 
       {/* REHBER: soru basliklari + sayfa ici gezinme */}
       <section
@@ -524,16 +518,6 @@ export async function ServiceLandingView({
           </div>
         </div>
       </section>
-
-      {/* REFERANSLAR */}
-      {caseItems.length > 0 && (
-        <CaseShowcase
-          id="referanslar"
-          title={c.casesTitle}
-          items={caseItems}
-          ctaLabel={ui.caseLink}
-        />
-      )}
 
       {/* SSS */}
       <section
