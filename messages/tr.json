@@ -1458,6 +1458,12 @@
         { "value": "SEO + E-ticaret + Reklam", "label": "Tek Ekipten Yönetim" },
         { "value": "Lüks", "label": "Kadın Giyim Hedef Kitlesi" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-ticaret altyapısı"},
+          {"value": "Google + Meta", "label": "Reklam yönetimi"}
+        ]
+      },
       "challenge": {
         "head": "Lüks modada",
         "headEm": "organik ve ücretli trafiğin ortak planı.",
@@ -1494,6 +1500,12 @@
         { "value": "Çok Üreticili", "label": "Kategori ve Marka Yapısı" },
         { "value": "Çukurcuma", "label": "Mağaza ve Harita Görünürlüğü" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-ticaret altyapısı"},
+          {"value": "Çok üreticili", "label": "Kategori ve marka yapısı"}
+        ]
+      },
       "challenge": {
         "head": "Çok üreticili bir mağazada",
         "headEm": "arama ve satış yapısı.",
@@ -1530,6 +1542,12 @@
         { "value": "2 Kanal", "label": "Kendi Mağazası + Local Makers" },
         { "value": "Yavaş Moda", "label": "Marka Konumu" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-ticaret altyapısı"},
+          {"value": "2 kanal", "label": "Kendi mağazası + Local Makers"}
+        ]
+      },
       "challenge": {
         "head": "Niş bir markada",
         "headEm": "aramada bulunabilirlik.",
@@ -1566,6 +1584,12 @@
         { "value": "El Yapımı", "label": "Deri Ürünler" },
         { "value": "Yerel + Online", "label": "Tek Plan" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Çukurcuma", "label": "Atölye ve mağaza"},
+          {"value": "El yapımı", "label": "Deri ürünler"}
+        ]
+      },
       "challenge": {
         "head": "Atölye ile",
         "headEm": "online mağazanın ayrı dünyaları.",
@@ -1602,6 +1626,12 @@
         { "value": "GSStore x Midground", "label": "İş Birliği Koleksiyonu" },
         { "value": "Tasarım + SEO + Pazarlama", "label": "Tek Ekipten" }
       ],
+      "card": {
+        "stats": [
+          {"value": "ikas", "label": "E-ticaret altyapısı"},
+          {"value": "GSStore", "label": "İş birliği koleksiyonu"}
+        ]
+      },
       "challenge": {
         "head": "İş birliği koleksiyonlarında",
         "headEm": "görünürlük paylaşımı.",

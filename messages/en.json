@@ -1458,6 +1458,12 @@
         { "value": "SEO + E-commerce + Ads", "label": "One Team" },
         { "value": "Luxury", "label": "Womenswear Audience" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-commerce platform"},
+          {"value": "Google + Meta", "label": "Ad management"}
+        ]
+      },
       "challenge": {
         "head": "One plan for organic and paid",
         "headEm": "in luxury fashion.",
@@ -1494,6 +1500,12 @@
         { "value": "Multi-maker", "label": "Category and Brand Structure" },
         { "value": "Çukurcuma", "label": "Store and Map Visibility" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-commerce platform"},
+          {"value": "Multi-maker", "label": "Category and brand structure"}
+        ]
+      },
       "challenge": {
         "head": "Search and sales structure",
         "headEm": "in a multi-maker store.",
@@ -1530,6 +1542,12 @@
         { "value": "2 Channels", "label": "Own Store + Local Makers" },
         { "value": "Slow Fashion", "label": "Positioning" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Shopify", "label": "E-commerce platform"},
+          {"value": "2 channels", "label": "Own store + Local Makers"}
+        ]
+      },
       "challenge": {
         "head": "Findability",
         "headEm": "for a niche brand.",
@@ -1566,6 +1584,12 @@
         { "value": "Handmade", "label": "Leather Goods" },
         { "value": "Local + Online", "label": "One Plan" }
       ],
+      "card": {
+        "stats": [
+          {"value": "Çukurcuma", "label": "Atelier and store"},
+          {"value": "Handmade", "label": "Leather goods"}
+        ]
+      },
       "challenge": {
         "head": "The atelier and the online store",
         "headEm": "as separate worlds.",
@@ -1602,6 +1626,12 @@
         { "value": "GSStore x Midground", "label": "Collaboration Collection" },
         { "value": "Design + SEO + Marketing", "label": "One Team" }
       ],
+      "card": {
+        "stats": [
+          {"value": "ikas", "label": "E-commerce platform"},
+          {"value": "GSStore", "label": "Collaboration collection"}
+        ]
+      },
       "challenge": {
         "head": "Sharing visibility",
         "headEm": "in collaboration collections.",
