@@ -31,6 +31,8 @@ export type CaseStudyConfig = {
   bannerImage?: string;
   /** Kart görseli açık zeminliyse "light": metin koyu yazılır. */
   cardTone?: "light" | "dark";
+  /** Markanın canlı sitesi; referans kartına tıklanınca yeni sekmede açılır. */
+  website?: string;
   gradient: string;
 };
 
@@ -122,6 +124,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   },
   {
     slug: "segment",
+    website: "https://segmentofficial.com",
     image: "/case-studies/segment.webp",
     cardImage: "/case-studies/segment-card.webp",
     bannerImage: "/case-studies/segment-banner.webp",
@@ -129,6 +132,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   },
   {
     slug: "local-makers",
+    website: "https://localmakers.com.tr",
     image: "/case-studies/local-makers.webp",
     cardImage: "/case-studies/local-makers-card.webp",
     bannerImage: "/case-studies/local-makers-banner.webp",
@@ -136,6 +140,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   },
   {
     slug: "risus-heroic",
+    website: "https://risusheroic.com",
     image: "/case-studies/risus-heroic.webp",
     cardImage: "/case-studies/risus-heroic-card.webp",
     bannerImage: "/case-studies/risus-heroic-banner.webp",
@@ -143,6 +148,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   },
   {
     slug: "the-north-fox",
+    website: "https://www.thenorthfox.com",
     image: "/case-studies/the-north-fox.webp",
     cardImage: "/case-studies/the-north-fox-card.webp",
     bannerImage: "/case-studies/the-north-fox-banner.webp",
@@ -151,6 +157,7 @@ export const caseStudiesConfig: CaseStudyConfig[] = [
   },
   {
     slug: "midground",
+    website: "https://themidground.co",
     image: "/case-studies/midground.webp",
     cardImage: "/case-studies/midground-card.webp",
     bannerImage: "/case-studies/midground-banner.webp",
