@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/work", destination: "/calisma", permanent: true },
+      // FynPad uygulamasinin adi MoneyPad oldu; eski magaza/yasal linkler korunur.
+      { source: "/fynpad/:path*", destination: "/moneypad/:path*", permanent: true },
+      { source: "/en/fynpad/:path*", destination: "/en/moneypad/:path*", permanent: true },
     ];
   },
   async rewrites() {

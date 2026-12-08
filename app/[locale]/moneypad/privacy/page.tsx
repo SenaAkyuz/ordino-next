@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { PageHero } from "@/components/sections/PageHero";
+import { buildAlternates } from "@/lib/seo/alternates";
+import { Link } from "@/i18n/navigation";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -9,20 +11,23 @@ type Props = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const alternates = buildAlternates(locale, "/moneypad/privacy");
   return locale === "en"
     ? {
-        title: "FynPad — Privacy Policy",
+        title: "MoneyPad — Privacy Policy",
         description:
-          "FynPad privacy policy. Information about what data the FynPad app collects, how it is used, stored, and protected.",
+          "MoneyPad privacy policy. Information about what data the MoneyPad app collects, how it is used, stored, and protected.",
+        alternates,
       }
     : {
-        title: "FynPad — Gizlilik Politikası",
+        title: "MoneyPad — Gizlilik Politikası",
         description:
-          "FynPad gizlilik politikası. FynPad uygulamasının hangi verileri topladığı, bu verilerin nasıl kullanıldığı, saklandığı ve korunduğu hakkında bilgi.",
+          "MoneyPad gizlilik politikası. MoneyPad uygulamasının hangi verileri topladığı, bu verilerin nasıl kullanıldığı, saklandığı ve korunduğu hakkında bilgi.",
+        alternates,
       };
 }
 
-export default async function FynPadPrivacyPage({ params }: Props) {
+export default async function MoneyPadPrivacyPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isEn = locale === "en";
@@ -30,13 +35,13 @@ export default async function FynPadPrivacyPage({ params }: Props) {
   return (
     <>
       <PageHero
-        label={isEn ? "FynPad · Legal" : "FynPad · Yasal"}
+        label={isEn ? "MoneyPad · Legal" : "MoneyPad · Yasal"}
         title={isEn ? "Privacy" : "Gizlilik"}
         emphasis={isEn ? "Policy." : "Politikası."}
         sub={
           isEn
-            ? "Detailed information about how FynPad collects, uses, stores, and protects your data."
-            : "FynPad'in verilerinizi nasıl topladığı, kullandığı, sakladığı ve koruduğu hakkında detaylı bilgi."
+            ? "Detailed information about how MoneyPad collects, uses, stores, and protects your data."
+            : "MoneyPad'in verilerinizi nasıl topladığı, kullandığı, sakladığı ve koruduğu hakkında detaylı bilgi."
         }
       />
       <section
@@ -55,26 +60,26 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 2 Temmuz 2026
+        <strong>Son güncelleme:</strong> 8 Aralık 2026
       </p>
 
       <h2>1. Giriş</h2>
       <p>
         Bu Gizlilik Politikası, Ordino ("biz", "bize", "bizim") tarafından
-        geliştirilen FynPad mobil uygulamasının ("Uygulama", "FynPad")
-        kullanıcılarından ("siz", "kullanıcı") hangi bilgileri topladığını, bu
+        geliştirilen MoneyPad (eski adıyla FynPad) iOS ve Android mobil
+        uygulamasının ("Uygulama", "MoneyPad") kullanıcılarından ("siz", "kullanıcı") hangi bilgileri topladığını, bu
         bilgilerin nasıl kullanıldığını ve korunduğunu açıklar.
       </p>
       <p>
-        FynPad'i kullanarak bu Gizlilik Politikası'nda açıklanan uygulamaları
+        MoneyPad'i kullanarak bu Gizlilik Politikası'nda açıklanan uygulamaları
         kabul etmiş olursunuz.
       </p>
 
       <h2>2. Topladığımız Bilgiler</h2>
       <h3>2.1 Hesap Bilgileri</h3>
       <p>
-        FynPad'e kaydolduğunuzda veya Google ile giriş yaptığınızda aşağıdaki
-        bilgileri toplarız:
+        MoneyPad'e kaydolduğunuzda, Google ile veya Apple ile giriş yaptığınızda
+        aşağıdaki bilgileri toplarız:
       </p>
       <p>
         <strong>E-posta ile kayıt:</strong>
@@ -95,10 +100,42 @@ function PrivacyTr() {
         <li>Profil fotoğrafı</li>
         <li>Google kullanıcı kimliği (benzersiz tanımlayıcı)</li>
       </ul>
+      <p>
+        <strong>Apple ile giriş (yalnızca iOS):</strong>
+      </p>
+      <ul>
+        <li>
+          Ad ve soyad (Apple bu bilgiyi yalnızca ilk girişte ve paylaşmayı
+          seçerseniz iletir; profilinize kaydedilir ve uygulama içinden
+          değiştirilebilir)
+        </li>
+        <li>
+          E-posta adresi: Apple Kimliğinizin e-posta adresi veya &quot;E-postamı
+          Gizle&quot; seçeneğini kullanırsanız Apple tarafından oluşturulan gizli
+          yönlendirme adresi (…@privaterelay.appleid.com)
+        </li>
+        <li>
+          Apple kullanıcı kimliği (Apple&apos;ın geliştirici hesabımıza özgü
+          olarak verdiği benzersiz tanımlayıcı)
+        </li>
+      </ul>
+      <p>
+        Apple ile girişte Apple Kimliği parolanız bizimle paylaşılmaz. Kimlik
+        doğrulama Apple tarafından yapılır; Apple&apos;ın verdiği kimlik belirteci
+        (identity token) yalnızca oturumunuzu açmak için kimlik doğrulama hizmet
+        sağlayıcımız Supabase&apos;e iletilir.
+      </p>
+      <p>
+        &quot;E-postamı Gizle&quot; seçeneğini kullanırsanız gerçek e-posta
+        adresinizi görmeyiz; gizli adrese gönderilen e-postalar Apple tarafından
+        gerçek adresinize yönlendirilir. Bu yönlendirmeyi ve uygulamanın Apple ile
+        Giriş kullanımını Apple Kimliği ayarlarınızdaki &quot;Apple ile Giriş&quot;
+        bölümünden yönetebilirsiniz.
+      </p>
 
       <h3>2.2 Finansal Veriler</h3>
       <p>
-        FynPad bir kişisel finans takip uygulamasıdır. Uygulamaya kendi
+        MoneyPad bir kişisel finans takip uygulamasıdır. Uygulamaya kendi
         girdiğiniz aşağıdaki verileri saklarız:
       </p>
       <ul>
@@ -111,7 +148,7 @@ function PrivacyTr() {
       </ul>
       <p>
         <strong>Önemli:</strong> Bu finansal veriler tamamen sizin manuel
-        girişinizle oluşur. FynPad hiçbir banka hesabına, kredi kartına veya
+        girişinizle oluşur. MoneyPad hiçbir banka hesabına, kredi kartına veya
         harici finansal kuruma bağlanmaz.
       </p>
 
@@ -122,17 +159,18 @@ function PrivacyTr() {
         istediğiniz zaman cihaz ayarlarından geri alabilirsiniz.
       </p>
 
-      <h3>2.4 Reklam Verileri (Google AdMob)</h3>
+      <h3>2.4 Reklam Verileri ve Reklam İzinleri (Google AdMob)</h3>
       <p>
-        FynPad'de reklamlar Google AdMob aracılığıyla gösterilir. Google Mobile
+        MoneyPad'de reklamlar Google AdMob aracılığıyla gösterilir. Google Mobile
         Ads, reklam gösterimi sırasında aşağıdaki bilgileri otomatik olarak
         toplayabilir ve paylaşabilir:
       </p>
       <ul>
         <li>IP adresinden türetilen yaklaşık konum (hassas/GPS konum değil)</li>
         <li>
-          Reklam kimliği (Advertising ID), uygulama seti kimliği (app set ID) ve
-          diğer cihaz/uygulama tanımlayıcıları
+          Reklam kimliği (Android&apos;de Advertising ID; iOS&apos;ta yalnızca izin
+          vermeniz hâlinde IDFA), uygulama seti kimliği (app set ID) ve diğer
+          cihaz/uygulama tanımlayıcıları
         </li>
         <li>
           Uygulama açılışları, dokunuşlar, reklam gösterimleri ve reklam
@@ -162,9 +200,27 @@ function PrivacyTr() {
         </a>
       </p>
       <p>
-        Reklam kişiselleştirmesini cihazınızın ayarlarından (Google Ayarlar →
-        Reklamlar → Reklam kişiselleştirmesini devre dışı bırak) kontrol
-        edebilirsiniz.
+        <strong>Reklam onayı (AEA, Birleşik Krallık ve İsviçre):</strong> Bu
+        bölgelerde reklam gösterilmeden önce Google&apos;ın onay formu ile
+        tercihiniz sorulur; onay süreci tamamlanmadan reklam isteği yapılmaz.
+        Tercihinizi daha sonra uygulamada <strong>Ayarlar → Reklam
+        tercihleri</strong> bölümünden değiştirebilirsiniz.
+      </p>
+      <p>
+        <strong>iOS – Uygulama İzleme Şeffaflığı (App Tracking
+        Transparency):</strong> iOS&apos;ta reklamlar gösterilmeden önce, reklam
+        kimliğinize (IDFA) erişim için iOS&apos;un izin penceresiyle izniniz
+        istenir. Uygulama sürümünüzde reklam gösterilmiyorsa bu izin istenmez.
+        İzin vermezseniz reklam kimliğiniz uygulama ve reklam SDK&apos;sı ile
+        paylaşılmaz; reklamlar bu kimlik kullanılmadan gösterilir ve uygulama aynı
+        şekilde çalışmaya devam eder. Bu izni istediğiniz zaman iPhone{" "}
+        <strong>Ayarlar → Gizlilik ve Güvenlik → İzleme</strong> bölümünden
+        değiştirebilirsiniz.
+      </p>
+      <p>
+        <strong>Android:</strong> Reklam kişiselleştirmesini cihazınızın
+        ayarlarından (Google Ayarlar → Reklamlar → Reklam kişiselleştirmesini
+        devre dışı bırak) kontrol edebilirsiniz.
       </p>
 
       <h2>3. Bilgileri Nasıl Kullanıyoruz</h2>
@@ -221,7 +277,15 @@ function PrivacyTr() {
       <p>
         Google ile giriş yaptığınızda, kimlik doğrulama Google'ın kendi güvenli
         sistemleri üzerinden gerçekleşir ve Google'ın Gizlilik Politikası da
-        geçerlidir.
+        geçerlidir. Apple ile giriş yaptığınızda kimlik doğrulama Apple
+        tarafından gerçekleştirilir ve Apple&apos;ın Gizlilik Politikası da
+        geçerlidir:{" "}
+        <a
+          href="https://www.apple.com/legal/privacy/"
+          className="text-accent hover:underline"
+        >
+          https://www.apple.com/legal/privacy/
+        </a>
       </p>
 
       <h2>6. Veri Saklama Süresi</h2>
@@ -251,7 +315,7 @@ function PrivacyTr() {
       <ul>
         <li>
           Uygulama içinde{" "}
-          <strong>Ayarlar → Tehlikeli Bölge → Hesabı Sil</strong> adımlarını
+          <strong>Ayarlar → Tehlikeli alan → Hesabı sil</strong> adımlarını
           izleyin. Bu işlem başarıyla tamamlandığında aktif hesabınız ve ilişkili
           uygulama verileriniz kalıcı olarak silinir, veya
         </li>
@@ -262,15 +326,28 @@ function PrivacyTr() {
           >
             info@theordino.com
           </a>{" "}
-          adresine e-posta göndererek talep edin. Bu tür talepler kimlik
-          doğrulaması gerektirebilir ve en geç 30 gün içinde işleme alınır.
+          adresine e-posta göndererek talep edin (uygulamayı yüklemeniz
+          gerekmez; ayrıntılar{" "}
+          <Link
+            href="/moneypad/delete-account"
+            className="text-accent hover:underline"
+          >
+            Hesap Silme
+          </Link>{" "}
+          sayfasındadır). Bu tür talepler kimlik doğrulaması gerektirebilir ve en
+          geç 30 gün içinde işleme alınır.
         </li>
       </ul>
       <p>Güvenliğiniz için parolanızı hiçbir zaman e-posta ile göndermeyin.</p>
+      <p>
+        Apple ile giriş yaptıysanız, hesabınızı sildikten sonra uygulamanın Apple
+        Kimliğinizi kullanmasını Apple Kimliği ayarlarınızdaki &quot;Apple ile
+        Giriş&quot; bölümünden de durdurabilirsiniz.
+      </p>
 
       <h2>8. Çocukların Gizliliği</h2>
       <p>
-        FynPad 18 yaş ve üzerindeki kullanıcılara yöneliktir. Uygulama çocuklara
+        MoneyPad 18 yaş ve üzerindeki kullanıcılara yöneliktir. Uygulama çocuklara
         yönelik olarak tasarlanmamış veya pazarlanmamıştır. 18 yaşından küçük
         kişilerden bilerek kişisel veri toplamayı amaçlamayız.
       </p>
@@ -303,26 +380,27 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> July 2, 2026
+        <strong>Last updated:</strong> December 8, 2026
       </p>
 
       <h2>1. Introduction</h2>
       <p>
-        This Privacy Policy explains what information the FynPad mobile
-        application ("App", "FynPad"), developed by Ordino ("we", "us", "our"),
+        This Privacy Policy explains what information the MoneyPad (formerly
+        FynPad) mobile application for iOS and Android ("App", "MoneyPad"),
+        developed by Ordino ("we", "us", "our"),
         collects from its users ("you", "user"), how this information is used,
         and how it is protected.
       </p>
       <p>
-        By using FynPad, you agree to the practices described in this Privacy
+        By using MoneyPad, you agree to the practices described in this Privacy
         Policy.
       </p>
 
       <h2>2. Information We Collect</h2>
       <h3>2.1 Account Information</h3>
       <p>
-        When you register for FynPad or sign in with Google, we collect the
-        following:
+        When you register for MoneyPad or sign in with Google or Apple, we collect
+        the following:
       </p>
       <p>
         <strong>Email registration:</strong>
@@ -343,10 +421,42 @@ function PrivacyEn() {
         <li>Profile photo</li>
         <li>Google user ID (unique identifier)</li>
       </ul>
+      <p>
+        <strong>Sign in with Apple (iOS only):</strong>
+      </p>
+      <ul>
+        <li>
+          First and last name (Apple provides this only on your first sign-in and
+          only if you choose to share it; it is saved to your profile and can be
+          changed in the app)
+        </li>
+        <li>
+          Email address: the email address of your Apple Account or, if you use
+          &quot;Hide My Email&quot;, the private relay address created by Apple
+          (…@privaterelay.appleid.com)
+        </li>
+        <li>
+          Apple user ID (a unique identifier Apple issues specifically for our
+          developer account)
+        </li>
+      </ul>
+      <p>
+        When you sign in with Apple, your Apple Account password is never shared
+        with us. Authentication is performed by Apple; the identity token Apple
+        issues is passed to our authentication service provider, Supabase, only
+        to sign you in.
+      </p>
+      <p>
+        If you use &quot;Hide My Email&quot;, we do not see your real email
+        address; emails sent to the private relay address are forwarded by Apple
+        to your real address. You can manage this forwarding, and the app&apos;s
+        use of Sign in with Apple, in the &quot;Sign in with Apple&quot; section of
+        your Apple Account settings.
+      </p>
 
       <h3>2.2 Financial Data</h3>
       <p>
-        FynPad is a personal finance tracking app. We store the following data
+        MoneyPad is a personal finance tracking app. We store the following data
         that you manually enter:
       </p>
       <ul>
@@ -359,7 +469,7 @@ function PrivacyEn() {
       </ul>
       <p>
         <strong>Important:</strong> This financial data is created entirely
-        through your manual input. FynPad does not connect to any bank account,
+        through your manual input. MoneyPad does not connect to any bank account,
         credit card, or external financial institution.
       </p>
 
@@ -370,15 +480,17 @@ function PrivacyEn() {
         this permission at any time from your device settings.
       </p>
 
-      <h3>2.4 Advertising Data (Google AdMob)</h3>
+      <h3>2.4 Advertising Data and Ad Permissions (Google AdMob)</h3>
       <p>
-        Ads in FynPad are displayed through Google AdMob. While serving ads,
+        Ads in MoneyPad are displayed through Google AdMob. While serving ads,
         Google Mobile Ads may automatically collect and share:
       </p>
       <ul>
         <li>IP-derived approximate location (not precise/GPS location)</li>
         <li>
-          Advertising ID, app set ID, and other device/app identifiers
+          Advertising identifier (Advertising ID on Android; on iOS, the IDFA
+          only if you grant permission), app set ID, and other device/app
+          identifiers
         </li>
         <li>App launches, taps, ad impressions, and ad interactions</li>
         <li>App/SDK diagnostic and performance information</li>
@@ -403,8 +515,25 @@ function PrivacyEn() {
         </a>
       </p>
       <p>
-        You can control ad personalization from your device settings (Google
-        Settings → Ads → Opt out of Ads Personalization).
+        <strong>Ad consent (EEA, UK, and Switzerland):</strong> In these regions,
+        Google&apos;s consent form asks for your choice before any ads are shown;
+        no ad requests are made until the consent process is complete. You can
+        change your choice later in the app under{" "}
+        <strong>Settings → Ad preferences</strong>.
+      </p>
+      <p>
+        <strong>iOS – App Tracking Transparency:</strong> On iOS, before ads are
+        shown, iOS&apos;s permission prompt asks for access to your advertising
+        identifier (IDFA). If your version of the app does not show ads, this
+        permission is not requested. If you decline, your advertising identifier
+        is not shared with the app or the advertising SDK; ads are shown without
+        it and the app continues to work the same way. You can change this
+        permission at any time in iPhone{" "}
+        <strong>Settings → Privacy &amp; Security → Tracking</strong>.
+      </p>
+      <p>
+        <strong>Android:</strong> You can control ad personalization from your
+        device settings (Google Settings → Ads → Opt out of Ads Personalization).
       </p>
 
       <h2>3. How We Use Your Information</h2>
@@ -461,7 +590,15 @@ function PrivacyEn() {
       </ul>
       <p>
         When you sign in with Google, authentication occurs through Google's own
-        secure systems, and Google's Privacy Policy also applies.
+        secure systems, and Google's Privacy Policy also applies. When you sign in
+        with Apple, authentication is performed by Apple, and Apple&apos;s Privacy
+        Policy also applies:{" "}
+        <a
+          href="https://www.apple.com/legal/privacy/"
+          className="text-accent hover:underline"
+        >
+          https://www.apple.com/legal/privacy/
+        </a>
       </p>
 
       <h2>6. Data Retention</h2>
@@ -492,7 +629,7 @@ function PrivacyEn() {
       <ul>
         <li>
           Follow{" "}
-          <strong>Settings → Danger Zone → Delete Account</strong> within the
+          <strong>Settings → Danger zone → Delete account</strong> within the
           app. When this is successfully completed, your active account and
           associated application data are permanently deleted, or
         </li>
@@ -504,15 +641,28 @@ function PrivacyEn() {
           >
             info@theordino.com
           </a>
-          . Such requests may require identity verification and are processed
-          within 30 days.
+{" "}
+          (you do not need to install the app; see the{" "}
+          <Link
+            href="/moneypad/delete-account"
+            className="text-accent hover:underline"
+          >
+            Delete Account
+          </Link>{" "}
+          page for details). Such requests may require identity verification and
+          are processed within 30 days.
         </li>
       </ul>
       <p>For your security, never send your password by email.</p>
+      <p>
+        If you signed in with Apple, after deleting your account you can also
+        stop the app from using your Apple Account in the &quot;Sign in with
+        Apple&quot; section of your Apple Account settings.
+      </p>
 
       <h2>8. Children's Privacy</h2>
       <p>
-        FynPad is intended for users aged 18 and older. The app is not designed
+        MoneyPad is intended for users aged 18 and older. The app is not designed
         or marketed for children. We do not knowingly collect personal data from
         anyone under the age of 18.
       </p>

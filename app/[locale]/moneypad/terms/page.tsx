@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { PageHero } from "@/components/sections/PageHero";
+import { buildAlternates } from "@/lib/seo/alternates";
 
 type Props = {
   params: Promise<{ locale: Locale }>;
@@ -9,20 +10,23 @@ type Props = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const alternates = buildAlternates(locale, "/moneypad/terms");
   return locale === "en"
     ? {
-        title: "FynPad — Terms of Service",
+        title: "MoneyPad — Terms of Service",
         description:
-          "FynPad terms of service. The rules and conditions for using the FynPad personal finance app.",
+          "MoneyPad terms of service. The rules and conditions for using the MoneyPad personal finance app.",
+        alternates,
       }
     : {
-        title: "FynPad — Kullanım Koşulları",
+        title: "MoneyPad — Kullanım Koşulları",
         description:
-          "FynPad kullanım koşulları. FynPad kişisel finans uygulamasını kullanmaya ilişkin kurallar ve koşullar.",
+          "MoneyPad kullanım koşulları. MoneyPad kişisel finans uygulamasını kullanmaya ilişkin kurallar ve koşullar.",
+        alternates,
       };
 }
 
-export default async function FynPadTermsPage({ params }: Props) {
+export default async function MoneyPadTermsPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isEn = locale === "en";
@@ -30,13 +34,13 @@ export default async function FynPadTermsPage({ params }: Props) {
   return (
     <>
       <PageHero
-        label={isEn ? "FynPad · Legal" : "FynPad · Yasal"}
+        label={isEn ? "MoneyPad · Legal" : "MoneyPad · Yasal"}
         title={isEn ? "Terms of" : "Kullanım"}
         emphasis={isEn ? "Service." : "Koşulları."}
         sub={
           isEn
-            ? "The rules and conditions for using the FynPad personal finance app."
-            : "FynPad kişisel finans uygulamasını kullanmaya ilişkin kurallar ve koşullar."
+            ? "The rules and conditions for using the MoneyPad personal finance app."
+            : "MoneyPad kişisel finans uygulamasını kullanmaya ilişkin kurallar ve koşullar."
         }
       />
       <section
@@ -60,15 +64,15 @@ function TermsTr() {
 
       <h2>1. Kabul</h2>
       <p>
-        FynPad mobil uygulamasını ("Uygulama", "FynPad") kullanarak bu Kullanım
+        MoneyPad mobil uygulamasını ("Uygulama", "MoneyPad") kullanarak bu Kullanım
         Koşulları'nı kabul etmiş olursunuz. Koşulları kabul etmiyorsanız lütfen
         uygulamayı kullanmayın.
       </p>
-      <p>FynPad, Ordino ("biz") tarafından geliştirilmiş ve işletilmektedir.</p>
+      <p>MoneyPad, Ordino ("biz") tarafından geliştirilmiş ve işletilmektedir.</p>
 
       <h2>2. Hizmetin Tanımı</h2>
       <p>
-        FynPad, kullanıcıların gelir, gider, bütçe, finansal hedef ve
+        MoneyPad, kullanıcıların gelir, gider, bütçe, finansal hedef ve
         aboneliklerini manuel olarak takip edebildiği kişisel bir finans yönetim
         uygulamasıdır. Uygulama yalnızca kişisel kullanım amaçlıdır.
       </p>
@@ -91,7 +95,7 @@ function TermsTr() {
       </ul>
 
       <h2>4. Kabul Edilebilir Kullanım</h2>
-      <p>FynPad'i kullanırken şunları yapmamayı kabul edersiniz:</p>
+      <p>MoneyPad'i kullanırken şunları yapmamayı kabul edersiniz:</p>
       <ul>
         <li>Uygulamayı yasa dışı amaçlarla kullanmak</li>
         <li>Uygulamanın güvenliğini tehlikeye atmaya çalışmak</li>
@@ -105,7 +109,7 @@ function TermsTr() {
 
       <h2>5. Finansal Tavsiye Değildir</h2>
       <p>
-        <strong>FynPad bir finansal danışmanlık hizmeti değildir.</strong>{" "}
+        <strong>MoneyPad bir finansal danışmanlık hizmeti değildir.</strong>{" "}
         Uygulama yalnızca sizin girdiğiniz verileri düzenlemenize ve
         görselleştirmenize yardımcı olan bir araçtır. Uygulamadaki hiçbir bilgi,
         grafik veya içgörü finansal, yatırım veya hukuki tavsiye niteliği
@@ -138,7 +142,7 @@ function TermsTr() {
 
       <h2>8. Sorumluluğun Sınırlandırılması</h2>
       <p>
-        Yasaların izin verdiği ölçüde, FynPad'in kullanımından veya
+        Yasaların izin verdiği ölçüde, MoneyPad'in kullanımından veya
         kullanılamamasından doğan doğrudan veya dolaylı zararlardan sorumlu
         değiliz. Uygulama "olduğu gibi" sunulur.
       </p>
@@ -154,7 +158,7 @@ function TermsTr() {
 
       <h2>10. Fikri Mülkiyet</h2>
       <p>
-        FynPad uygulaması, tasarımı, logosu ve içeriği Ordino'ya aittir ve telif
+        MoneyPad uygulaması, tasarımı, logosu ve içeriği Ordino'ya aittir ve telif
         hakkı yasalarıyla korunmaktadır. İzinsiz kullanılamaz.
       </p>
 
@@ -192,15 +196,15 @@ function TermsEn() {
 
       <h2>1. Acceptance</h2>
       <p>
-        By using the FynPad mobile application ("App", "FynPad"), you agree to
+        By using the MoneyPad mobile application ("App", "MoneyPad"), you agree to
         these Terms of Service. If you do not accept these terms, please do not
         use the app.
       </p>
-      <p>FynPad is developed and operated by Ordino ("we").</p>
+      <p>MoneyPad is developed and operated by Ordino ("we").</p>
 
       <h2>2. Description of Service</h2>
       <p>
-        FynPad is a personal finance management app that allows users to manually
+        MoneyPad is a personal finance management app that allows users to manually
         track their income, expenses, budgets, financial goals, and
         subscriptions. The app is intended for personal use only.
       </p>
@@ -224,7 +228,7 @@ function TermsEn() {
       </ul>
 
       <h2>4. Acceptable Use</h2>
-      <p>While using FynPad, you agree not to:</p>
+      <p>While using MoneyPad, you agree not to:</p>
       <ul>
         <li>Use the app for unlawful purposes</li>
         <li>Attempt to compromise the security of the app</li>
@@ -237,7 +241,7 @@ function TermsEn() {
 
       <h2>5. Not Financial Advice</h2>
       <p>
-        <strong>FynPad is not a financial advisory service.</strong> The app is
+        <strong>MoneyPad is not a financial advisory service.</strong> The app is
         merely a tool that helps you organize and visualize the data you enter.
         No information, chart, or insight within the app constitutes financial,
         investment, or legal advice. We recommend consulting a professional
@@ -268,7 +272,7 @@ function TermsEn() {
       <h2>8. Limitation of Liability</h2>
       <p>
         To the extent permitted by law, we are not liable for any direct or
-        indirect damages arising from the use or inability to use FynPad. The app
+        indirect damages arising from the use or inability to use MoneyPad. The app
         is provided "as is".
       </p>
 
@@ -283,7 +287,7 @@ function TermsEn() {
 
       <h2>10. Intellectual Property</h2>
       <p>
-        The FynPad app, its design, logo, and content belong to Ordino and are
+        The MoneyPad app, its design, logo, and content belong to Ordino and are
         protected by copyright laws. They may not be used without permission.
       </p>
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { PageHero } from "@/components/sections/PageHero";
+import { buildAlternates } from "@/lib/seo/alternates";
 import { Reveal } from "@/components/ui/Reveal";
 import { Link } from "@/i18n/navigation";
 
@@ -11,16 +12,19 @@ type Props = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const alternates = buildAlternates(locale, "/moneypad");
   return locale === "en"
     ? {
-        title: "FynPad — Personal Finance Tracking",
+        title: "MoneyPad — Personal Finance Tracking",
         description:
-          "Manage your expenses, budget, and financial goals in one place. FynPad is a modern personal finance app by Ordino.",
+          "Manage your expenses, budget, and financial goals in one place. MoneyPad (formerly FynPad) is a personal finance app by Ordino for iOS and Android.",
+        alternates,
       }
     : {
-        title: "FynPad — Kişisel Finans Takibi",
+        title: "MoneyPad — Kişisel Finans Takibi",
         description:
-          "Harcamalarınızı, bütçenizi ve hedeflerinizi tek yerden yönetin. FynPad, Ordino tarafından geliştirilen modern bir kişisel finans uygulamasıdır.",
+          "Harcamalarınızı, bütçenizi ve hedeflerinizi tek yerden yönetin. MoneyPad (eski adıyla FynPad), Ordino tarafından geliştirilen iOS ve Android kişisel finans uygulamasıdır.",
+        alternates,
       };
 }
 
@@ -91,7 +95,7 @@ const features = {
   ],
 };
 
-export default async function FynPadPage({ params }: Props) {
+export default async function MoneyPadPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const isEn = locale === "en";
@@ -100,7 +104,7 @@ export default async function FynPadPage({ params }: Props) {
   return (
     <>
       <PageHero
-        label="FynPad"
+        label="MoneyPad"
         title={isEn ? "Personal Finance" : "Kişisel Finans"}
         emphasis={isEn ? "Tracking." : "Takibi."}
         sub={
@@ -119,8 +123,8 @@ export default async function FynPadPage({ params }: Props) {
           <Reveal>
             <p className="font-body text-[1.15rem] font-light leading-[1.8] text-[#333]">
               {isEn
-                ? "FynPad is a modern personal finance app that helps you easily track your income and expenses, create budgets, and reach your financial goals. Your entire financial life at your fingertips."
-                : "FynPad, gelir ve giderlerinizi kolayca takip etmenizi, bütçe oluşturmanızı ve finansal hedeflerinize ulaşmanızı sağlayan modern bir kişisel finans uygulamasıdır. Tüm finansal hayatınız parmaklarınızın ucunda."}
+                ? "MoneyPad (formerly FynPad) is a modern personal finance app for iOS and Android that helps you easily track your income and expenses, create budgets, and reach your financial goals. Your entire financial life at your fingertips."
+                : "MoneyPad (eski adıyla FynPad), gelir ve giderlerinizi kolayca takip etmenizi, bütçe oluşturmanızı ve finansal hedeflerinize ulaşmanızı sağlayan, iOS ve Android için modern bir kişisel finans uygulamasıdır. Tüm finansal hayatınız parmaklarınızın ucunda."}
             </p>
           </Reveal>
         </div>
@@ -179,13 +183,19 @@ export default async function FynPadPage({ params }: Props) {
         <div className="mx-auto flex max-w-[800px] flex-col items-center gap-6 text-center">
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 font-body text-[0.95rem] font-light">
             <Link
-              href="/fynpad/privacy"
+              href="/moneypad/privacy"
               className="text-accent hover:underline"
             >
               {isEn ? "Privacy Policy" : "Gizlilik Politikası"}
             </Link>
-            <Link href="/fynpad/terms" className="text-accent hover:underline">
+            <Link href="/moneypad/terms" className="text-accent hover:underline">
               {isEn ? "Terms of Service" : "Kullanım Koşulları"}
+            </Link>
+            <Link
+              href="/moneypad/delete-account"
+              className="text-accent hover:underline"
+            >
+              {isEn ? "Delete Account" : "Hesap Silme"}
             </Link>
             <a
               href="mailto:info@theordino.com"
