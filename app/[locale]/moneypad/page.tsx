@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { PageHero } from "@/components/sections/PageHero";
@@ -104,9 +105,9 @@ export default async function MoneyPadPage({ params }: Props) {
   return (
     <>
       <PageHero
-        label="MoneyPad"
-        title={isEn ? "Personal Finance" : "Kişisel Finans"}
-        emphasis={isEn ? "Tracking." : "Takibi."}
+        label={isEn ? "Personal Finance App" : "Kişisel Finans Uygulaması"}
+        title="MoneyPad"
+        emphasis={isEn ? "Personal finance tracking." : "Kişisel finans takibi."}
         sub={
           isEn
             ? "Manage your expenses, budget, and goals in one place."
@@ -120,6 +121,16 @@ export default async function MoneyPadPage({ params }: Props) {
         className="bg-white px-5 pb-[60px] md:px-10 lg:px-20"
       >
         <div className="mx-auto max-w-[800px] text-center">
+          <Reveal>
+            <Image
+              src="/images/moneypad/moneypad-logo.png"
+              alt={isEn ? "MoneyPad logo" : "MoneyPad logosu"}
+              width={112}
+              height={112}
+              priority
+              className="mx-auto mb-8 h-[112px] w-[112px] rounded-[26px] shadow-[0_10px_30px_rgba(0,0,0,0.12)]"
+            />
+          </Reveal>
           <Reveal>
             <p className="font-body text-[1.15rem] font-light leading-[1.8] text-[#333]">
               {isEn
@@ -151,6 +162,135 @@ export default async function MoneyPadPage({ params }: Props) {
               </div>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Google ile giriş: OAuth doğrulaması için uygulama amacı ve veri kullanımı */}
+      <section
+        id="google-sign-in"
+        data-theme="light"
+        className="bg-white px-5 pb-[60px] md:px-10 md:pb-[80px] lg:px-20"
+      >
+        <div className="mx-auto max-w-[800px] rounded-2xl border border-black/10 p-8 md:p-10">
+          <Reveal>
+            <h2 className="mb-4 font-display text-[1.6rem] font-normal text-black">
+              {isEn ? "Sign in with Google" : "Google ile Giriş"}
+            </h2>
+          </Reveal>
+          <Reveal>
+            <div className="font-body text-[0.95rem] font-light leading-[1.8] text-[#333] [&_li]:mb-2 [&_li]:list-disc [&_p]:mb-4 [&_ul]:mb-4 [&_ul]:pl-6">
+              {isEn ? (
+                <>
+                  <p>
+                    MoneyPad is a personal finance app. You can create an
+                    account with email and password, Sign in with Google, or
+                    Sign in with Apple (iOS). Google OAuth is used{" "}
+                    <strong>only for authentication</strong> — to create your
+                    MoneyPad account and sign you in.
+                  </p>
+                  <p>
+                    MoneyPad requests only the basic Google sign-in scopes (
+                    <code>openid</code>, <code>email</code>,{" "}
+                    <code>profile</code>). The Google user data received is:
+                  </p>
+                  <ul>
+                    <li>
+                      Email address — used as your MoneyPad account
+                      identifier
+                    </li>
+                    <li>
+                      Google user ID — used to link your Google sign-in to your
+                      MoneyPad account
+                    </li>
+                    <li>
+                      Name and profile photo URL — provided by Google with the
+                      basic profile and stored with your sign-in record; not
+                      used for any other purpose
+                    </li>
+                  </ul>
+                  <p>
+                    MoneyPad does not access your Gmail, Google Drive, Google
+                    Calendar, Contacts or any other Google service. Google user
+                    data is not sold, not shared with advertisers and not used
+                    for advertising. MoneyPad&apos;s use of information received
+                    from Google APIs adheres to the{" "}
+                    <a
+                      href="https://developers.google.com/terms/api-services-user-data-policy"
+                      className="text-accent hover:underline"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Google API Services User Data Policy
+                    </a>
+                    , including the Limited Use requirements. Details:{" "}
+                    <Link
+                      href="/moneypad/privacy"
+                      className="text-accent hover:underline"
+                    >
+                      Privacy Policy
+                    </Link>
+                    .
+                  </p>
+                </>
+              ) : (
+                <>
+                  <p>
+                    MoneyPad bir kişisel finans uygulamasıdır. Hesabınızı
+                    e-posta ve parola ile, Google ile giriş ya da Apple ile
+                    giriş (iOS) yöntemiyle oluşturabilirsiniz. Google OAuth{" "}
+                    <strong>yalnızca kimlik doğrulama</strong> amacıyla, yani
+                    MoneyPad hesabınızı oluşturmak ve oturumunuzu açmak için
+                    kullanılır.
+                  </p>
+                  <p>
+                    MoneyPad yalnızca temel Google giriş kapsamlarını (
+                    <code>openid</code>, <code>email</code>,{" "}
+                    <code>profile</code>) ister. Alınan Google kullanıcı
+                    verileri şunlardır:
+                  </p>
+                  <ul>
+                    <li>
+                      E-posta adresi: MoneyPad hesap tanımlayıcınız olarak
+                      kullanılır
+                    </li>
+                    <li>
+                      Google kullanıcı kimliği: Google ile girişinizi MoneyPad
+                      hesabınızla eşleştirmek için kullanılır
+                    </li>
+                    <li>
+                      Ad ve profil fotoğrafı bağlantısı: Google tarafından temel
+                      profil bilgisiyle iletilir ve giriş kaydınızla birlikte
+                      saklanır; başka bir amaçla kullanılmaz
+                    </li>
+                  </ul>
+                  <p>
+                    MoneyPad; Gmail, Google Drive, Google Takvim, Kişiler veya
+                    başka herhangi bir Google hizmetine erişmez. Google
+                    kullanıcı verileri satılmaz, reklamverenlerle paylaşılmaz ve
+                    reklam amacıyla kullanılmaz. MoneyPad&apos;in Google
+                    API&apos;lerinden aldığı bilgileri kullanımı, Sınırlı
+                    Kullanım (Limited Use) şartları dahil{" "}
+                    <a
+                      href="https://developers.google.com/terms/api-services-user-data-policy"
+                      className="text-accent hover:underline"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Google API Hizmetleri Kullanıcı Verileri Politikası
+                    </a>
+                    &apos;na uygundur. Ayrıntılar:{" "}
+                    <Link
+                      href="/moneypad/privacy"
+                      className="text-accent hover:underline"
+                    >
+                      Gizlilik Politikası
+                    </Link>
+                    .
+                  </p>
+                </>
+              )}
+            </div>
+          </Reveal>
         </div>
       </section>
 

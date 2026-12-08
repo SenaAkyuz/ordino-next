@@ -101,6 +101,28 @@ function PrivacyTr() {
         <li>Google kullanıcı kimliği (benzersiz tanımlayıcı)</li>
       </ul>
       <p>
+        Google ile giriş (Google OAuth) yalnızca kimlik doğrulama amacıyla, yani
+        MoneyPad hesabınızı oluşturmak ve oturumunuzu açmak için kullanılır.
+        MoneyPad yalnızca temel giriş kapsamlarını (openid, email, profile) ister;
+        Gmail, Google Drive, Google Takvim, Kişiler veya başka herhangi bir Google
+        hizmetine erişmez. E-posta adresiniz hesap tanımlayıcınız, Google
+        kullanıcı kimliğiniz ise Google girişinizi hesabınızla eşleştirmek için
+        kullanılır; ad ve profil fotoğrafı bağlantısı giriş kaydınızla birlikte
+        saklanır ve başka bir amaçla kullanılmaz. Google kullanıcı verileri
+        satılmaz, reklamverenlerle paylaşılmaz ve reklam amacıyla kullanılmaz.
+        MoneyPad&apos;in Google API&apos;lerinden aldığı bilgileri kullanımı,
+        Sınırlı Kullanım (Limited Use) şartları dahil{" "}
+        <a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          className="text-accent hover:underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google API Hizmetleri Kullanıcı Verileri Politikası
+        </a>
+        &apos;na uygundur.
+      </p>
+      <p>
         <strong>Apple ile giriş (yalnızca iOS):</strong>
       </p>
       <ul>
@@ -421,6 +443,27 @@ function PrivacyEn() {
         <li>Profile photo</li>
         <li>Google user ID (unique identifier)</li>
       </ul>
+      <p>
+        Sign in with Google (Google OAuth) is used only for authentication — to
+        create your MoneyPad account and sign you in. MoneyPad requests only the
+        basic sign-in scopes (openid, email, profile) and does not access your
+        Gmail, Google Drive, Google Calendar, Contacts or any other Google
+        service. Your email address is used as your account identifier and your
+        Google user ID links your Google sign-in to your account; your name and
+        profile photo URL are stored with your sign-in record and not used for
+        any other purpose. Google user data is not sold, not shared with
+        advertisers and not used for advertising. MoneyPad&apos;s use of
+        information received from Google APIs adheres to the{" "}
+        <a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          className="text-accent hover:underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google API Services User Data Policy
+        </a>
+        , including the Limited Use requirements.
+      </p>
       <p>
         <strong>Sign in with Apple (iOS only):</strong>
       </p>
