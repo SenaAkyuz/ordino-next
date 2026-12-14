@@ -57,13 +57,13 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 4 Aralık 2026
+        <strong>Son güncelleme:</strong> 14 Aralık 2026
       </p>
 
       <h2>1. Giriş</h2>
       <p>
-        Bu Gizlilik Politikası, Ordino (“biz”) tarafından geliştirilen Photo Vault
-        mobil uygulamasının (“Uygulama”, “Photo Vault”) iOS ve Android sürümlerinde
+        Bu Gizlilik Politikası, Ordino (“biz”) tarafından geliştirilen Calc Lock
+        (Photo Vault) mobil uygulamasının (“Uygulama”, “Photo Vault”) iOS ve Android sürümlerinde
         kişisel verilerin nasıl işlendiğini açıklar. Photo Vault; fotoğraf, video,
         belge ve notlarınızı cihazınızda şifreli olarak saklayan bir kasa
         uygulamasıdır.
@@ -94,20 +94,29 @@ function PrivacyTr() {
       <h3>2.3 Başarısız giriş kaydı</h3>
       <p>
         Güvenliğiniz için başarısız kilit açma denemelerinin zamanı cihazınızda
-        şifreli olarak tutulur ve yalnızca size gösterilir. Bu kayıt fotoğraf
-        veya konum içermez.
+        şifreli olarak tutulur ve yalnızca size gösterilir. Bu kayıt konum
+        içermez.
+      </p>
+      <p>
+        Davetsiz fotoğrafı özelliğini Ayarlar’dan açarsanız, yanlış PIN veya
+        parola girildiğinde ön kamerayla tek bir fotoğraf çekilir. Özellik
+        varsayılan olarak kapalıdır. Fotoğraflar şifrelenir, yalnızca
+        cihazınızda saklanır, bize veya başka bir sunucuya gönderilmez ve yüz
+        tanıma için kullanılmaz. Fotoğrafları istediğiniz zaman silebilirsiniz;
+        özelliği kapattığınızda hepsi silinir.
       </p>
       <h3>2.4 Tercihler</h3>
       <p>
-        Dil, tema ve uygulama ikonu gibi ayarlar cihazınızda saklanır.
+        Dil ve tema gibi ayarlar cihazınızda saklanır.
       </p>
 
       <h2>3. İzinler</h2>
       <ul>
         <li>
-          <strong>Kamera ve mikrofon:</strong> Yalnızca uygulama içinden
-          fotoğraf veya video çektiğinizde kullanılır; çekim doğrudan şifreli
-          kasaya kaydedilir.
+          <strong>Kamera ve mikrofon:</strong> Uygulama içinden fotoğraf veya
+          video çektiğinizde kullanılır; çekim doğrudan şifreli kasaya
+          kaydedilir. Davetsiz fotoğrafı özelliğini açarsanız, yanlış PIN veya
+          parola sonrasında ön kamera da tek bir fotoğraf için kullanılır.
         </li>
         <li>
           <strong>Fotoğraflar / medya:</strong> Yalnızca sizin seçtiğiniz
@@ -118,6 +127,11 @@ function PrivacyTr() {
         <li>
           <strong>Biyometri:</strong> Kasanın kilidini açmak için, isteğe
           bağlıdır.
+        </li>
+        <li>
+          <strong>Hareket sensörü:</strong> “Ters çevirince kilitle” özelliğini
+          açarsanız, telefonun yüzüstü çevrildiğini anlamak için kullanılır.
+          Sensör verisi kaydedilmez ve gönderilmez.
         </li>
       </ul>
       <p>
@@ -195,9 +209,8 @@ function PrivacyTr() {
         <li>
           Satın alma kayıtları, mağaza ve muhasebe yükümlülükleri için gereken
           süre boyunca RevenueCat, Apple veya Google tarafından tutulabilir.
-          Anonim kullanıcı kimliğinizle ilişkili kayıtların silinmesini bize
-          yazarak talep edebilirsiniz; uygulama içindeki destek kimliğini
-          iletmeniz yeterlidir.
+          Satın alma kayıtlarınızın silinmesi için bize mağaza sipariş
+          numaranızla yazabilirsiniz.
         </li>
       </ul>
 
@@ -249,13 +262,13 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> December 4, 2026
+        <strong>Last updated:</strong> December 14, 2026
       </p>
 
       <h2>1. Introduction</h2>
       <p>
         This Privacy Policy explains how personal data is handled in the iOS
-        and Android versions of Photo Vault (the “App”), a mobile application
+        and Android versions of Calc Lock (Photo Vault) (the “App”), a mobile application
         developed by Ordino (“we”). Photo Vault is a vault that keeps your photos,
         videos, documents and notes encrypted on your device.
       </p>
@@ -286,17 +299,25 @@ function PrivacyEn() {
       <p>
         For your security, the times of failed unlock attempts are stored
         encrypted on your device and shown only to you. The log contains no
-        photos or location.
+        location.
+      </p>
+      <p>
+        If you turn on Intruder photo in Settings, the App takes one photo with
+        the front camera after a wrong PIN or password. The feature is off by
+        default. The photos are encrypted, stored only on your device, never
+        sent to us or any server, and not used for facial recognition. You can
+        delete them at any time; turning the feature off deletes all of them.
       </p>
       <h3>2.4 Preferences</h3>
-      <p>Settings such as language, theme and app icon are stored on your device.</p>
+      <p>Settings such as language and theme are stored on your device.</p>
 
       <h2>3. Permissions</h2>
       <ul>
         <li>
-          <strong>Camera and microphone:</strong> used only when you take a
-          photo or record a video inside the App; captures are saved directly
-          into the encrypted vault.
+          <strong>Camera and microphone:</strong> used when you take a photo or
+          record a video inside the App; captures are saved directly into the
+          encrypted vault. If you turn on Intruder photo, the front camera is
+          also used to take one photo after a wrong PIN or password.
         </li>
         <li>
           <strong>Photos / media:</strong> used only to import items you
@@ -305,6 +326,11 @@ function PrivacyEn() {
         </li>
         <li>
           <strong>Biometrics:</strong> optional, used to unlock the vault.
+        </li>
+        <li>
+          <strong>Motion sensor:</strong> if you turn on “Lock when face down”,
+          it is used to detect that the phone has been turned over. Sensor data
+          is not stored or sent.
         </li>
       </ul>
       <p>
@@ -381,7 +407,7 @@ function PrivacyEn() {
           Purchase records may be kept by RevenueCat, Apple or Google for as
           long as store and accounting obligations require. You can ask us to
           delete records linked to your anonymous user ID by writing to us
-          with the support ID shown in the App.
+          with your store order number.
         </li>
       </ul>
 
