@@ -59,7 +59,7 @@ function TermsTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 1 Temmuz 2026
+        <strong>Son güncelleme:</strong> 14 Aralık 2026
       </p>
 
       <h2>1. Kabul</h2>
@@ -170,7 +170,28 @@ function TermsTr() {
         gelir.
       </p>
 
-      <h2>12. İletişim</h2>
+      <h2>12. Premium Abonelik ve Reklamlar</h2>
+      <p>
+        Premium aylık veya yıllık otomatik yenilenen bir aboneliktir. Güncel
+        fiyat satın almadan önce mağazada gösterilir ve App Store veya Google
+        Play hesabınızdan tahsil edilir. Uygun kullanıcılara yıllık pakette
+        ücretsiz deneme sunulabilir; deneme bitmeden iptal edilmezse ücretli
+        dönem başlar. Abonelik, dönem bitiminden en az 24 saat önce iptal
+        edilmezse aynı süre ve fiyatla yenilenir.
+      </p>
+      <p>
+        Aboneliği mağazanızın abonelik ayarlarından yönetebilir ve iptal
+        edebilirsiniz; iptal, mevcut dönemin sonunda geçerli olur. İadeler Apple
+        veya Google&apos;ın iade politikalarına tabidir. Abonelik sona erdiğinde
+        kayıtlarınız silinmez; ücretsiz özellikler kullanılmaya devam eder,
+        yalnızca Premium araçlarına erişim kapanır.
+      </p>
+      <p>
+        Ücretsiz sürümde Google AdMob reklamları gösterilir. Premium aboneler
+        reklam görmez.
+      </p>
+
+      <h2>13. İletişim</h2>
       <p>Sorularınız için:</p>
       <p>
         <strong>E-posta:</strong>{" "}
@@ -191,7 +212,7 @@ function TermsEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> July 1, 2026
+        <strong>Last updated:</strong> December 14, 2026
       </p>
 
       <h2>1. Acceptance</h2>
@@ -298,7 +319,27 @@ function TermsEn() {
         use of the app constitutes acceptance of the updated terms.
       </p>
 
-      <h2>12. Contact</h2>
+      <h2>12. Premium Subscription and Ads</h2>
+      <p>
+        Premium is an auto-renewing monthly or yearly subscription. The current
+        price is shown in the store before you buy and is charged to your App
+        Store or Google Play account. Eligible users may get a free trial on the
+        yearly plan; if not cancelled before the trial ends, the paid period
+        starts. The subscription renews for the same period and price unless
+        cancelled at least 24 hours before the end of the current period.
+      </p>
+      <p>
+        You can manage and cancel it in your store&apos;s subscription settings;
+        cancellation takes effect at the end of the current period. Refunds
+        follow Apple&apos;s or Google&apos;s refund policies. When the
+        subscription ends your records are not deleted; free features keep
+        working and only Premium tools are locked.
+      </p>
+      <p>
+        The free version shows Google AdMob ads. Premium subscribers see no ads.
+      </p>
+
+      <h2>13. Contact</h2>
       <p>For questions:</p>
       <p>
         <strong>Email:</strong>{" "}

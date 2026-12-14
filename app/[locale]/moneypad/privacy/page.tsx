@@ -60,7 +60,7 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 8 Aralık 2026
+        <strong>Son güncelleme:</strong> 14 Aralık 2026
       </p>
 
       <h2>1. Giriş</h2>
@@ -169,8 +169,9 @@ function PrivacyTr() {
         <li>Tekrarlayan işlem kuralları</li>
       </ul>
       <p>
-        <strong>Önemli:</strong> Bu finansal veriler tamamen sizin manuel
-        girişinizle oluşur. MoneyPad hiçbir banka hesabına, kredi kartına veya
+        <strong>Önemli:</strong> Bu finansal veriler yalnızca sizin eklediğiniz
+        kayıtlardan oluşur (yazarak, fiş tarayarak, sesle veya dosya içe
+        aktararak). MoneyPad hiçbir banka hesabına, kredi kartına veya
         harici finansal kuruma bağlanmaz.
       </p>
 
@@ -245,6 +246,30 @@ function PrivacyTr() {
         devre dışı bırak) kontrol edebilirsiniz.
       </p>
 
+      <h3>2.5 Fiş Tarama, Sesli Giriş ve Dosya İçe Aktarma</h3>
+      <ul>
+        <li>
+          <strong>Fiş tarama:</strong> Fiş fotoğrafı cihazınızda işlenir ve
+          yüklenmez.
+        </li>
+        <li>
+          <strong>Sesli giriş:</strong> Sesli giriş mümkünse cihazda işlenir;
+          desteklenmiyorsa onayınızla Apple/Google tanıma hizmetine gönderilir,
+          ses saklanmaz. Ses kaydı sunucularımıza gelmez.
+        </li>
+        <li>
+          <strong>Dosya içe aktarma:</strong> CSV ve Excel dosyaları cihazınızda
+          okunur; yalnızca onayladığınız işlemler kaydedilir.
+        </li>
+      </ul>
+
+      <h3>2.6 Premium Abonelik</h3>
+      <p>
+        Premium aboneliğiniz varsa abonelik durumu, ürün, mağaza ve bitiş tarihi
+        bilgilerini saklarız. Ödeme App Store veya Google Play tarafından alınır;
+        ödeme bilgilerinizi biz görmeyiz.
+      </p>
+
       <h2>3. Bilgileri Nasıl Kullanıyoruz</h2>
       <p>Topladığımız bilgileri yalnızca şu amaçlarla kullanırız:</p>
       <ul>
@@ -295,6 +320,15 @@ function PrivacyTr() {
           reklam/cihaz verilerini reklamcılık, analiz ve dolandırıcılık
           önleme/güvenlik amaçlarıyla işleyebilir.
         </li>
+        <li>
+          <strong>RevenueCat:</strong> Abonelik durumunu bizim adımıza yönetir;
+          yalnızca hesap kimliğinizi ve satın alma bilgisini alır.
+        </li>
+        <li>
+          <strong>Apple / Google konuşma tanıma:</strong> Yalnızca cihaz içi
+          tanıma olmayan telefonlarda ve onayınızla, sesi metne çevirmek için
+          kullanılır.
+        </li>
       </ul>
       <p>
         Google ile giriş yaptığınızda, kimlik doğrulama Google'ın kendi güvenli
@@ -314,6 +348,9 @@ function PrivacyTr() {
       <p>
         Verilerinizi, hesabınız aktif olduğu sürece saklarız. Hesabınızı
         sildiğinizde, tüm kişisel ve finansal verileriniz kalıcı olarak silinir.
+        Apple, Google ve RevenueCat satın alma kayıtlarını kendi yasal
+        yükümlülükleri gereği saklayabilir. Hesabı silmek aboneliği iptal etmez;
+        aboneliği mağazanızın abonelik ayarlarından iptal etmeniz gerekir.
       </p>
 
       <h2>7. Haklarınız ve Veri Silme</h2>
@@ -402,7 +439,7 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> December 8, 2026
+        <strong>Last updated:</strong> December 14, 2026
       </p>
 
       <h2>1. Introduction</h2>
@@ -511,8 +548,9 @@ function PrivacyEn() {
         <li>Recurring transaction rules</li>
       </ul>
       <p>
-        <strong>Important:</strong> This financial data is created entirely
-        through your manual input. MoneyPad does not connect to any bank account,
+        <strong>Important:</strong> This financial data consists only of the
+        records you add (by typing, scanning a receipt, voice entry or importing
+        a file). MoneyPad does not connect to any bank account,
         credit card, or external financial institution.
       </p>
 
@@ -579,6 +617,31 @@ function PrivacyEn() {
         device settings (Google Settings → Ads → Opt out of Ads Personalization).
       </p>
 
+      <h3>2.5 Receipt Scanning, Voice Entry and File Import</h3>
+      <ul>
+        <li>
+          <strong>Receipt scanning:</strong> Receipt photos are processed on your
+          device and are not uploaded.
+        </li>
+        <li>
+          <strong>Voice entry:</strong> Voice entry is processed on your device
+          when possible; if your device doesn&apos;t support this, the audio is
+          sent to Apple&apos;s or Google&apos;s speech recognition service with
+          your consent. Audio is not stored and never reaches our servers.
+        </li>
+        <li>
+          <strong>File import:</strong> CSV and Excel files are read on your
+          device; only the transactions you confirm are saved.
+        </li>
+      </ul>
+
+      <h3>2.6 Premium Subscription</h3>
+      <p>
+        If you have a Premium subscription, we store its status, product, store
+        and expiry date. Payment is handled by the App Store or Google Play; we
+        never see your payment details.
+      </p>
+
       <h2>3. How We Use Your Information</h2>
       <p>We use the information we collect solely for:</p>
       <ul>
@@ -630,6 +693,15 @@ function PrivacyEn() {
           described in section 2.4 above for advertising, analytics, and fraud
           prevention/security purposes.
         </li>
+        <li>
+          <strong>RevenueCat:</strong> Manages subscription status on our behalf;
+          it receives only your account ID and purchase information.
+        </li>
+        <li>
+          <strong>Apple / Google speech recognition:</strong> Used only on phones
+          without on-device recognition and with your consent, to turn speech
+          into text.
+        </li>
       </ul>
       <p>
         When you sign in with Google, authentication occurs through Google's own
@@ -648,7 +720,9 @@ function PrivacyEn() {
       <p>
         We retain your data for as long as your account is active. When you
         delete your account, all your personal and financial data is permanently
-        deleted.
+        deleted. Apple, Google and RevenueCat may keep purchase records as
+        required by their legal obligations. Deleting your account does not cancel
+        your subscription; cancel it in your store&apos;s subscription settings.
       </p>
 
       <h2>7. Your Rights and Data Deletion</h2>
