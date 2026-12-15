@@ -42,6 +42,7 @@ export const routing = defineRouting({
     "/moneypad/privacy": "/moneypad/privacy",
     "/moneypad/terms": "/moneypad/terms",
     "/moneypad/delete-account": "/moneypad/delete-account",
+    "/photo-vault": "/photo-vault",
     "/photo-vault/privacy": "/photo-vault/privacy",
     "/photo-vault/terms": "/photo-vault/terms",
     "/castletap/gizlilik": {
