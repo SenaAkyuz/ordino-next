@@ -45,6 +45,9 @@ export const routing = defineRouting({
     "/photo-vault": "/photo-vault",
     "/photo-vault/privacy": "/photo-vault/privacy",
     "/photo-vault/terms": "/photo-vault/terms",
+    "/ai-cleaner": "/ai-cleaner",
+    "/ai-cleaner/privacy": "/ai-cleaner/privacy",
+    "/ai-cleaner/support": "/ai-cleaner/support",
     "/castletap/gizlilik": {
       tr: "/castletap/gizlilik",
       en: "/castletap/privacy",

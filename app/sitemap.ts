@@ -52,6 +52,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { href: "/blog", priority: 0.8, changeFrequency: "weekly" },
     { href: "/moneypad", priority: 0.5, changeFrequency: "monthly" },
     { href: "/photo-vault", priority: 0.5, changeFrequency: "monthly" },
+    { href: "/ai-cleaner", priority: 0.5, changeFrequency: "monthly" },
     {
       href: "/gizlilik-politikasi",
       priority: 0.4,
