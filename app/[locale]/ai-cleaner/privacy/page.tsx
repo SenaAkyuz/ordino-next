@@ -195,6 +195,19 @@ function PrivacyTr() {
         ekranındadır.
       </p>
 
+      <h3>3.9 Erişim Kodu (yalnızca Android)</h3>
+      <p>
+        Ayarlar’daki erişim kodu yalnızca mağaza incelemesi için verilen bir
+        kodla Plus’ı geçici olarak açar. Kodu girdiğinizde uygulama, kodu ve
+        RevenueCat’in uygulamaya özel anonim kullanıcı kimliğini Cloudflare
+        altyapısında çalışan kendi sunucumuza gönderir. Sunucu kodu doğrular ve
+        RevenueCat’ten bu kimliğe süreli Plus yetkisi ister. Her internet
+        bağlantısında olduğu gibi sunucu IP adresinizi görür. Kod, kimlik ve
+        IP adresi kaydedilmez ve saklanmaz (sunucu günlükleri kapalıdır); IP
+        adresi yalnızca hatalı denemeleri sınırlamak için kısa süre bellekte
+        sayılır. Kodu girmezseniz bu sunucuya hiçbir şey gönderilmez.
+      </p>
+
       <h2>4. Abonelik ve RevenueCat</h2>
       <p>
         Plus aboneliği için <strong>RevenueCat, Inc.</strong> (ABD) hizmet
@@ -236,8 +249,11 @@ function PrivacyTr() {
 
       <h2>5. Yurt Dışına Aktarım</h2>
       <p>
-        RevenueCat, Inc. (ABD) abonelik durumunu işler; aktarım ilgili
-        mevzuata uygun olarak yapılır.
+        RevenueCat, Inc. (ABD) abonelik durumunu işler. Hız testi ve erişim
+        kodu sunucumuz Cloudflare, Inc. (ABD) altyapısında çalışır; bu
+        işlevleri kullandığınızda IP adresiniz ve (erişim kodunda) anonim
+        RevenueCat kimliğiniz yurt dışındaki sunuculara iletilir ve
+        kaydedilmez. Aktarım, KVKK ve ilgili mevzuata uygun olarak yapılır.
       </p>
 
       <h2>6. Saklama Süresi</h2>
@@ -440,6 +456,20 @@ function PrivacyEn() {
         licenses.
       </p>
 
+      <h3>3.9 Access Code (Android only)</h3>
+      <p>
+        The access code in Settings temporarily unlocks Plus with a code
+        given only for app store review. When you enter a code, the App sends
+        the code and RevenueCat’s app-specific anonymous user ID to our own
+        server running on Cloudflare. The server checks the code and asks
+        RevenueCat to grant this ID time-limited Plus access. As with any
+        internet connection, the server sees your IP address. The code, the
+        ID and the IP address are not logged or stored (server logs are
+        turned off); the IP address is only counted briefly in memory to limit
+        wrong attempts. If you never enter a code, nothing is sent to this
+        server.
+      </p>
+
       <h2>4. Subscriptions and RevenueCat</h2>
       <p>
         For the Plus subscription we use <strong>RevenueCat, Inc.</strong>{" "}
@@ -480,8 +510,12 @@ function PrivacyEn() {
 
       <h2>5. International Transfers</h2>
       <p>
-        RevenueCat, Inc. (USA) processes subscription status; the transfer is
-        made in accordance with applicable law.
+        RevenueCat, Inc. (USA) processes subscription status. Our speed test
+        and access code server runs on Cloudflare, Inc. (USA) infrastructure;
+        when you use these features, your IP address and (for the access code)
+        your anonymous RevenueCat ID are sent to servers abroad and are not
+        stored. Transfers are made in accordance with applicable law,
+        including Turkish data protection law (KVKK).
       </p>
 
       <h2>6. Retention</h2>
