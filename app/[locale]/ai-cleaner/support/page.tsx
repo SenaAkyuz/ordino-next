@@ -103,9 +103,7 @@ function SupportTr() {
       <h2>Veri Silme</h2>
       <p>
         Fotoğraf ve videolarınız, uygulamanın cihazdaki dizini ve kararlarınız
-        yalnızca cihazınızdadır; uygulamayı kaldırmak bunları siler. Gmail
-        veya OneDrive bağlantısını uygulama içinden kaldırdığınızda erişim
-        anahtarı ve cihazdaki ilgili veriler silinir. Ayrıntılar:{" "}
+        yalnızca cihazınızdadır; uygulamayı kaldırmak bunları siler. Ayrıntılar:{" "}
         <Link href="/ai-cleaner/privacy" className={linkClass}>
           Gizlilik Politikası
         </Link>
@@ -135,9 +133,7 @@ function SupportTr() {
       </p>
       <h3>Hesap açmam gerekiyor mu?</h3>
       <p>
-        Hayır. Uygulama hesap veya giriş istemez. Google veya Microsoft
-        hesabınızı yalnızca Gmail ya da OneDrive temizliğini kullanmak
-        isterseniz bağlarsınız.
+        Hayır. Uygulama hesap veya giriş istemez.
       </p>
       <h3>Yanlışlıkla bir şey sildim.</h3>
       <p>
@@ -210,9 +206,7 @@ function SupportEn() {
       <h2>Delete Your Data</h2>
       <p>
         Your photos and videos, the app’s on-device index and your decisions
-        exist only on your device; uninstalling the app removes them. When you
-        disconnect Gmail or OneDrive in the app, the access token and the
-        related data on your device are deleted. Details:{" "}
+        exist only on your device; uninstalling the app removes them. Details:{" "}
         <Link href="/ai-cleaner/privacy" className={linkClass}>
           Privacy Policy
         </Link>
@@ -241,9 +235,7 @@ function SupportEn() {
       </p>
       <h3>Do I need an account?</h3>
       <p>
-        No. The app does not ask for an account or sign-in. You connect a
-        Google or Microsoft account only if you want to use Gmail or OneDrive
-        cleanup.
+        No. The app does not ask for an account or sign-in.
       </p>
       <h3>I deleted something by mistake.</h3>
       <p>
