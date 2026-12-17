@@ -15,12 +15,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? {
         title: "AI Cleaner — Privacy Policy",
         description:
-          "AI Cleaner – Phone Cleaner privacy policy. Photos, emails and files are processed on your device; no account, no ads, no analytics. Gmail and OneDrive connections are optional.",
+          "AI Cleaner – Phone Cleaner privacy policy. Photos, emails and files are processed on your device; no account, no ads, no analytics.",
       }
     : {
         title: "AI Cleaner — Gizlilik Politikası",
         description:
-          "AI Cleaner – Phone Cleaner gizlilik politikası. Fotoğraf, e-posta ve dosyalar cihazınızda işlenir; hesap, reklam ve analitik yoktur. Gmail ve OneDrive bağlantıları isteğe bağlıdır.",
+          "AI Cleaner – Phone Cleaner gizlilik politikası. Fotoğraf, e-posta ve dosyalar cihazınızda işlenir; hesap, reklam ve analitik yoktur.",
       };
 }
 
@@ -70,16 +70,15 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 16 Aralık 2026
+        <strong>Son güncelleme:</strong> 17 Aralık 2026
       </p>
 
       <p>
         <strong>Kısaca:</strong> Fotoğraf ve videolarınız cihazınızda analiz
         edilir; hiçbiri, dosya adları veya analiz sonuçları sunucumuza
         gönderilmez. Uygulama hesap açtırmaz. Reklam, analitik ve çökme
-        raporlama aracı yoktur. Gmail ve OneDrive bağlantıları isteğe bağlıdır;
-        bağlarsanız uygulama telefonunuzdan doğrudan Google veya Microsoft’a
-        bağlanır ve veriler yalnızca cihazınızda işlenir. Abonelik durumu
+        raporlama aracı yoktur. Uygulama herhangi bir bulut depolama hizmetine
+        bağlanmaz. Abonelik durumu
         RevenueCat ile yönetilir.
       </p>
 
@@ -112,11 +111,17 @@ function PrivacyTr() {
 
       <h2>3. Özellikler ve Bağlantılar</h2>
 
-      <h3>3.1 Gmail</h3>
+      <h3>3.1 Gmail (yakında)</h3>
+      <p>
+        Gmail temizliği uygulamanın şu anki sürümünde yoktur. Bir güncellemeyle
+        açıldığında bu bölüm geçerli olur.
+      </p>
       <p>
         Gmail temizliğini kullanmak isterseniz Google hesabınızı uygulamaya
         siz bağlarsınız. Uygulama telefonunuzdan doğrudan Gmail API’ye
-        bağlanır; arada bizim sunucumuz yoktur. E-posta başlıkları yalnızca
+        bağlanır; arada bizim sunucumuz yoktur. Uygulama yalnızca gönderen,
+        konu, boyut, etiketler ve abonelikten çıkma başlıklarını okur; e-posta
+        gövdesi ve ekleri okunmaz. Bu bilgiler yalnızca
         cihazınızda işlenir; şirket sunucumuza veya üçüncü taraflara
         gönderilmez, reklam veya yapay zekâ modeli eğitimi için kullanılmaz ve
         insanlar tarafından okunmaz.
@@ -139,11 +144,10 @@ function PrivacyTr() {
         ’na uygun olacaktır.
       </p>
 
-      <h3>3.2 OneDrive</h3>
+      <h3>3.2 Bulut Depolama</h3>
       <p>
-        Microsoft hesabınızı bağlarsanız OneDrive dosya listeniz yalnızca
-        cihazınızda işlenir. Uygulama üzerinden sildiğiniz dosyalar OneDrive
-        geri dönüşüm kutusuna gider ve oradan geri alınabilir.
+        Uygulama OneDrive veya başka bir bulut depolama hizmetine bağlanmaz ve
+        dosyalarınızı hiçbir yere yüklemez.
       </p>
 
       <h3>3.3 Kişiler ve Takvim</h3>
@@ -155,30 +159,40 @@ function PrivacyTr() {
 
       <h3>3.4 Hız Testi</h3>
       <p>
-        Hız testi, ölçüm için [HIZ TESTİ SAĞLAYICISI] sunucusuna bağlanır. Bu
-        bağlantı sırasında sağlayıcı IP adresinizi görür.
+        Hız testini başlattığınızda uygulama, Cloudflare altyapısında çalışan
+        kendi ölçüm sunucumuza rastgele üretilmiş test verisi indirir ve
+        yükler. Dosyanız, cihaz kimliğiniz veya hesap bilginiz gönderilmez.
+        Her internet bağlantısında olduğu gibi sunucu IP adresinizi görür; bu
+        adresi kaydetmeyiz ve saklamayız (sunucu günlükleri kapalıdır).
       </p>
 
       <h3>3.5 Anı Haritası</h3>
       <p>
         Konum yalnızca fotoğrafların kendi konum bilgisinden (EXIF) okunur;
-        uygulama cihazınızın konum iznini istemez. Harita görüntüsü iPhone’da
-        Apple Haritalar’dan, Android’de [HARİTA SAĞLAYICISI]’ndan gelir.
+        uygulama cihazınızın konum iznini istemez. Harita ve şehir adları
+        uygulamayla birlikte gelen çevrimdışı verilerden (Natural Earth,
+        GeoNames) çizilir; konumunuz hiçbir yere gönderilmez.
       </p>
 
       <h3>3.6 Gizli Kasa</h3>
-      <p>Kasaya eklediğiniz dosyalar cihazınızda şifreli olarak saklanır.</p>
+      <p>
+        Kasaya eklediğiniz dosyalar cihazınızda şifreli olarak saklanır ve
+        hiçbir yere yedeklenmez. Kurtarma yoktur: PIN’inizi unutursanız veya
+        uygulamayı silerseniz kasadaki dosyalar geri getirilemez.
+      </p>
 
       <h3>3.7 Yapay Zekâ Araçları</h3>
       <p>
-        Benzer fotoğraf bulma, arka plan silme ve renklendirme gibi yapay zekâ
+        Benzer fotoğraf bulma, arka plan silme ve renklendirme (yalnız Android) gibi yapay zekâ
         araçları cihazınızda çalışır; fotoğraflarınız bu işlemler için hiçbir
         sunucuya gönderilmez.
       </p>
 
       <h3>3.8 Aylık Klip Müziği</h3>
       <p>
-        Aylık kliplerde telifsiz müzik kullanılır. Atıflar: [ATIF SAYFASI].
+        Aylık kliplerde kamu malı (CC0) müzikler kullanılır. Müzik, model ve
+        harita verisi atıfları uygulamada Ayarlar &gt; Açık kaynak lisansları
+        ekranındadır.
       </p>
 
       <h2>4. Abonelik ve RevenueCat</h2>
@@ -215,7 +229,9 @@ function PrivacyTr() {
           revenuecat.com/privacy
         </ExternalLink>
         . Mağaza işlemleri için Apple ve Google’ın kendi gizlilik politikaları
-        geçerlidir.
+        geçerlidir. Android’de Google Play Faturalandırma kitaplığı, satın alma
+        işlemleri sırasında Google’a tanılama bilgisi gönderebilir; bu veriler
+        Google’ın gizlilik politikasına tabidir.
       </p>
 
       <h2>5. Yurt Dışına Aktarım</h2>
@@ -226,8 +242,8 @@ function PrivacyTr() {
 
       <h2>6. Saklama Süresi</h2>
       <p>
-        Cihazdaki veriler uygulamayı kaldırana kadar tutulur. Gmail ve
-        OneDrive’a ait yerel veriler, bağlantıyı kaldırdığınızda silinir.
+        Cihazdaki veriler uygulamayı kaldırana kadar tutulur. Gmail’e ait
+        yerel veriler, bağlantıyı kaldırdığınızda silinir.
         Abonelik kayıtları, mağaza ve muhasebe yükümlülüklerinin gerektirdiği
         süre boyunca RevenueCat, Apple veya Google tarafından saklanabilir.
         Silme talebi için bkz. madde 7.
@@ -263,7 +279,7 @@ function PrivacyTr() {
 
       <h2>9. Güvenlik</h2>
       <p>
-        RevenueCat, Google ve Microsoft ile iletişim şifreli (HTTPS) bağlantı
+        RevenueCat, Google ve hız testi sunucumuzla iletişim şifreli (HTTPS) bağlantı
         üzerinden yapılır. Cihazdaki veriler işletim sisteminin uygulamaya
         ayırdığı korumalı alanda tutulur.
       </p>
@@ -301,17 +317,15 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> December 16, 2026
+        <strong>Last updated:</strong> December 17, 2026
       </p>
 
       <p>
         <strong>In short:</strong> Your photos and videos are analyzed on your
         device; none of them, nor file names or analysis results, are sent to
         our servers. The App does not ask you to create an account. There are
-        no ads, analytics or crash-reporting tools. Gmail and OneDrive
-        connections are optional; if you connect them, the App connects
-        directly from your phone to Google or Microsoft and the data is
-        processed only on your device. Subscription status is managed by
+        no ads, analytics or crash-reporting tools. The App does not connect
+        to any cloud storage service. Subscription status is managed by
         RevenueCat.
       </p>
 
@@ -344,12 +358,18 @@ function PrivacyEn() {
 
       <h2>3. Features and Connections</h2>
 
-      <h3>3.1 Gmail</h3>
+      <h3>3.1 Gmail (coming soon)</h3>
+      <p>
+        Gmail cleanup is not in the current version of the App. This section
+        applies once it is turned on in an update.
+      </p>
       <p>
         If you want to use Gmail cleanup, you choose to connect your Google
         account to the App. The App connects directly from your phone to the
-        Gmail API; there is no server of ours in between. Email headers are
-        processed only on your device; they are not sent to our servers or to
+        Gmail API; there is no server of ours in between. The App reads only
+        the sender, subject, size, labels and unsubscribe headers; message
+        bodies and attachments are not read. This information is processed
+        only on your device; they are not sent to our servers or to
         third parties, are not used for advertising or to train AI models, and
         are not read by humans.
       </p>
@@ -369,11 +389,10 @@ function PrivacyEn() {
         , including the Limited Use requirements.
       </p>
 
-      <h3>3.2 OneDrive</h3>
+      <h3>3.2 Cloud Storage</h3>
       <p>
-        If you connect your Microsoft account, your OneDrive file list is
-        processed only on your device. Files you delete through the App go to
-        the OneDrive recycle bin, where they can be restored.
+        The App does not connect to OneDrive or any other cloud storage
+        service and does not upload your files anywhere.
       </p>
 
       <h3>3.3 Contacts and Calendar</h3>
@@ -385,32 +404,40 @@ function PrivacyEn() {
 
       <h3>3.4 Speed Test</h3>
       <p>
-        The speed test connects to a [HIZ TESTİ SAĞLAYICISI] server to take
-        the measurement. During this connection the provider sees your IP
-        address.
+        When you start a speed test, the App downloads and uploads randomly
+        generated test data to our own measurement server running on
+        Cloudflare. No files, device identifiers or account details are sent.
+        As with any internet connection, the server sees your IP address; we
+        do not log or store it (server logs are turned off).
       </p>
 
       <h3>3.5 Memory Map</h3>
       <p>
         Location is read only from the photos’ own location data (EXIF); the
-        App does not ask for your device’s location permission. Map imagery
-        comes from Apple Maps on iPhone and from [HARİTA SAĞLAYICISI] on
-        Android.
+        App does not ask for your device’s location permission. The map and
+        city names are drawn from offline data that ships with the App
+        (Natural Earth, GeoNames); your location is not sent anywhere.
       </p>
 
       <h3>3.6 Secret Vault</h3>
-      <p>Files you add to the vault are stored encrypted on your device.</p>
+      <p>
+        Files you add to the vault are stored encrypted on your device and are
+        not backed up anywhere. There is no recovery: if you forget your PIN or
+        delete the App, vault files cannot be restored.
+      </p>
 
       <h3>3.7 AI Tools</h3>
       <p>
         AI tools such as similar photo detection, background removal and
-        colorization run on your device; your photos are not sent to any
+        colorization (Android only) run on your device; your photos are not sent to any
         server for these features.
       </p>
 
       <h3>3.8 Monthly Clip Music</h3>
       <p>
-        Monthly clips use royalty-free music. Attributions: [ATIF SAYFASI].
+        Monthly clips use public-domain (CC0) music. Attributions for music,
+        models and map data are in the App under Settings &gt; Open source
+        licenses.
       </p>
 
       <h2>4. Subscriptions and RevenueCat</h2>
@@ -446,6 +473,9 @@ function PrivacyEn() {
           revenuecat.com/privacy
         </ExternalLink>
         . Apple’s and Google’s privacy policies apply to store transactions.
+        On Android, the Google Play Billing library may send diagnostic
+        information to Google during purchases; that data is subject to
+        Google’s privacy policy.
       </p>
 
       <h2>5. International Transfers</h2>
@@ -456,8 +486,8 @@ function PrivacyEn() {
 
       <h2>6. Retention</h2>
       <p>
-        On-device data is kept until you uninstall the App. Local Gmail and
-        OneDrive data is deleted when you disconnect the account. Subscription
+        On-device data is kept until you uninstall the App. Local Gmail data
+        is deleted when you disconnect the account. Subscription
         records may be kept by RevenueCat, Apple or Google for as long as store
         and accounting obligations require. For deletion requests see section
         7.
@@ -493,7 +523,7 @@ function PrivacyEn() {
 
       <h2>9. Security</h2>
       <p>
-        Communication with RevenueCat, Google and Microsoft uses encrypted
+        Communication with RevenueCat, Google and our speed test server uses encrypted
         (HTTPS) connections. On-device data is kept in the protected storage
         the operating system assigns to the App.
       </p>
