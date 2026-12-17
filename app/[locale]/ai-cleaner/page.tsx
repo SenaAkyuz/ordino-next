@@ -14,12 +14,12 @@ const meta = {
   en: {
     title: "AI Cleaner – Phone Cleaner",
     description:
-      "AI Cleaner finds similar, blurry and duplicate photos, cleans up Gmail, OneDrive, contacts and calendar, and keeps private files in an encrypted vault. Analysis runs on your device.",
+      "AI Cleaner finds similar, blurry and duplicate photos, tidies contacts and calendar, and keeps private files in an encrypted vault. Analysis runs on your device.",
   },
   tr: {
     title: "AI Cleaner – Telefon Temizleyici",
     description:
-      "AI Cleaner benzer, bulanık ve yinelenen fotoğrafları bulur; Gmail, OneDrive, kişiler ve takvimi düzenler, özel dosyaları şifreli kasada saklar. Analiz cihazınızda yapılır.",
+      "AI Cleaner benzer, bulanık ve yinelenen fotoğrafları bulur; kişiler ve takvimi düzenler, özel dosyaları şifreli kasada saklar. Analiz cihazınızda yapılır.",
   },
 };
 
@@ -89,13 +89,10 @@ function AboutTr() {
           yinelenen fotoğrafları ve büyük videoları bulur.
         </li>
         <li>
-          <strong>Gmail temizliği:</strong> İsterseniz Google hesabınızı
-          bağlarsınız; uygulama gereksiz e-postaları gruplar ve seçtiklerinizi
-          Çöp Kutusu’na taşır.
-        </li>
-        <li>
-          <strong>OneDrive temizliği:</strong> İsterseniz Microsoft hesabınızı
-          bağlarsınız; büyük ve gereksiz dosyaları bulmanıza yardımcı olur.
+          <strong>Gmail temizliği (yakında):</strong> Henüz uygulamada yok.
+          Açıldığında, isterseniz Google hesabınızı bağlarsınız; uygulama
+          e-postaları gönderene göre gruplar ve seçtiklerinizi Gmail Çöp
+          Kutusu’na taşır.
         </li>
         <li>
           <strong>Kişiler ve takvim:</strong> Yinelenen kişileri ve eski
@@ -107,7 +104,7 @@ function AboutTr() {
         </li>
         <li>
           <strong>Yapay zekâ araçları:</strong> Arka plan silme ve renklendirme
-          gibi araçlar cihazınızda çalışır.
+          (yalnız Android) gibi araçlar cihazınızda çalışır.
         </li>
         <li>
           <strong>Anı haritası ve aylık klipler:</strong> Fotoğraflarınızı
@@ -123,8 +120,7 @@ function AboutTr() {
       <p>
         Analiz cihazınızda yapılır; fotoğraflarınız, e-postalarınız ve
         dosyalarınız sunucularımıza gönderilmez. Uygulama hesap açtırmaz,
-        reklam ve analitik aracı içermez. Google ve Microsoft bağlantıları
-        isteğe bağlıdır ve istediğiniz zaman kaldırılabilir. Ayrıntılar için{" "}
+        reklam ve analitik aracı içermez. Ayrıntılar için{" "}
         <Link href="/ai-cleaner/privacy" className={linkClass}>
           Gizlilik Politikası
         </Link>
@@ -162,13 +158,10 @@ function AboutEn() {
           duplicate photos and large videos.
         </li>
         <li>
-          <strong>Gmail cleanup:</strong> if you choose to connect your Google
-          account, the app groups unwanted emails and moves the ones you select
-          to Trash.
-        </li>
-        <li>
-          <strong>OneDrive cleanup:</strong> if you choose to connect your
-          Microsoft account, it helps you find large and unneeded files.
+          <strong>Gmail cleanup (coming soon):</strong> not in the app yet.
+          When it is available, you can choose to connect your Google account;
+          the app groups emails by sender and moves the ones you select to
+          Gmail Trash.
         </li>
         <li>
           <strong>Contacts and calendar:</strong> tidies duplicate contacts and
@@ -180,7 +173,7 @@ function AboutEn() {
         </li>
         <li>
           <strong>AI tools:</strong> tools such as background removal and
-          colorization run on your device.
+          colorization (Android only) run on your device.
         </li>
         <li>
           <strong>Memory map and monthly clips:</strong> shows your photos on a
@@ -196,8 +189,7 @@ function AboutEn() {
       <p>
         Analysis runs on your device; your photos, emails and files are not
         sent to our servers. The app has no account, no ads and no analytics.
-        Google and Microsoft connections are optional and can be removed at any
-        time. For details, read the{" "}
+        For details, read the{" "}
         <Link href="/ai-cleaner/privacy" className={linkClass}>
           Privacy Policy
         </Link>
