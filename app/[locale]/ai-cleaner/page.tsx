@@ -119,8 +119,10 @@ function AboutTr() {
       <h2>Gizlilik</h2>
       <p>
         Analiz cihazınızda yapılır; fotoğraflarınız, e-postalarınız ve
-        dosyalarınız sunucularımıza gönderilmez. Uygulama hesap açtırmaz,
-        reklam ve analitik aracı içermez. Ayrıntılar için{" "}
+        dosyalarınız sunucularımıza gönderilmez. Uygulama hesap açtırmaz.
+        Ücretsiz kullanımda Google AdMob reklamları gösterilir; Plus’ta reklam
+        yoktur. Fotoğraf, video, kişi, takvim ve e-posta içeriğiniz reklam için
+        kullanılmaz. Ayrıntılar için{" "}
         <Link href="/ai-cleaner/privacy" className={linkClass}>
           Gizlilik Politikası
         </Link>
@@ -188,7 +190,9 @@ function AboutEn() {
       <h2>Privacy</h2>
       <p>
         Analysis runs on your device; your photos, emails and files are not
-        sent to our servers. The app has no account, no ads and no analytics.
+        sent to our servers. The app has no account. Free use shows Google
+        AdMob ads; Plus is ad-free. Your photos, videos, contacts, calendar and
+        email are never used for ads.
         For details, read the{" "}
         <Link href="/ai-cleaner/privacy" className={linkClass}>
           Privacy Policy
