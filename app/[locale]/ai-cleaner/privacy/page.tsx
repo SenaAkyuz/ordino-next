@@ -15,12 +15,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? {
         title: "AI Cleaner — Privacy Policy",
         description:
-          "AI Cleaner – Phone Cleaner privacy policy. Photos, emails and files are processed on your device; no account, no ads, no analytics.",
+          "AI Cleaner – Phone Cleaner privacy policy. Photos, emails and files are processed on your device; no account and no analytics; the free version shows Google AdMob ads, Plus is ad-free.",
       }
     : {
         title: "AI Cleaner — Gizlilik Politikası",
         description:
-          "AI Cleaner – Phone Cleaner gizlilik politikası. Fotoğraf, e-posta ve dosyalar cihazınızda işlenir; hesap, reklam ve analitik yoktur.",
+          "AI Cleaner – Phone Cleaner gizlilik politikası. Fotoğraf, e-posta ve dosyalar cihazınızda işlenir; hesap ve analitik yoktur; ücretsiz sürümde Google AdMob reklamları gösterilir, Plus reklamsızdır.",
       };
 }
 
@@ -70,14 +70,16 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 17 Aralık 2026
+        <strong>Son güncelleme:</strong> 21 Aralık 2026
       </p>
 
       <p>
         <strong>Kısaca:</strong> Fotoğraf ve videolarınız cihazınızda analiz
         edilir; hiçbiri, dosya adları veya analiz sonuçları sunucumuza
-        gönderilmez. Uygulama hesap açtırmaz. Reklam, analitik ve çökme
-        raporlama aracı yoktur. Uygulama herhangi bir bulut depolama hizmetine
+        gönderilmez. Uygulama hesap açtırmaz. Ücretsiz kullanımda Google AdMob
+        reklamları gösterilir; Plus aboneleri reklam görmez. Fotoğraf, video,
+        kişi, takvim ve e-posta içeriğiniz reklam için kullanılmaz veya
+        paylaşılmaz. Analitik ve çökme raporlama aracı yoktur. Uygulama herhangi bir bulut depolama hizmetine
         bağlanmaz. Abonelik durumu
         RevenueCat ile yönetilir.
       </p>
@@ -208,6 +210,49 @@ function PrivacyTr() {
         sayılır. Kodu girmezseniz bu sunucuya hiçbir şey gönderilmez.
       </p>
 
+      <h3>3.10 Reklamlar (Google AdMob)</h3>
+      <p>
+        Uygulamanın ücretsiz sürümünde reklamlar Google Ireland Limited ve
+        Google LLC (“Google”) tarafından sağlanan Google AdMob ile gösterilir.
+        Reklamlar Araçlar sekmesinin altında bir banner olarak ve tam ekran
+        olarak görünür; ücretsiz sürümde her silme işleminden önce bir ödüllü
+        reklam izlenir. Plus abonelerinde reklam kitaplığı hiç başlatılmaz.
+      </p>
+      <p>
+        Reklam gösterildiğinde Google şunları toplayabilir: IP adresi (yaklaşık
+        konum), cihaz ve uygulama bilgileri, reklamla etkileşimler (gösterim,
+        tıklama), tanılama verileri ve izin verdiyseniz reklam kimliği (iOS’ta
+        IDFA, Android’de reklam kimliği). Amaçlar: reklam göstermek ve ölçmek,
+        izin verdiyseniz kişiselleştirmek ve dolandırıcılığı önlemek. Google’ın
+        verileri nasıl kullandığı için:{" "}
+        <ExternalLink href="https://policies.google.com/technologies/partner-sites">
+          policies.google.com/technologies/partner-sites
+        </ExternalLink>
+        .
+      </p>
+      <p>
+        Fotoğraf, video, kişi, takvim, Gmail ve Gizli Kasa içeriğiniz, dosya
+        adlarınız ve analiz sonuçlarınız reklam için kullanılmaz ve Google’a
+        gönderilmez.
+      </p>
+      <p>
+        <strong>Seçimleriniz:</strong> AB, Birleşik Krallık ve İsviçre’de
+        reklamlar başlamadan önce rızanız sorulur; reddedebilirsiniz. ABD’nin
+        ilgili eyaletlerinde verilerinizin reklam amacıyla paylaşılmasını
+        reddedebilirsiniz. iOS’ta reklam kimliği yalnızca uygulama izleme
+        iznini verirseniz kullanılır. Kararınızı uygulamada Ayarlar &gt;
+        Gizlilik seçenekleri ile değiştirebilirsiniz (bu satır, bölgenizde
+        gerekiyorsa görünür). Android’de reklam kimliğinizi cihaz ayarlarından
+        sıfırlayabilir veya silebilirsiniz. Kişiselleştirmeyi reddederseniz
+        yine reklam görürsünüz, ancak bunlar size göre seçilmez.
+      </p>
+      <p>
+        Dayanak: kişiselleştirilmiş reklam ve reklam kimliği için açık rıza
+        (KVKK m.5/1; GDPR m.6/1-a); kişiselleştirilmemiş reklamın gösterimi,
+        ölçümü ve dolandırıcılığın önlenmesi için meşru menfaat (KVKK m.5/2-f;
+        GDPR m.6/1-f).
+      </p>
+
       <h2>4. Abonelik ve RevenueCat</h2>
       <p>
         Plus aboneliği için <strong>RevenueCat, Inc.</strong> (ABD) hizmet
@@ -235,8 +280,8 @@ function PrivacyTr() {
       <p>
         RevenueCat’e adınız, e-postanız, medyanız, dosya adlarınız veya analiz
         sonuçlarınız gönderilmez. RevenueCat tanılama özelliği kapalıdır.
-        Verilerinizi satmayız, reklam amacıyla paylaşmayız ve sizi uygulamalar
-        veya siteler arasında izlemeyiz. RevenueCat’in veri işleme uygulamaları
+        RevenueCat’e gönderilen veriler reklam için kullanılmaz; reklamlarla
+        ilgili veriler için bkz. madde 3.10. RevenueCat’in veri işleme uygulamaları
         için:{" "}
         <ExternalLink href="https://www.revenuecat.com/privacy">
           revenuecat.com/privacy
@@ -253,7 +298,9 @@ function PrivacyTr() {
         kodu sunucumuz Cloudflare, Inc. (ABD) altyapısında çalışır; bu
         işlevleri kullandığınızda IP adresiniz ve (erişim kodunda) anonim
         RevenueCat kimliğiniz yurt dışındaki sunuculara iletilir ve
-        kaydedilmez. Aktarım, KVKK ve ilgili mevzuata uygun olarak yapılır.
+        kaydedilmez. Reklam verileri Google tarafından ABD dahil yurt dışındaki
+        sunucularda işlenebilir. Aktarım, KVKK ve ilgili mevzuata uygun olarak
+        yapılır.
       </p>
 
       <h2>6. Saklama Süresi</h2>
@@ -273,8 +320,10 @@ function PrivacyTr() {
         erişim, düzeltme, silme, işlemeyi sınırlama, taşınabilirlik ve itiraz
         haklarınız ile denetim makamına şikâyet hakkınız; California’daysanız
         CCPA/CPRA kapsamında bilgi edinme, silme ve düzeltme haklarınız vardır.
-        Kişisel verileri satmıyor veya paylaşmıyoruz ve hak kullanımınız
-        nedeniyle ayrımcılık yapmayız.
+        Kişisel verilerinizi para karşılığında satmayız. Ücretsiz sürümde
+        reklam verileri Google ile paylaşılabilir; ABD eyalet yasaları
+        kapsamındaysanız bu paylaşımı uygulamadaki gizlilik seçeneklerinden
+        reddedebilirsiniz. Hak kullanımınız nedeniyle ayrımcılık yapmayız.
       </p>
       <p>
         Başvuru:{" "}
@@ -333,14 +382,16 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> December 17, 2026
+        <strong>Last updated:</strong> December 21, 2026
       </p>
 
       <p>
         <strong>In short:</strong> Your photos and videos are analyzed on your
         device; none of them, nor file names or analysis results, are sent to
-        our servers. The App does not ask you to create an account. There are
-        no ads, analytics or crash-reporting tools. The App does not connect
+        our servers. The App does not ask you to create an account. Free use
+        shows Google AdMob ads; Plus subscribers see no ads. Your photos,
+        videos, contacts, calendar and email are never used for or shared with
+        ads. There are no analytics or crash-reporting tools. The App does not connect
         to any cloud storage service. Subscription status is managed by
         RevenueCat.
       </p>
@@ -470,6 +521,49 @@ function PrivacyEn() {
         server.
       </p>
 
+      <h3>3.10 Ads (Google AdMob)</h3>
+      <p>
+        The free version of the App shows ads through Google AdMob, provided
+        by Google Ireland Limited and Google LLC (“Google”). Ads appear as a
+        banner at the bottom of the Tools tab and full screen; in the free
+        version, one rewarded ad is watched before each deletion. For Plus subscribers the ads
+        library is never started.
+      </p>
+      <p>
+        When an ad is shown, Google may collect your IP address (approximate
+        location), device and app information, ad interactions (impressions,
+        clicks), diagnostic data and, if you allow it, your advertising
+        identifier (IDFA on iOS, advertising ID on Android). The purposes are
+        to show and measure ads, to personalize them if you consent, and to
+        prevent fraud. For how Google uses data, see{" "}
+        <ExternalLink href="https://policies.google.com/technologies/partner-sites">
+          policies.google.com/technologies/partner-sites
+        </ExternalLink>
+        .
+      </p>
+      <p>
+        Your photos, videos, contacts, calendar, Gmail and Secret Vault
+        content, file names and analysis results are never used for ads and
+        are not sent to Google.
+      </p>
+      <p>
+        <strong>Your choices:</strong> In the EEA, the UK and Switzerland you
+        are asked for consent before ads start, and you can decline. In
+        applicable US states you can opt out of the sharing of your data for
+        advertising. On iOS the advertising identifier is used only if you
+        allow app tracking. You can change your choice in the App under
+        Settings &gt; Privacy options (this row appears where your region
+        requires it). On Android you can reset or delete your advertising ID
+        in device settings. If you decline personalization you still see ads,
+        but they are not chosen for you.
+      </p>
+      <p>
+        Legal basis: consent for personalized ads and the advertising
+        identifier (GDPR Art. 6(1)(a); KVKK Art. 5/1); legitimate interests for
+        serving and measuring non-personalized ads and preventing fraud (GDPR
+        Art. 6(1)(f); KVKK Art. 5/2-f).
+      </p>
+
       <h2>4. Subscriptions and RevenueCat</h2>
       <p>
         For the Plus subscription we use <strong>RevenueCat, Inc.</strong>{" "}
@@ -496,9 +590,9 @@ function PrivacyEn() {
       </ul>
       <p>
         We do not send RevenueCat your name, email, media, file names or
-        analysis results. RevenueCat diagnostics are turned off. We do not sell
-        your data or share it for advertising, and we do not track you across
-        apps or websites. For RevenueCat’s data practices, see{" "}
+        analysis results. RevenueCat diagnostics are turned off. Data sent to
+        RevenueCat is not used for advertising; for ad-related data, see
+        section 3.10. For RevenueCat’s data practices, see{" "}
         <ExternalLink href="https://www.revenuecat.com/privacy">
           revenuecat.com/privacy
         </ExternalLink>
@@ -514,7 +608,9 @@ function PrivacyEn() {
         and access code server runs on Cloudflare, Inc. (USA) infrastructure;
         when you use these features, your IP address and (for the access code)
         your anonymous RevenueCat ID are sent to servers abroad and are not
-        stored. Transfers are made in accordance with applicable law,
+        stored. Ad data may be processed by Google on servers outside your
+        country, including in the USA. Transfers are made in accordance with
+        applicable law,
         including Turkish data protection law (KVKK).
       </p>
 
@@ -535,8 +631,10 @@ function PrivacyEn() {
         rectification, erasure, restriction, portability and objection, and
         the right to complain to a supervisory authority; if you are in
         California, the CCPA/CPRA gives you rights to know, delete and correct.
-        We do not sell or share personal information and do not discriminate
-        against you for exercising your rights.
+        We do not sell personal information for money. In the free version,
+        ad data may be shared with Google; if US state laws apply to you, you
+        can opt out of this sharing in the App's privacy options. We do not
+        discriminate against you for exercising your rights.
       </p>
       <p>
         To apply, email{" "}
