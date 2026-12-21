@@ -112,12 +112,12 @@ const copy = {
       {
         icon: EyeOff,
         title: "Intruder photo",
-        desc: "Optional: after a wrong PIN, the front camera takes one photo, kept encrypted on your device. Off by default.",
+        desc: "Premium, optional: after a wrong PIN, the front camera takes one photo, kept encrypted on your device. Off by default.",
       },
       {
         icon: Smartphone,
         title: "Lock when face down",
-        desc: "Turn the phone over and the vault locks itself. Failed unlock attempts are logged for you to review.",
+        desc: "Premium: turn the phone over and the vault locks itself. Failed unlock attempts are counted on every plan; Premium shows when each one happened.",
       },
     ],
     howLabel: "How it works",
@@ -176,8 +176,10 @@ const copy = {
         tagline: "Monthly, annual or one-time lifetime",
         items: [
           "Unlimited items and albums",
-          "Alternative app icons",
+          "Intruder photo and lock when face down",
+          "Date and time of every failed unlock",
           "Everything in Free",
+          "Annual plan starts with a free trial",
           "Prices shown in your local currency in the store",
         ],
       },
@@ -209,7 +211,7 @@ const copy = {
       },
       {
         q: "Is it free?",
-        a: "Core features are free. Premium is optional and removes the item and album limits.",
+        a: "Core features are free, including encryption, backup and recovery. Premium is optional: it removes the item and album limits and adds intruder photo, lock when face down and the times of failed unlocks.",
       },
     ],
     faqPrivacyQ: "Where can I read the privacy policy?",
@@ -263,12 +265,12 @@ const copy = {
       {
         icon: EyeOff,
         title: "Davetsiz fotoğrafı",
-        desc: "İsteğe bağlı: yanlış PIN sonrası ön kamera tek bir fotoğraf çeker, cihazınızda şifreli saklanır. Varsayılan olarak kapalıdır.",
+        desc: "Premium, isteğe bağlı: yanlış PIN sonrası ön kamera tek bir fotoğraf çeker, cihazınızda şifreli saklanır. Varsayılan olarak kapalıdır.",
       },
       {
         icon: Smartphone,
         title: "Ters çevirince kilitle",
-        desc: "Telefonu yüzüstü çevirin, kasa kendini kilitlesin. Başarısız giriş denemeleri size gösterilmek üzere kaydedilir.",
+        desc: "Premium: telefonu yüzüstü çevirin, kasa kendini kilitlesin. Başarısız giriş denemeleri her planda sayılır; Premium her birinin ne zaman olduğunu gösterir.",
       },
     ],
     howLabel: "Nasıl çalışır",
@@ -327,7 +329,8 @@ const copy = {
         tagline: "Aylık, yıllık veya tek seferlik ömür boyu",
         items: [
           "Sınırsız öğe ve albüm",
-          "Alternatif uygulama ikonları",
+          "Davetsiz fotoğrafı ve ters çevirince kilitle",
+          "Başarısız girişlerin tarih ve saati",
           "Ücretsiz plandaki her şey",
           "Fiyatlar mağazada yerel para biriminizle gösterilir",
         ],
@@ -360,7 +363,7 @@ const copy = {
       },
       {
         q: "Ücretsiz mi?",
-        a: "Temel kullanım ücretsizdir. Premium isteğe bağlıdır ve öğe ile albüm sınırlarını kaldırır.",
+        a: "Şifreleme, yedekleme ve kurtarma dahil temel kullanım ücretsizdir. Premium isteğe bağlıdır: öğe ve albüm sınırlarını kaldırır; davetsiz fotoğrafı, ters çevirince kilitle ve başarısız girişlerin zamanlarını ekler.",
       },
     ],
     faqPrivacyQ: "Gizlilik politikasını nereden okuyabilirim?",
