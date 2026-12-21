@@ -214,9 +214,9 @@ function PrivacyTr() {
       <p>
         Uygulamanın ücretsiz sürümünde reklamlar Google Ireland Limited ve
         Google LLC (“Google”) tarafından sağlanan Google AdMob ile gösterilir.
-        Reklamlar yalnızca Araçlar sekmesinin altında bir banner olarak ve bir
-        işlemin sonuç ekranından çıkarken, belirli aralıklarla tam ekran
-        olarak görünür. Plus abonelerinde reklam kitaplığı hiç başlatılmaz.
+        Reklamlar Araçlar sekmesinin altında bir banner olarak ve tam ekran
+        olarak görünür; ücretsiz sürümde her silme işleminden önce bir ödüllü
+        reklam izlenir. Plus abonelerinde reklam kitaplığı hiç başlatılmaz.
       </p>
       <p>
         Reklam gösterildiğinde Google şunları toplayabilir: IP adresi (yaklaşık
@@ -524,9 +524,9 @@ function PrivacyEn() {
       <h3>3.10 Ads (Google AdMob)</h3>
       <p>
         The free version of the App shows ads through Google AdMob, provided
-        by Google Ireland Limited and Google LLC (“Google”). Ads appear only as
-        a banner at the bottom of the Tools tab and, at limited intervals, full
-        screen when you leave a result screen. For Plus subscribers the ads
+        by Google Ireland Limited and Google LLC (“Google”). Ads appear as a
+        banner at the bottom of the Tools tab and full screen; in the free
+        version, one rewarded ad is watched before each deletion. For Plus subscribers the ads
         library is never started.
       </p>
       <p>
