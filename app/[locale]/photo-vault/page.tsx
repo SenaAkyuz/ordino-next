@@ -35,12 +35,12 @@ const meta = {
   en: {
     title: "Photo Vault – Private, encrypted vault for photos, videos and documents",
     description:
-      "Photo Vault keeps your photos, videos, documents and notes encrypted on your phone. No account, no ads, no tracking. Free on iOS and Android.",
+      "Photo Vault keeps your photos, videos, documents and notes encrypted on your phone. No account, no tracking; ads only if you choose to watch one. Free on iOS and Android.",
   },
   tr: {
     title: "Photo Vault – Fotoğraf, video ve belgeler için şifreli gizli kasa",
     description:
-      "Photo Vault fotoğraf, video, belge ve notlarınızı telefonunuzda şifreli saklar. Hesap yok, reklam yok, izleme yok. iOS ve Android için ücretsiz.",
+      "Photo Vault fotoğraf, video, belge ve notlarınızı telefonunuzda şifreli saklar. Hesap yok, izleme yok; reklam yalnızca siz izlemeyi seçerseniz. iOS ve Android için ücretsiz.",
   },
 };
 
@@ -76,7 +76,7 @@ const copy = {
     label: "Private Vault App · iOS & Android",
     h1: "Photo Vault",
     h1em: "What’s private stays on your phone.",
-    sub: "An encrypted vault for your photos, videos, documents and notes, disguised as a calculator. Type your PIN, press “=” and the vault opens. No account, no ads in the app, no tracking.",
+    sub: "An encrypted vault for your photos, videos, documents and notes, disguised as a calculator. Type your PIN, press “=” and the vault opens. No account, no tracking; ads only if you choose to watch one.",
     storeName: "On the store as “Calculator: Secret Photo Vault” · on your phone as “Calc Lock”",
     ctaPrimary: "Download",
     ctaSecondary: "How it works",
@@ -153,8 +153,8 @@ const copy = {
       },
       {
         icon: ShieldCheck,
-        title: "No ads, analytics or tracking",
-        desc: "The app uses the internet only to process Premium purchases. Your PIN, password, recovery key and content never leave the device.",
+        title: "No tracking, ads only by choice",
+        desc: "Ads appear only in the free version, only when you choose to watch one for more space, and are non-personalized. Your PIN, password, recovery key and content never leave the device.",
       },
     ],
     privacyLink: "Read the Privacy Policy",
@@ -179,6 +179,7 @@ const copy = {
           "Intruder photo and lock when face down",
           "Date and time of every failed unlock",
           "Everything in Free",
+          "No ads",
           "Annual plan starts with a free trial",
           "Prices shown in your local currency in the store",
         ],
@@ -229,7 +230,7 @@ const copy = {
     label: "Gizli Kasa Uygulaması · iOS ve Android",
     h1: "Photo Vault",
     h1em: "Özeliniz telefonunuzda kalır.",
-    sub: "Fotoğraf, video, belge ve notlarınız için hesap makinesi görünümünde şifreli bir kasa. PIN’inizi yazıp “=” tuşuna basın, kasa açılsın. Hesap yok, uygulamada reklam yok, izleme yok.",
+    sub: "Fotoğraf, video, belge ve notlarınız için hesap makinesi görünümünde şifreli bir kasa. PIN’inizi yazıp “=” tuşuna basın, kasa açılsın. Hesap yok, izleme yok; reklam yalnızca siz izlemeyi seçerseniz.",
     storeName: "Mağazada “Calculator: Secret Photo Vault” · telefonunuzda “Calc Lock” adıyla",
     ctaPrimary: "İndir",
     ctaSecondary: "Nasıl çalışır",
@@ -306,8 +307,8 @@ const copy = {
       },
       {
         icon: ShieldCheck,
-        title: "Reklam, analitik ve izleme yok",
-        desc: "İnternet yalnızca Premium satın alma işlemleri için kullanılır. PIN, parola, kurtarma anahtarı ve içeriğiniz cihazdan çıkmaz.",
+        title: "İzleme yok, reklam sadece isterseniz",
+        desc: "Reklam yalnızca ücretsiz sürümde, yer açmak için siz izlemeyi seçtiğinizde ve kişiselleştirilmemiş olarak gösterilir. PIN, parola, kurtarma anahtarı ve içeriğiniz cihazdan çıkmaz.",
       },
     ],
     privacyLink: "Gizlilik Politikası’nı okuyun",
@@ -332,6 +333,7 @@ const copy = {
           "Davetsiz fotoğrafı ve ters çevirince kilitle",
           "Başarısız girişlerin tarih ve saati",
           "Ücretsiz plandaki her şey",
+          "Reklamsız",
           "Fiyatlar mağazada yerel para biriminizle gösterilir",
         ],
       },

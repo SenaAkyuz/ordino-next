@@ -114,8 +114,7 @@ function TermsTr() {
       <p>
         Premium; aylık veya yıllık otomatik yenilenen abonelik ya da tek
         seferlik ömür boyu satın alma olarak sunulur. Premium, öğe ve albüm
-        sınırlarını kaldırır ve ek özellikler (ör. alternatif uygulama
-        ikonları) sağlar. Güncel fiyatlar mağazada ve uygulama içinde, yerel
+        sınırlarını kaldırır ve ek özellikler sağlar. Güncel fiyatlar mağazada ve uygulama içinde, yerel
         para biriminizle gösterilir.
       </p>
       <h3>4.3 Ücretsiz deneme</h3>
@@ -284,7 +283,7 @@ function TermsEn() {
       <p>
         Premium is offered as an auto-renewing monthly or annual subscription,
         or as a one-time lifetime purchase. Premium removes the item and album
-        limits and unlocks extra features (such as alternative app icons).
+        limits and unlocks extra features.
         Current prices are shown in your local currency in the store and in the
         App.
       </p>
