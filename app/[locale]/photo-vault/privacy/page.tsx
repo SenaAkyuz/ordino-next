@@ -57,7 +57,7 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 14 Aralık 2026
+        <strong>Son güncelleme:</strong> 22 Aralık 2026
       </p>
 
       <h2>1. Giriş</h2>
@@ -69,10 +69,10 @@ function PrivacyTr() {
         uygulamasıdır.
       </p>
       <p>
-        Kısaca: Photo Vault’da hesap oluşturulmaz, içeriğiniz bize ya da başka bir
-        sunucuya gönderilmez ve uygulamada reklam, analitik veya izleme
-        (tracking) yoktur. İnternet bağlantısı yalnızca Premium satın alma ve
-        abonelik doğrulaması için kullanılır.
+        Kısaca: Photo Vault’da hesap oluşturulmaz ve içeriğiniz bize ya da
+        başka bir sunucuya gönderilmez. İnternet bağlantısı Premium satın alma
+        ve abonelik doğrulaması ile, ücretsiz sürümde isterseniz izlediğiniz
+        reklamlar için kullanılır.
       </p>
 
       <h2>2. Cihazınızda Kalan Veriler</h2>
@@ -168,7 +168,32 @@ function PrivacyTr() {
         geçerlidir.
       </p>
 
-      <h2>5. Yedekleme ve Dışa Aktarma</h2>
+      <h2>5. Reklamlar</h2>
+      <p>
+        Ücretsiz sürümde, kasanız dolduğunda isterseniz reklam izleyerek ek
+        yer açabilirsiniz. Reklamlar Google AdMob tarafından gösterilir ve
+        yalnızca siz “Reklam izle” düğmesine dokunduğunuzda yüklenir. Bu
+        sırada Google; IP adresinizi, buradan çıkarılan yaklaşık konumunuzu,
+        cihaz ve uygulama bilgilerini, reklamla etkileşiminizi ve tanılama
+        verilerini işler. Kişiselleştirilmemiş reklam isteriz ve reklam
+        kimliğini kullanmayız. Kasanızdaki fotoğraf, video, not ve belgeler
+        hiçbir şekilde Google ile paylaşılmaz. Gerekli bölgelerde önce
+        izniniz istenir; bu izni Ayarlar’dan değiştirebilirsiniz. Premium’da
+        reklam yoktur.
+      </p>
+      <p>
+        Google’ın veri kullanımı:{" "}
+        <a
+          href="https://policies.google.com/technologies/partner-sites"
+          className={linkClass}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          policies.google.com/technologies/partner-sites
+        </a>
+      </p>
+
+      <h2>6. Yedekleme ve Dışa Aktarma</h2>
       <p>
         Yedekleme özelliği, kasanızı yalnızca sizin seçtiğiniz bir konuma
         (ör. Dosyalar, iCloud Drive, Google Drive veya harici bir sürücü)
@@ -183,23 +208,28 @@ function PrivacyTr() {
         koruması altında değildir.
       </p>
 
-      <h2>6. Hukuki Dayanak ve Amaç</h2>
+      <h2>7. Hukuki Dayanak ve Amaç</h2>
       <p>
         Satın alma ve abonelik doğrulaması için yapılan sınırlı veri işleme,
         sizinle kurduğumuz sözleşmenin ifası (KVKK m.5/2-c; GDPR m.6/1-b)
         amacıyla yapılır. Bu veriler pazarlama, profil oluşturma veya reklam
         amacıyla kullanılmaz ve satılmaz.
       </p>
+      <p>
+        Reklam gösterimi için yapılan işleme, gerekli bölgelerde açık
+        rızanıza (GDPR m.6/1-a), diğer yerlerde uygulamanın finansmanına
+        ilişkin meşru menfaatimize (KVKK m.5/2-f) dayanır.
+      </p>
 
-      <h2>7. Yurt Dışına Aktarım</h2>
+      <h2>8. Yurt Dışına Aktarım</h2>
       <p>
         RevenueCat, Apple ve Google’ın sunucuları Türkiye dışında (ör. ABD)
-        bulunabilir. Satın alma doğrulamasına ilişkin sınırlı veriler bu
+        bulunabilir. Satın alma doğrulaması ve reklam gösterimine ilişkin sınırlı veriler bu
         nedenle yurt dışına aktarılabilir. Bu aktarım, ilgili mevzuatta
         öngörülen güvenceler çerçevesinde yapılır.
       </p>
 
-      <h2>8. Saklama Süresi ve Silme</h2>
+      <h2>9. Saklama Süresi ve Silme</h2>
       <ul>
         <li>
           Kasa içeriğiniz siz silene kadar cihazınızda kalır. Uygulamadaki
@@ -214,7 +244,7 @@ function PrivacyTr() {
         </li>
       </ul>
 
-      <h2>9. Haklarınız</h2>
+      <h2>10. Haklarınız</h2>
       <p>
         KVKK m.11 ve GDPR kapsamında; verilerinizin işlenip işlenmediğini
         öğrenme, bilgi talep etme, düzeltme, silme, işlemeye itiraz etme ve
@@ -224,13 +254,13 @@ function PrivacyTr() {
         aşağıdaki adresten bize ulaşabilirsiniz.
       </p>
 
-      <h2>10. Çocukların Gizliliği</h2>
+      <h2>11. Çocukların Gizliliği</h2>
       <p>
         Photo Vault çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
         toplamaz.
       </p>
 
-      <h2>11. Güvenlik</h2>
+      <h2>12. Güvenlik</h2>
       <p>
         Kasa verileri endüstri standardı kimlik doğrulamalı şifreleme ve
         parola tabanlı anahtar türetme (Argon2id) ile korunur. Hiçbir sistem
@@ -239,13 +269,13 @@ function PrivacyTr() {
         saklamanızı öneririz.
       </p>
 
-      <h2>12. Değişiklikler</h2>
+      <h2>13. Değişiklikler</h2>
       <p>
         Bu politikayı güncelleyebiliriz. Önemli değişiklikleri bu sayfada ve
         gerektiğinde uygulama içinde duyururuz.
       </p>
 
-      <h2>13. İletişim</h2>
+      <h2>14. İletişim</h2>
       <p>
         <strong>Veri sorumlusu ve geliştirici:</strong> Ordino
         <br />
@@ -262,7 +292,7 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> December 14, 2026
+        <strong>Last updated:</strong> December 22, 2026
       </p>
 
       <h2>1. Introduction</h2>
@@ -273,10 +303,10 @@ function PrivacyEn() {
         videos, documents and notes encrypted on your device.
       </p>
       <p>
-        In short: Photo Vault has no accounts, your content is never sent to us or
-        to any server, and the App contains no ads, analytics or tracking. The
-        App uses the internet only to process Premium purchases and verify
-        subscriptions.
+        In short: Photo Vault has no accounts, and your content is never sent
+        to us or to any server. The App uses the internet to process Premium
+        purchases and verify subscriptions and, in the free version, to show
+        ads you choose to watch.
       </p>
 
       <h2>2. Data That Stays on Your Device</h2>
@@ -367,7 +397,31 @@ function PrivacyEn() {
         . Apple’s and Google’s privacy policies apply to store transactions.
       </p>
 
-      <h2>5. Backups and Export</h2>
+      <h2>5. Ads</h2>
+      <p>
+        In the free version, when your vault is full you can choose to watch
+        an ad to add more items. Ads are provided by Google AdMob and load only
+        when you tap “Watch an ad”. When they do, Google processes your IP
+        address, the approximate location derived from it, device and app
+        information, your interactions with the ad, and diagnostic data. We
+        request non-personalized ads and do not use the advertising ID. The
+        photos, videos, notes and documents in your vault are never shared
+        with Google. Where required, you are asked for consent first, and you
+        can change it in Settings. Premium has no ads.
+      </p>
+      <p>
+        How Google uses data:{" "}
+        <a
+          href="https://policies.google.com/technologies/partner-sites"
+          className={linkClass}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          policies.google.com/technologies/partner-sites
+        </a>
+      </p>
+
+      <h2>6. Backups and Export</h2>
       <p>
         The backup feature saves your vault as an encrypted file only to a
         location you choose (e.g. Files, iCloud Drive, Google Drive or an
@@ -380,23 +434,28 @@ function PrivacyEn() {
         or gallery you choose and is no longer protected by Photo Vault.
       </p>
 
-      <h2>6. Legal Basis and Purpose</h2>
+      <h2>7. Legal Basis and Purpose</h2>
       <p>
         The limited processing needed to verify purchases and subscriptions is
         necessary to perform our contract with you (GDPR Art. 6(1)(b); Turkish
         KVKK Art. 5(2)(c)). This data is not used for marketing, profiling or
         advertising, and it is never sold.
       </p>
+      <p>
+        Processing needed to show ads is based on your consent where required
+        (GDPR Art. 6(1)(a)) and otherwise on our legitimate interest in
+        funding the App.
+      </p>
 
-      <h2>7. International Transfers</h2>
+      <h2>8. International Transfers</h2>
       <p>
         The servers of RevenueCat, Apple and Google may be located outside your
         country (e.g. in the United States), so the limited purchase
-        verification data may be transferred abroad. Such transfers are made
+        verification and advertising data may be transferred abroad. Such transfers are made
         under the safeguards required by applicable law.
       </p>
 
-      <h2>8. Retention and Deletion</h2>
+      <h2>9. Retention and Deletion</h2>
       <ul>
         <li>
           Your vault content stays on your device until you delete it. The
@@ -411,7 +470,7 @@ function PrivacyEn() {
         </li>
       </ul>
 
-      <h2>9. Your Rights</h2>
+      <h2>10. Your Rights</h2>
       <p>
         Depending on where you live (for example under the GDPR or KVKK), you
         may have the right to access, correct, delete, restrict or object to
@@ -421,13 +480,13 @@ function PrivacyEn() {
         anything else, contact us at the address below.
       </p>
 
-      <h2>10. Children’s Privacy</h2>
+      <h2>11. Children’s Privacy</h2>
       <p>
         Photo Vault is not directed to children and does not knowingly collect
         personal data from children.
       </p>
 
-      <h2>11. Security</h2>
+      <h2>12. Security</h2>
       <p>
         Vault data is protected with industry-standard authenticated encryption
         and password-based key derivation (Argon2id). No system can guarantee
@@ -435,13 +494,13 @@ function PrivacyEn() {
         date and storing your recovery key in a safe place.
       </p>
 
-      <h2>12. Changes</h2>
+      <h2>13. Changes</h2>
       <p>
         We may update this policy. We will announce significant changes on this
         page and, where appropriate, in the App.
       </p>
 
-      <h2>13. Contact</h2>
+      <h2>14. Contact</h2>
       <p>
         <strong>Controller and developer:</strong> Ordino
         <br />
