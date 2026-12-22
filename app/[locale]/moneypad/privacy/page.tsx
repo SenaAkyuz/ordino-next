@@ -292,7 +292,8 @@ function PrivacyTr() {
           ekranı açtığınızda ve özellik bağlıyken uygulamayı açtığınızda yapılır.
         </li>
         <li>
-          <strong>Nerede işlenir:</strong> E-postalar ve ekleri Gmail&apos;den
+          <strong>Nerede işlenir:</strong>{" "}
+          E-postalar ve ekleri Gmail&apos;den
           doğrudan telefonunuza gelir ve telefonunuzda okunur. İçerikleri ve
           Google erişim anahtarı sunucularımıza gönderilmez; e-postalarınızı biz
           göremeyiz.
