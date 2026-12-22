@@ -174,7 +174,7 @@ export default async function MoneyPadPage({ params }: Props) {
         <div className="mx-auto max-w-[800px] rounded-2xl border border-black/10 p-8 md:p-10">
           <Reveal>
             <h2 className="mb-4 font-display text-[1.6rem] font-normal text-black">
-              {isEn ? "Sign in with Google" : "Google ile Giriş"}
+              {isEn ? "How MoneyPad uses Google data" : "MoneyPad Google verilerini nasıl kullanır"}
             </h2>
           </Reveal>
           <Reveal>
@@ -184,12 +184,12 @@ export default async function MoneyPadPage({ params }: Props) {
                   <p>
                     MoneyPad is a personal finance app. You can create an
                     account with email and password, Sign in with Google, or
-                    Sign in with Apple (iOS). Google OAuth is used{" "}
-                    <strong>only for authentication</strong> — to create your
-                    MoneyPad account and sign you in.
+                    Sign in with Apple (iOS). Sign in with Google
+                    is used <strong>only for authentication</strong>: to create
+                    your MoneyPad account and sign you in.
                   </p>
                   <p>
-                    MoneyPad requests only the basic Google sign-in scopes (
+                    Signing in requests only the basic Google sign-in scopes (
                     <code>openid</code>, <code>email</code>,{" "}
                     <code>profile</code>). The Google user data received is:
                   </p>
@@ -209,8 +209,19 @@ export default async function MoneyPadPage({ params }: Props) {
                     </li>
                   </ul>
                   <p>
-                    MoneyPad does not access your Gmail, Google Drive, Google
-                    Calendar, Contacts or any other Google service. Google user
+                    <strong>Bills from Gmail (optional).</strong> If you choose
+                    to connect Gmail, MoneyPad finds bill, order, receipt and
+                    refund emails from the last 30 days and suggests them as
+                    expense or income entries with the amount, date and category
+                    filled in; you decide which ones to add. This uses the
+                    read-only <code>gmail.readonly</code> permission. Emails and
+                    attachments are read on your phone and are not sent to our
+                    servers; only the entries you confirm are saved. You can
+                    disconnect at any time.
+                  </p>
+                  <p>
+                    MoneyPad does not access Google Drive, Google Calendar,
+                    Contacts or any other Google service. Google user
                     data is not sold, not shared with advertisers and not used
                     for advertising. MoneyPad&apos;s use of information received
                     from Google APIs adheres to the{" "}
@@ -237,15 +248,15 @@ export default async function MoneyPadPage({ params }: Props) {
                   <p>
                     MoneyPad bir kişisel finans uygulamasıdır. Hesabınızı
                     e-posta ve parola ile, Google ile giriş ya da Apple ile
-                    giriş (iOS) yöntemiyle oluşturabilirsiniz. Google OAuth{" "}
-                    <strong>yalnızca kimlik doğrulama</strong> amacıyla, yani
+                    giriş (iOS) yöntemiyle oluşturabilirsiniz. Google ile
+                    giriş <strong>yalnızca kimlik doğrulama</strong> amacıyla, yani
                     MoneyPad hesabınızı oluşturmak ve oturumunuzu açmak için
                     kullanılır.
                   </p>
                   <p>
-                    MoneyPad yalnızca temel Google giriş kapsamlarını (
+                    Giriş sırasında yalnızca temel Google giriş kapsamları (
                     <code>openid</code>, <code>email</code>,{" "}
-                    <code>profile</code>) ister. Alınan Google kullanıcı
+                    <code>profile</code>) istenir. Alınan Google kullanıcı
                     verileri şunlardır:
                   </p>
                   <ul>
@@ -264,8 +275,19 @@ export default async function MoneyPadPage({ params }: Props) {
                     </li>
                   </ul>
                   <p>
-                    MoneyPad; Gmail, Google Drive, Google Takvim, Kişiler veya
-                    başka herhangi bir Google hizmetine erişmez. Google
+                    <strong>Gmail&apos;den faturalar (isteğe bağlı).</strong>{" "}
+                    Gmail&apos;i bağlamayı seçerseniz MoneyPad son 30 günün
+                    fatura, sipariş, fiş ve iade e-postalarını bulur; tutarı,
+                    tarihi ve kategorisi dolu gelir/gider kayıtları olarak önerir.
+                    Hangilerinin ekleneceğine siz karar verirsiniz. Bunun için
+                    salt okunur <code>gmail.readonly</code> izni kullanılır.
+                    E-postalar ve ekleri telefonunuzda okunur, sunucularımıza
+                    gönderilmez; yalnızca onayladığınız kayıtlar saklanır.
+                    Bağlantıyı istediğiniz an kaldırabilirsiniz.
+                  </p>
+                  <p>
+                    MoneyPad; Google Drive, Google Takvim, Kişiler veya başka bir
+                    Google hizmetine erişmez. Google
                     kullanıcı verileri satılmaz, reklamverenlerle paylaşılmaz ve
                     reklam amacıyla kullanılmaz. MoneyPad&apos;in Google
                     API&apos;lerinden aldığı bilgileri kullanımı, Sınırlı

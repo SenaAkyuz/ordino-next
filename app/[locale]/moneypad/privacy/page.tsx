@@ -60,7 +60,7 @@ function PrivacyTr() {
   return (
     <>
       <p>
-        <strong>Son güncelleme:</strong> 14 Aralık 2026
+        <strong>Son güncelleme:</strong> 22 Aralık 2026
       </p>
 
       <h2>1. Giriş</h2>
@@ -103,9 +103,11 @@ function PrivacyTr() {
       <p>
         Google ile giriş (Google OAuth) yalnızca kimlik doğrulama amacıyla, yani
         MoneyPad hesabınızı oluşturmak ve oturumunuzu açmak için kullanılır.
-        MoneyPad yalnızca temel giriş kapsamlarını (openid, email, profile) ister;
-        Gmail, Google Drive, Google Takvim, Kişiler veya başka herhangi bir Google
-        hizmetine erişmez. E-posta adresiniz hesap tanımlayıcınız, Google
+        Giriş sırasında yalnızca temel giriş kapsamları (openid, email,
+        profile) istenir; Google Drive, Google Takvim, Kişiler veya başka bir
+        Google hizmetine erişilmez. İsteğe bağlı &quot;Gmail&apos;den
+        faturalar&quot; özelliği girişten ayrıdır ve kendi iznini ister (bkz.
+        2.7). E-posta adresiniz hesap tanımlayıcınız, Google
         kullanıcı kimliğiniz ise Google girişinizi hesabınızla eşleştirmek için
         kullanılır; ad ve profil fotoğrafı bağlantısı giriş kaydınızla birlikte
         saklanır ve başka bir amaçla kullanılmaz. Google kullanıcı verileri
@@ -170,8 +172,8 @@ function PrivacyTr() {
       </ul>
       <p>
         <strong>Önemli:</strong> Bu finansal veriler yalnızca sizin eklediğiniz
-        kayıtlardan oluşur (yazarak, fiş tarayarak, sesle veya dosya içe
-        aktararak). MoneyPad hiçbir banka hesabına, kredi kartına veya
+        kayıtlardan oluşur (yazarak, fiş tarayarak, sesle, dosya içe
+        aktararak veya Gmail&apos;de bulunan bir faturayı onaylayarak). MoneyPad hiçbir banka hesabına, kredi kartına veya
         harici finansal kuruma bağlanmaz.
       </p>
 
@@ -270,12 +272,76 @@ function PrivacyTr() {
         ödeme bilgilerinizi biz görmeyiz.
       </p>
 
+      <h3 id="gmail">2.7 Gmail&apos;den Faturalar (İsteğe Bağlı)</h3>
+      <p>
+        Bu özellik kapalı gelir ve yalnızca siz &quot;Gmail&apos;i bağla&quot;ya
+        dokunup Google&apos;ın izin ekranında onay verirseniz çalışır. Verdiğiniz
+        izin salt okunurdur (<code>gmail.readonly</code>): MoneyPad e-posta
+        gönderemez, değiştiremez veya silemez.
+      </p>
+      <ul>
+        <li>
+          <strong>Neye erişilir:</strong> Son 30 günün fatura, sipariş, fiş,
+          dekont ve iade e-postaları aranır; bunların göndereni, konusu, tarihi,
+          metni ve gerekirse ekleri okunur. Bağlı hesabın e-posta adresi ekranda
+          gösterilir.
+        </li>
+        <li>
+          <strong>Ne için kullanılır:</strong> Yalnızca tutarı, tarihi, açıklamayı
+          ve kategoriyi bulup size gelir/gider önerisi göstermek için. Tarama,
+          ekranı açtığınızda ve özellik bağlıyken uygulamayı açtığınızda yapılır.
+        </li>
+        <li>
+          <strong>Nerede işlenir:</strong> E-postalar ve ekleri Gmail&apos;den
+          doğrudan telefonunuza gelir ve telefonunuzda okunur. İçerikleri ve
+          Google erişim anahtarı sunucularımıza gönderilmez; e-postalarınızı biz
+          göremeyiz.
+        </li>
+        <li>
+          <strong>Ne saklanır:</strong> Yalnızca onaylayıp kaydettiğiniz kaydın
+          tutarı, tarihi, açıklaması ve kategorisi, diğer kayıtlarınız gibi
+          hesabınızda saklanır. Telefonunuzda, aynı e-postayı yeniden önermemek
+          için e-postaların içeriği değil yalnızca Gmail kimlik numaraları
+          tutulur.
+        </li>
+        <li>
+          <strong>Kimseyle paylaşılmaz:</strong> Gmail verileri satılmaz, üçüncü
+          taraflara veya reklam ağlarına aktarılmaz, reklam için kullanılmaz ve
+          yapay zekâ modellerini eğitmek için kullanılmaz.
+        </li>
+        <li>
+          <strong>Nasıl kaldırılır:</strong> Uygulamada{" "}
+          <strong>Ayarlar → Gmail&apos;den faturalar → Bağlantıyı kaldır</strong>{" "}
+          ile veya{" "}
+          <a
+            href="https://myaccount.google.com/permissions"
+            className="text-accent hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google Hesabı izinleri
+          </a>{" "}
+          ile izni istediğiniz an geri alabilirsiniz. Bağlantıyı uygulamadan
+          kaldırınca telefondaki kimlik numaraları da silinir. Eklediğiniz
+          kayıtları tek tek veya hesabınızla birlikte silebilirsiniz.
+        </li>
+      </ul>
+      <p>
+        Google Workspace API&apos;lerinden alınan bilgilerin kullanımı, Sınırlı
+        Kullanım (Limited Use) şartları dahil Google Kullanıcı Verileri
+        Politikası&apos;na uygundur.
+      </p>
+
       <h2>3. Bilgileri Nasıl Kullanıyoruz</h2>
       <p>Topladığımız bilgileri yalnızca şu amaçlarla kullanırız:</p>
       <ul>
         <li>Hesabınızı oluşturmak ve yönetmek</li>
         <li>Oturum açmanızı sağlamak</li>
         <li>Girdiğiniz finansal verileri saklamak ve size göstermek</li>
+        <li>
+          Gmail&apos;i bağladıysanız fatura e-postalarından size kayıt önermek
+          (yalnızca telefonunuzda)
+        </li>
         <li>İstediğiniz analiz ve içgörüleri sunmak</li>
         <li>Ayarladığınız hatırlatma bildirimlerini göndermek</li>
         <li>Uygulamayı çalıştırmak ve teknik sorunları gidermek</li>
@@ -439,7 +505,7 @@ function PrivacyEn() {
   return (
     <>
       <p>
-        <strong>Last updated:</strong> December 14, 2026
+        <strong>Last updated:</strong> December 22, 2026
       </p>
 
       <h2>1. Introduction</h2>
@@ -482,10 +548,11 @@ function PrivacyEn() {
       </ul>
       <p>
         Sign in with Google (Google OAuth) is used only for authentication — to
-        create your MoneyPad account and sign you in. MoneyPad requests only the
-        basic sign-in scopes (openid, email, profile) and does not access your
-        Gmail, Google Drive, Google Calendar, Contacts or any other Google
-        service. Your email address is used as your account identifier and your
+        create your MoneyPad account and sign you in. Signing in requests only
+        the basic sign-in scopes (openid, email, profile) and does not access your
+        Google Drive, Google Calendar, Contacts or any other Google service. The
+        optional &quot;Bills from Gmail&quot; feature is separate from sign-in and
+        asks for its own permission (see 2.7). Your email address is used as your account identifier and your
         Google user ID links your Google sign-in to your account; your name and
         profile photo URL are stored with your sign-in record and not used for
         any other purpose. Google user data is not sold, not shared with
@@ -549,8 +616,8 @@ function PrivacyEn() {
       </ul>
       <p>
         <strong>Important:</strong> This financial data consists only of the
-        records you add (by typing, scanning a receipt, voice entry or importing
-        a file). MoneyPad does not connect to any bank account,
+        records you add (by typing, scanning a receipt, voice entry, importing
+        a file, or confirming a bill found in Gmail). MoneyPad does not connect to any bank account,
         credit card, or external financial institution.
       </p>
 
@@ -642,12 +709,83 @@ function PrivacyEn() {
         never see your payment details.
       </p>
 
+      <h3 id="gmail">2.7 Bills from Gmail (Optional)</h3>
+      <p>
+        This feature is off by default. It works only if you tap &quot;Connect
+        Gmail&quot; and approve on Google&apos;s permission screen. The permission
+        is read-only (<code>gmail.readonly</code>): MoneyPad cannot send, change or
+        delete email.
+      </p>
+      <ul>
+        <li>
+          <strong>What is accessed:</strong> Bill, order, receipt, transfer and
+          refund emails from the last 30 days are searched; their sender, subject,
+          date, text and, when needed, attachments are read. The email address of
+          the connected account is shown on screen.
+        </li>
+        <li>
+          <strong>What it is used for:</strong> Only to find the amount, date,
+          description and category and show them to you as suggested income or
+          expense entries. Scanning happens when you open that screen and, while
+          the feature is connected, when you open the app.
+        </li>
+        <li>
+          <strong>Where it is processed:</strong> Emails and attachments go
+          directly from Gmail to your phone and are read on your phone. Their
+          content and the Google access token are not sent to our servers; we
+          cannot see your emails.
+        </li>
+        <li>
+          <strong>What is stored:</strong> Only the amount, date, description and
+          category of the entries you confirm and save are stored in your account,
+          like your other records. To avoid suggesting the same email again, your
+          phone keeps only Gmail message IDs, not email content.
+        </li>
+        <li>
+          <strong>Not shared with anyone:</strong> Gmail data is not sold, not
+          transferred to third parties or ad networks, not used for advertising and
+          not used to train artificial intelligence models.
+        </li>
+        <li>
+          <strong>How to remove it:</strong> You can withdraw the permission at any
+          time in the app under{" "}
+          <strong>Settings → Bills from Gmail → Disconnect</strong> or in your{" "}
+          <a
+            href="https://myaccount.google.com/permissions"
+            className="text-accent hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google Account permissions
+          </a>
+          . Disconnecting in the app also deletes the message IDs on your phone. You
+          can delete the entries you added one by one or together with your account.
+        </li>
+      </ul>
+      <p>
+        The use of information received from Google Workspace scopes will adhere to
+        the{" "}
+        <a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          className="text-accent hover:underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google API Services User Data Policy
+        </a>
+        , including the Limited Use requirements.
+      </p>
+
       <h2>3. How We Use Your Information</h2>
       <p>We use the information we collect solely for:</p>
       <ul>
         <li>Creating and managing your account</li>
         <li>Enabling you to sign in</li>
         <li>Storing and displaying the financial data you enter</li>
+        <li>
+          If you connected Gmail, suggesting entries from your bill emails (only on
+          your phone)
+        </li>
         <li>Providing the analytics and insights you request</li>
         <li>Sending reminder notifications you have configured</li>
         <li>Operating the app and resolving technical issues</li>
