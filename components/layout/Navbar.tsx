@@ -5,6 +5,7 @@ import { useRef, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { navLinks, navCta } from "@/lib/data/nav";
+import { serviceMenuFor } from "@/lib/data/serviceMenu";
 import { site } from "@/lib/data/site";
 import { cn } from "@/lib/utils";
 import { useAdaptiveNav } from "@/components/layout/AdaptiveNavLogic";
@@ -51,6 +52,8 @@ export function Navbar({ forceDark = false }: NavbarProps) {
   const locale = useLocale();
   const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
+  const [mobileServices, setMobileServices] = useState(false);
+  const serviceItems = serviceMenuFor(locale);
 
   // Static-site external link'ler icin locale prefix ekle
   // (next-intl Link kullanmiyoruz cunku statik HTML routing'i ayri)
@@ -128,22 +131,68 @@ export function Navbar({ forceDark = false }: NavbarProps) {
       </Link>
 
       <ul className="hidden xl:flex items-center gap-6 2xl:gap-11 list-none">
-        {navLinks.map((link) => (
-          <li key={link.key}>
-            {link.external ? (
-              <a
-                href={resolveExternal(link.href)}
-                className={linkClass(link.href)}
+        {navLinks.map((link) =>
+          link.key === "services" && !link.external && serviceItems.length > 0 ? (
+            <li key={link.key} className="group relative">
+              <Link
+                href={link.href}
+                className={cn(linkClass(link.href), "inline-flex items-center gap-1.5")}
+                aria-haspopup="true"
               >
                 {t(link.key)}
-              </a>
-            ) : (
-              <Link href={link.href} className={linkClass(link.href)}>
-                {t(link.key)}
+                <svg viewBox="0 0 10 6" className="h-[6px] w-[10px] transition-transform duration-300 group-hover:rotate-180" aria-hidden="true">
+                  <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.3" />
+                </svg>
               </Link>
-            )}
-          </li>
-        ))}
+              {/* hover koprusu: link ile panel arasindaki bosluk menuyu kapatmasin */}
+              <div className="invisible absolute left-1/2 top-full z-[1001] -translate-x-1/2 pt-5 opacity-0 transition-[opacity,visibility] duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <ul
+                  className={cn(
+                    "grid w-[480px] grid-cols-2 gap-x-6 gap-y-1 rounded-2xl border p-5 list-none shadow-[0_24px_60px_rgba(0,0,0,0.12)]",
+                    isDark ? "border-white/10 bg-[#111]" : "border-black/10 bg-white",
+                  )}
+                >
+                  {serviceItems.map((s) => (
+                    <li key={s.slug}>
+                      <Link
+                        href={{ pathname: "/hizmetler/[slug]", params: { slug: s.slug } }}
+                        className={cn(
+                          "block rounded-lg px-3 py-2 text-[0.9rem] transition-colors duration-200",
+                          isDark ? "text-white/85 hover:bg-white/10 hover:text-white" : "text-black/80 hover:bg-black/5 hover:text-black",
+                        )}
+                      >
+                        {s.label}
+                      </Link>
+                    </li>
+                  ))}
+                  <li className={cn("col-span-2 mt-2 border-t pt-3", isDark ? "border-white/10" : "border-black/10")}>
+                    <Link
+                      href={link.href}
+                      className={cn("block px-3 text-[0.82rem] underline underline-offset-4", isDark ? "text-white/70 hover:text-white" : "text-black/60 hover:text-black")}
+                    >
+                      Tüm hizmetler
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          ) : (
+            <li key={link.key}>
+              {link.external ? (
+                <a
+                  href={resolveExternal(link.href)}
+                  className={linkClass(link.href)}
+                >
+                  {t(link.key)}
+                </a>
+              ) : (
+                <Link href={link.href} className={linkClass(link.href)}>
+                  {t(link.key)}
+                </Link>
+              )}
+            </li>
+          ),
+        )}
       </ul>
 
       <div className="hidden xl:flex items-center gap-4 2xl:gap-[20px]">
@@ -224,23 +273,59 @@ export function Navbar({ forceDark = false }: NavbarProps) {
       {open && (
         <ul
           className={cn(
-            "xl:hidden fixed inset-0 z-[1000] flex flex-col justify-center items-center gap-[30px] list-none",
+            "xl:hidden fixed inset-0 z-[1000] flex flex-col items-center gap-[30px] list-none overflow-y-auto",
+            mobileServices ? "justify-start pt-28 pb-16" : "justify-center",
             isDark ? "bg-black" : "bg-white",
           )}
         >
-          {navLinks.map((link) => (
-            <li key={link.key}>
-              {link.external ? (
-                <a href={link.href} className={linkClass(link.href)}>
+          {navLinks.map((link) =>
+            link.key === "services" && !link.external && serviceItems.length > 0 ? (
+              <li key={link.key} className="flex flex-col items-center">
+                <button
+                  type="button"
+                  onClick={() => setMobileServices((v) => !v)}
+                  aria-expanded={mobileServices}
+                  className={cn(linkClass(link.href), "inline-flex items-center gap-2")}
+                >
                   {t(link.key)}
-                </a>
-              ) : (
-                <Link href={link.href} className={linkClass(link.href)}>
-                  {t(link.key)}
-                </Link>
-              )}
-            </li>
-          ))}
+                  <svg viewBox="0 0 10 6" className={cn("h-[6px] w-[10px] transition-transform duration-300", mobileServices && "rotate-180")} aria-hidden="true">
+                    <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.3" />
+                  </svg>
+                </button>
+                {mobileServices && (
+                  <ul className="mt-4 flex flex-col items-center gap-3 list-none">
+                    {serviceItems.map((s) => (
+                      <li key={s.slug}>
+                        <Link
+                          href={{ pathname: "/hizmetler/[slug]", params: { slug: s.slug } }}
+                          className={cn("text-[0.88rem]", isDark ? "text-white/75" : "text-black/70")}
+                        >
+                          {s.label}
+                        </Link>
+                      </li>
+                    ))}
+                    <li>
+                      <Link href={link.href} className={cn("text-[0.82rem] underline underline-offset-4", isDark ? "text-white/60" : "text-black/55")}>
+                        Tüm hizmetler
+                      </Link>
+                    </li>
+                  </ul>
+                )}
+              </li>
+            ) : (
+              <li key={link.key}>
+                {link.external ? (
+                  <a href={link.href} className={linkClass(link.href)}>
+                    {t(link.key)}
+                  </a>
+                ) : (
+                  <Link href={link.href} className={linkClass(link.href)}>
+                    {t(link.key)}
+                  </Link>
+                )}
+              </li>
+            ),
+          )}
           <li className="pt-4">
             <LanguageSwitcher className={textColor} />
           </li>

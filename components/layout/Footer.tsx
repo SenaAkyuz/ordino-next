@@ -1,4 +1,5 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { serviceMenuFor } from "@/lib/data/serviceMenu";
 import { Link } from "@/i18n/navigation";
 import { site } from "@/lib/data/site";
 import type { Pathname } from "@/lib/data/nav";
@@ -93,6 +94,7 @@ const legal: LegalLink[] = [
 ];
 
 export async function Footer() {
+  const serviceItems = serviceMenuFor(await getLocale());
   const tFooter = await getTranslations("footer");
   const tCommon = await getTranslations("common");
 
@@ -123,16 +125,27 @@ export async function Footer() {
               {tFooter("sections.services")}
             </h4>
             <ul className="flex flex-col gap-3">
-              {services.map((s) => (
-                <li key={s.key}>
-                  <Link
-                    href={{ pathname: s.pathname, hash: s.hash }}
-                    className="font-body text-[0.85rem] font-light text-gray transition-colors duration-300 hover:text-white"
-                  >
-                    {tFooter(`serviceItems.${s.key}`)}
-                  </Link>
-                </li>
-              ))}
+              {serviceItems.length > 0
+                ? serviceItems.map((s) => (
+                    <li key={s.slug}>
+                      <Link
+                        href={{ pathname: "/hizmetler/[slug]", params: { slug: s.slug } }}
+                        className="font-body text-[0.85rem] font-light text-gray transition-colors duration-300 hover:text-white"
+                      >
+                        {s.label}
+                      </Link>
+                    </li>
+                  ))
+                : services.map((s) => (
+                    <li key={s.key}>
+                      <Link
+                        href={{ pathname: s.pathname, hash: s.hash }}
+                        className="font-body text-[0.85rem] font-light text-gray transition-colors duration-300 hover:text-white"
+                      >
+                        {tFooter(`serviceItems.${s.key}`)}
+                      </Link>
+                    </li>
+                  ))}
             </ul>
           </div>
 
